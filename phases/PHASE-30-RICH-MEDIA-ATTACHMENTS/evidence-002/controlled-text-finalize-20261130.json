@@ -7,14 +7,20 @@
   "backend": {
     "pr": 112,
     "url": "https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/112",
-    "head": "f4756075f9726639dac65bbdc65446a780b120d7",
-    "tree": "ef482be4e5d9cad5749e9f894ae94228d0d2aa08",
-    "prCI": 46333968710,
-    "prReproduction": 46333968655,
-    "lifecycle": "PR_OPEN_CI_IN_PROGRESS",
-    "mergedDev": null,
-    "postmergeCI": null,
-    "cleanup": "NOT_APPLICABLE_UNMERGED_WORK_REQUIRED"
+    "head": "93611229b87257a3255d5468eacc92ed9195a0a6",
+    "tree": "d950f5fd053a2d1f85313684ea28f076db14d5f4",
+    "prCI": 46335560550,
+    "prReproduction": 46335560448,
+    "lifecycle": "MERGED_DEV_POSTMERGE_VERIFIED",
+    "mergedDev": "60c843b70099c9916785a36e644de3da544ee2b7",
+    "postmergeCI": 46345181542,
+    "cleanup": "REMOTE_LOCAL_BRANCH_WORKTREE_DELETED_PRUNED",
+    "prReproductionConclusion": "SUCCESS",
+    "prCIConclusion": "SUCCESS",
+    "treeEqual": true,
+    "postmergeReproduction": 46345181494,
+    "postmergeCIConclusion": "SUCCESS",
+    "postmergeReproductionConclusion": "SUCCESS"
   },
   "verification": {
     "admission": {
@@ -41,7 +47,8 @@
       "suites": 2,
       "seconds": 377.727,
       "controlledTextCases": 25,
-      "internalCleanupCases": 5
+      "internalCleanupCases": 5,
+      "sourceHead": "f4756075f9726639dac65bbdc65446a780b120d7"
     },
     "additionalReciprocalConstraintSql": {
       "passed": 1,
@@ -58,14 +65,40 @@
       "passed": 6,
       "seconds": 116.502,
       "exit": 0,
-      "normalization": "UTF8_BOM_PLUS_A_4_BYTES_TO_A_1_BYTE_EXACT_HASH"
+      "normalization": "UTF8_BOM_PLUS_A_4_BYTES_TO_A_1_BYTE_EXACT_HASH",
+      "sourceHead": "f4756075f9726639dac65bbdc65446a780b120d7"
     },
     "sourceRegressionEarlier": {
       "passed": 19,
       "seconds": 265.152,
       "scope": "suite observed PASS; enclosing legacy process terminal receipt lost after handle expired; not counted as a complete multi-suite run"
     },
-    "ownedSchemas": "SqlHarness close drops exact own random schema and independently checks namespace absence"
+    "ownedSchemas": "SqlHarness close drops exact own random schema and independently checks namespace absence",
+    "ciHistory": [
+      {
+        "run": 46333968710,
+        "head": "f4756075f9726639dac65bbdc65446a780b120d7",
+        "conclusion": "FAILURE",
+        "failedStep": "PostgreSQL18 attachment ownership and lifecycle proof",
+        "failed": 1,
+        "passed": 357,
+        "total": 358,
+        "seconds": 331.735,
+        "reason": "Expiry fixture observed unchanged DB timestamp one millisecond before expiry after deliberately conservative foreground deadline; no product guard change.",
+        "reproductionRun": 46333968655,
+        "reproductionConclusion": "SUCCESS"
+      }
+    ],
+    "expiryFixtureCorrection": {
+      "head": "93611229b87257a3255d5468eacc92ed9195a0a6",
+      "passed": 1,
+      "skipped": 25,
+      "seconds": 67.917,
+      "independentReview": "APPROVED",
+      "change": "Bounded DB-clock polling with actual HEAD blocked to observe immutable expiry naturally; existing original deadline/storage cap/owner/cleanup assertions retained.",
+      "fullHeadCI": "SUCCESS",
+      "fullHeadCIRun": 46335560550
+    }
   },
   "meaningfulRegressionEvidence": {
     "normalizedPutRevocation": {
@@ -103,7 +136,7 @@
     "testPreflight": "One Nov30 preflight failed before fixture creation; read-only diagnosis verified exact TEST PostgreSQL180007, subsequent proofs passed."
   },
   "remaining": [
-    "Complete PR/dev CI/reproduction, equal-tree and merged temporary branch/worktree cleanup",
+    "Complete STATUS/replay implementation and its independent source/SQL/native/PR lifecycle",
     "Controlled IMAGE/VIDEO, STATUS/replay, physical cleanup-owner and restart contracts/integration",
     "Actual exact TEST process/boot/deployment/provider/resource/private-access matrix",
     "Natural seven-day history and independent physical SQL/R2 cleanup/absence evidence",
