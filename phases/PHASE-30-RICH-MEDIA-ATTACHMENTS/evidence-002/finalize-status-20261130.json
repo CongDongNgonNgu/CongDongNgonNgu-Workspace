@@ -11,10 +11,15 @@
     "baseDev": "60c843b70099c9916785a36e644de3da544ee2b7",
     "prCI": 46347026825,
     "prReproduction": 46347026828,
-    "lifecycle": "PR_OPEN_CI_IN_PROGRESS",
-    "mergedDev": null,
-    "cleanup": "UNMERGED_WORK_REQUIRED",
-    "prReproductionConclusion": "SUCCESS"
+    "lifecycle": "MERGED_DEV_POSTMERGE_VERIFIED",
+    "mergedDev": "53dad49be3a24debcd5dc9325d74fdfcf35fb4b1",
+    "cleanup": "REMOTE_LOCAL_BRANCH_WORKTREE_DELETED_PRUNED",
+    "prReproductionConclusion": "SUCCESS",
+    "prCIConclusion": "SUCCESS",
+    "treeEqual": true,
+    "postmergeCI": 46367028414,
+    "postmergeReproduction": 46367028400,
+    "postmergeConclusion": "SUCCESS"
   },
   "priorWorkspace": {
     "pr": 230,

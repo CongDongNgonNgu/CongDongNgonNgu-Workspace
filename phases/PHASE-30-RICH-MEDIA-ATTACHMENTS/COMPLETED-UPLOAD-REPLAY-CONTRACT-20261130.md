@@ -1,6 +1,6 @@
 # Completed source UPLOAD replay contract - 2026-11-30
 
-ACCEPTED_SOURCE_DESIGN after independent allocation/lease/history/closure review. Implementation NOT_STARTED. This follows PR113 same-run FINALIZE STATUS; Phase30-002 remains IN_PROGRESS/REMEDIATE_AND_RETEST,003-006 remain unstarted. Full IMAGE/VIDEO, restart/cross-run recovery, actual TEST/provider/resource/retention and closeout gates remain required. STOP before31.
+ACCEPTED_SOURCE_DESIGN after independent allocation/lease/history/closure review. Implementation IN_PROGRESS. Declaration/admission mode, acknowledged source history, planned replay ownership and actual local-spool closure source/tests now exist; replay executor and full body/HTTP/SQL integration remain unfinished. This follows PR113 same-run FINALIZE STATUS; Phase30-002 remains IN_PROGRESS/REMEDIATE_AND_RETEST,003-006 remain unstarted. Full IMAGE/VIDEO, restart/cross-run recovery, actual TEST/provider/resource/retention and closeout gates remain required. STOP before31.
 
 ## Preserve ordinary completed-body replay
 
