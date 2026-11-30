@@ -1,0 +1,120 @@
+{
+  "phase": 30,
+  "subphase": "LNG-30-002",
+  "state": "IN_PROGRESS",
+  "acceptance": "REMEDIATE_AND_RETEST",
+  "authoredOn": "2026-11-30",
+  "backend": {
+    "pr": 113,
+    "head": "e75fea5a53788840c97bbfddabeded6bb04df844",
+    "tree": "f79afb7fe5e6c941104c370664b45aae1343b209",
+    "baseDev": "60c843b70099c9916785a36e644de3da544ee2b7",
+    "prCI": 46347026825,
+    "prReproduction": 46347026828,
+    "lifecycle": "PR_OPEN_CI_IN_PROGRESS",
+    "mergedDev": null,
+    "cleanup": "UNMERGED_WORK_REQUIRED",
+    "prReproductionConclusion": "SUCCESS"
+  },
+  "priorWorkspace": {
+    "pr": 230,
+    "main": "35cda9d5b2902dc2b5b815e2b263a0e659631483",
+    "tree": "1b8995a1e52e02c3c81a2f2dcbe4375e7c58d654",
+    "prCI": 46346427127,
+    "mainCI": 46346522386,
+    "conclusion": "SUCCESS",
+    "cleanup": "REMOTE_LOCAL_BRANCH_DELETED_PRUNED"
+  },
+  "verification": {
+    "finalAdmission": {
+      "passed": 492,
+      "suites": 32,
+      "seconds": 10.164
+    },
+    "serviceBinderContextControllerRuntime": {
+      "passed": 52,
+      "suites": 6,
+      "seconds": 8.065,
+      "scope": "before subsequent explicit SQL-mode-only amendment; final admission includes mode tests"
+    },
+    "explicitStatusModeUnits": {
+      "passed": 28,
+      "seconds": 5.97
+    },
+    "typecheck": "PASS_FINAL_STATE",
+    "build": "PASS_FINAL_STATE",
+    "diff": "PASS",
+    "independentSourceAndProofReviews": "APPROVED",
+    "actualSql": {
+      "newAdmissionBoundaries": {
+        "passed": 15,
+        "seconds": 36.815
+      },
+      "legacyMatchingInternalCleanup": {
+        "passed": 14,
+        "seconds": 58.936
+      },
+      "nativeHttpSql": {
+        "passed": 14,
+        "seconds": 309.869
+      },
+      "additionalFiniteFamilyGuards": {
+        "passed": 1,
+        "skipped": 14,
+        "seconds": 39.538
+      }
+    },
+    "ownedSchemas": "Exact owned random SqlHarness schemas dropped with independent pg_namespace absence checks; no physical application SQL/R2 cleanup claim"
+  },
+  "meaningfulRed": {
+    "nativeBeforeDurableMode": {
+      "failed": 3,
+      "passed": 6,
+      "total": 9,
+      "seconds": 111.069,
+      "reason": "Existing JS and admission SQL required same processing schedule per policy; explicit per-attempt metadata was missing."
+    },
+    "binder": {
+      "failed": 2,
+      "passed": 5,
+      "seconds": 6.935
+    },
+    "serviceDispatch": {
+      "failed": 3,
+      "passed": 2,
+      "seconds": 5.864
+    },
+    "requestCorrelation": {
+      "failed": 3,
+      "passed": 21,
+      "seconds": 7.121
+    },
+    "durableModePrepare": {
+      "failed": 2,
+      "passed": 39,
+      "seconds": 5.074
+    },
+    "actualStatusMode": {
+      "failed": 4,
+      "passed": 24,
+      "seconds": 5.071
+    }
+  },
+  "coverage": [
+    "Producer-first original unique binding; STATUS processing0/no roles",
+    "Actual ACTOR read rate and separate native-refreshed projection",
+    "Busy PENDING; historical READY; actual READY COMMIT ACK loss without reallocation",
+    "Session logout/account disable/read-rate ACK loss/run close after committed rate deny DTO, preserve burns/rate/READY/jobs and no extra SDK",
+    "Finite native token/query/CSRF denials consume coarse attempts without binding STATUS",
+    "Raw SQL complete-family sealing, legacy NULL strict equality, mode mixing/immutability, exact roles/edges, status-before-producer and reciprocal binding"
+  ],
+  "notClaimed": [
+    "Controlled IMAGE/VIDEO or cross-run/restart/upload replay completion",
+    "Installed admission schema, controlled boot or live deployment identity",
+    "Actual provider/private-access/resource/physical cleanup/natural seven-day retention acceptance",
+    "Phase30-003..006 completion or Phase31 work"
+  ],
+  "runtimeProviderAcceptance": "NOT_RUN",
+  "productionMutation": false,
+  "stopBefore": 31
+}
