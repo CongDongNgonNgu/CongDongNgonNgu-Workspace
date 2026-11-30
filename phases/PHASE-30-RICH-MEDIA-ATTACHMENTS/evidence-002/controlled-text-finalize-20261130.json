@@ -1,0 +1,149 @@
+{
+  "phase": 30,
+  "subphase": "LNG-30-002",
+  "state": "IN_PROGRESS",
+  "acceptance": "REMEDIATE_AND_RETEST",
+  "authoredOn": "2026-11-30",
+  "backend": {
+    "pr": 112,
+    "url": "https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/112",
+    "head": "93611229b87257a3255d5468eacc92ed9195a0a6",
+    "tree": "d950f5fd053a2d1f85313684ea28f076db14d5f4",
+    "prCI": 46335560550,
+    "prReproduction": 46335560448,
+    "lifecycle": "MERGED_DEV_POSTMERGE_VERIFIED",
+    "mergedDev": "60c843b70099c9916785a36e644de3da544ee2b7",
+    "postmergeCI": 46345181542,
+    "cleanup": "REMOTE_LOCAL_BRANCH_WORKTREE_DELETED_PRUNED",
+    "prReproductionConclusion": "SUCCESS",
+    "prCIConclusion": "SUCCESS",
+    "treeEqual": true,
+    "postmergeReproduction": 46345181494,
+    "postmergeCIConclusion": "SUCCESS",
+    "postmergeReproductionConclusion": "SUCCESS"
+  },
+  "verification": {
+    "admission": {
+      "passed": 416,
+      "suites": 29,
+      "seconds": 10.621
+    },
+    "ordinaryUnits": {
+      "passed": 25,
+      "suites": 5,
+      "seconds": 6.136
+    },
+    "storageObservation": {
+      "passed": 76,
+      "seconds": 5.09
+    },
+    "typecheck": "PASS",
+    "lint": "PASS_TSC_ALIAS",
+    "build": "PASS",
+    "diff": "PASS",
+    "independentSourceAndTestReview": "APPROVED",
+    "controlledSql": {
+      "passed": 30,
+      "suites": 2,
+      "seconds": 377.727,
+      "controlledTextCases": 25,
+      "internalCleanupCases": 5,
+      "sourceHead": "f4756075f9726639dac65bbdc65446a780b120d7"
+    },
+    "additionalReciprocalConstraintSql": {
+      "passed": 1,
+      "skipped": 25,
+      "seconds": 26.876,
+      "coverage": "PAIRED_CONTROL and immediate SLOT_ONLY/deferred ENTRY_ONLY rejection for SOURCE and NORMALIZED; rollback-owned-schema procedural attestation only"
+    },
+    "legacyFinalizationSql": {
+      "passed": 21,
+      "suites": 2,
+      "seconds": 139.619
+    },
+    "nativeHttpSql": {
+      "passed": 6,
+      "seconds": 116.502,
+      "exit": 0,
+      "normalization": "UTF8_BOM_PLUS_A_4_BYTES_TO_A_1_BYTE_EXACT_HASH",
+      "sourceHead": "f4756075f9726639dac65bbdc65446a780b120d7"
+    },
+    "sourceRegressionEarlier": {
+      "passed": 19,
+      "seconds": 265.152,
+      "scope": "suite observed PASS; enclosing legacy process terminal receipt lost after handle expired; not counted as a complete multi-suite run"
+    },
+    "ownedSchemas": "SqlHarness close drops exact own random schema and independently checks namespace absence",
+    "ciHistory": [
+      {
+        "run": 46333968710,
+        "head": "f4756075f9726639dac65bbdc65446a780b120d7",
+        "conclusion": "FAILURE",
+        "failedStep": "PostgreSQL18 attachment ownership and lifecycle proof",
+        "failed": 1,
+        "passed": 357,
+        "total": 358,
+        "seconds": 331.735,
+        "reason": "Expiry fixture observed unchanged DB timestamp one millisecond before expiry after deliberately conservative foreground deadline; no product guard change.",
+        "reproductionRun": 46333968655,
+        "reproductionConclusion": "SUCCESS"
+      }
+    ],
+    "expiryFixtureCorrection": {
+      "head": "93611229b87257a3255d5468eacc92ed9195a0a6",
+      "passed": 1,
+      "skipped": 25,
+      "seconds": 67.917,
+      "independentReview": "APPROVED",
+      "change": "Bounded DB-clock polling with actual HEAD blocked to observe immutable expiry naturally; existing original deadline/storage cap/owner/cleanup assertions retained.",
+      "fullHeadCI": "SUCCESS",
+      "fullHeadCIRun": 46335560550
+    }
+  },
+  "meaningfulRegressionEvidence": {
+    "normalizedPutRevocation": {
+      "failed": 1,
+      "skipped": 23,
+      "seconds": 36.907,
+      "actual": "Expected source PUT only, observed extra normalized PUT before fix"
+    },
+    "nativePutGateUnit": {
+      "failed": 1,
+      "passed": 10,
+      "seconds": 7.19
+    },
+    "postReadyProjectionUnit": {
+      "failed": 1,
+      "passed": 6,
+      "seconds": 4.176
+    },
+    "immutableDeadlineUnit": {
+      "failed": 1,
+      "passed": 9,
+      "seconds": 5.456
+    },
+    "strongNaturalExpiry": {
+      "passed": 1,
+      "skipped": 22,
+      "seconds": 62.037,
+      "coverage": "Original DB expiry precedes 10s SDK cap; blocked actual HEAD retains owner until release and bounded cleanup drain"
+    }
+  },
+  "fixtureFailures": {
+    "crlfNormalization": "Incorrect test expected CRLF-to-LF; existing policy preserves CRLF. Replaced with BOM proof; no product normalization change.",
+    "weakExpiry": "Earlier whole-run result 1 failed/27 passed: one-shot cleanup retry raced in-flight original retirement; replaced with causal expiry and bounded drain.",
+    "slotOnly": "Initial additional proof failed at immediate UPDATE guard rather than deferred check. Corrected expected boundary; guards unchanged.",
+    "testPreflight": "One Nov30 preflight failed before fixture creation; read-only diagnosis verified exact TEST PostgreSQL180007, subsequent proofs passed."
+  },
+  "remaining": [
+    "Complete STATUS/replay implementation and its independent source/SQL/native/PR lifecycle",
+    "Controlled IMAGE/VIDEO, STATUS/replay, physical cleanup-owner and restart contracts/integration",
+    "Actual exact TEST process/boot/deployment/provider/resource/private-access matrix",
+    "Natural seven-day history and independent physical SQL/R2 cleanup/absence evidence",
+    "Phase30-003 shared UI,004 Community,005 Group/direct,006 acceptance and closeout"
+  ],
+  "runtimeProviderAcceptance": "NOT_RUN",
+  "productionMutation": false,
+  "phase003to006": "NOT_STARTED",
+  "stopBefore": 31
+}

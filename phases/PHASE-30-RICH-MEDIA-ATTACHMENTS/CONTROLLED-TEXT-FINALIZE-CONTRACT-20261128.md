@@ -64,6 +64,17 @@ Publication ACK unknown returns no DTO and retains original custody. Exact READY
 
 Current FINALIZE declarations charge processingAttempts=1 per ACTOR attempt and have no status mode. This first producer accepts one attempt and rejects READY/REJECTED/busy status branches. Explicit STATUS_ONLY/replay families, conservative coarse charging, IMAGE/VIDEO native quiescence, physical cleanup-owner allocation, restart recovery and complete acceptance remain later required work.
 
+## Reviewed implementation clarifications - 2026-11-30
+
+Independent source review confirms these refinements preserve DEC043 and existing domain behavior:
+
+- Derive the immutable original observation deadline from a fresh, locked DB-window preflight before creating the blocked observation scope and before processing COMMIT. Later fresh samples may only shorten the same original cancellation deadline. Rejected consumed-context correlation restores only never-admitted source custody; it never reissues the burned attempt.
+- If the processing COMMIT never executed and rolled back, cleanup-only inspection must prove exact original PENDING/source/fingerprint/receipt/version, no derivative, no attachment owner and an entirely empty singleton. The original never-activated scope must satisfy NEVER_DISPATCHED, which excludes an activated-but-quiet scope. Acknowledged inspection moves FINALIZE_MAYBE to UNFINALIZED_ONLY, never back to forward-capable pending custody. Unknown inspection ACK keeps the last observer. Original closed-run retirement may later consume UNFINALIZED_ONLY using its original upload executor and planned source job.
+- Preserve normal domain lock order: claim callback acquires native domain locks before private source verification; publication verifies source inside the ordinary ensure-source callback after current domain/object checks. Require the job callback and exact post-callback READY tuple. Per-actual-dispatch admission also applies immediately before normalized PUT: refresh native identity outside SQL, then check current domain ACL, fingerprint, planned processing owner and valid attachment/singleton leases in the original fresh run transaction. Read/moderation observation counts stay four plus one; no extra identity or read ticket is allocated for this PUT gate.
+- After publication COMMIT acknowledgement, refresh the native session before the final independently gated status projection. Revocation returns no success DTO while preserving historical READY and its exact active source ORPHAN job. Cleanup-only inspection cannot turn that denial into new forward authority.
+
+These are source/proof decisions only. The exact TEST deployment, real provider/process/resource matrix, physical cleanup and natural seven-day history remain separate required gates; Phase30-002 stays IN_PROGRESS/REMEDIATE_AND_RETEST and003-006 remain unstarted.
+
 ## Verification, structure and commands
 
 Use existing test-admission validators/lowerer/ledger schema, source custody proof/manager, finalization service/ledger/lifecycle and storage proof/adapter modules. Add only focused proof files where reuse is insufficient. Keep closed discriminated interfaces and detached frozen facts; example: type InternalCleanup = SourceCleanup | NormalizedCleanup. Reuse domain SQL bodies and existing naming; no architectural rewrite/dependency or CI bypass.
