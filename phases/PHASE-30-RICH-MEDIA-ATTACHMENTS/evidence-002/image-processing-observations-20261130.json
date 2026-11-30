@@ -1,0 +1,135 @@
+{
+  "phase": 30,
+  "subphase": "LNG-30-002",
+  "state": "IN_PROGRESS",
+  "acceptance": "REMEDIATE_AND_RETEST",
+  "authoredOn": "2026-11-30",
+  "backend": {
+    "branch": "feature/phase30-image-processing-observations",
+    "baseDev": "ac528e6bc1e3ded31e34ba279a516c7f8faddcff",
+    "lifecycle": "PR_OPEN_LOCAL_SOURCE_PROOFS_VERIFIED_CI_PENDING",
+    "pr": 116,
+    "head": "a76c43115d13f8b85ac1a83234919f43bd011aca",
+    "tree": "340ff01777edd6ab8ed370f398a3718d3f5abec5",
+    "ci": 46389722492,
+    "reproduction": 46389722429
+  },
+  "verification": {
+    "storageAndProcessor": {
+      "passed": 138,
+      "suites": 7,
+      "seconds": 14.496,
+      "scope": "Final configured-short-cap implementation"
+    },
+    "admissionAndOrdinaryFinalizer": {
+      "passed": 572,
+      "suites": 36,
+      "seconds": 12.991,
+      "scope": "Before final shorter configured native-cap API amendment"
+    },
+    "scopeNativeLegacy": {
+      "passed": 46,
+      "suites": 3,
+      "seconds": 5.008,
+      "scope": "20IMAGEscope+10legacyTEXTscope+16originalnative tests; before final shortercap amendment"
+    },
+    "r2ImageAdapter": {
+      "passed": 3,
+      "scope": "Original adapter/synthetic SDK, source65537 bytes, hidden GET fresh denial, actual unexpected HEAD body close"
+    },
+    "typecheck": "PASS_FINAL_9.189_SECONDS",
+    "build": "PASS_FINAL",
+    "independentReview": "APPROVED_FINAL_PROFILE_AND_SHORTER_NATIVE_CAP_API",
+    "reds": [
+      {
+        "name": "Missing IMAGE scope factory",
+        "failed": 11,
+        "passed": 0,
+        "seconds": 5.685
+      },
+      {
+        "name": "First IMAGE scope implementation",
+        "failed": 2,
+        "passed": 24,
+        "total": 26,
+        "seconds": 6.854,
+        "causes": [
+          "Missing fifth HEAD did not reject successful sealing; fixed full success preconditions.",
+          "Test expected one local cleanup retry to subscribe to asynchronous rm completion; corrected to bounded explicit original retry polling."
+        ]
+      },
+      {
+        "name": "Long scope deadline and invalid native gate",
+        "failed": 2,
+        "passed": 18,
+        "total": 20,
+        "seconds": 4.402,
+        "causes": [
+          "Scope60s/gate50s exceeded native prepared30s boundary.",
+          "Infinity was coerced by Math.min instead of rejected."
+        ],
+        "fix": "Strict finite number check and reuse original invocationDeadline minimum; no renewal."
+      },
+      {
+        "name": "Unexpected HEAD body test ordering",
+        "failed": 1,
+        "passed": 2,
+        "total": 3,
+        "seconds": 9.624,
+        "classification": "HARNESS_EXPECTATION; original adapter awaits actual body close before successful HEAD, not an immediate rejection."
+      }
+    ],
+    "configuredShortCap": {
+      "red": {
+        "failed": 2,
+        "passed": 21,
+        "total": 23,
+        "seconds": 4.459,
+        "scope": "Before strengthening delayed-gate must-be-called assertion"
+      },
+      "strengthenedRed": {
+        "failed": 3,
+        "passed": 20,
+        "total": 23,
+        "seconds": 4.467,
+        "scope": "Executed after a failed CRLF edit anchor; no source amendment was applied by failed edit"
+      },
+      "green": {
+        "passed": 23,
+        "seconds": 4.785
+      },
+      "fix": "Accepted original prototype observationDeadline(limit) snapshots genuine constructor cap once; reuse exact absolute bound after fresh finite gate. Preserves strict prepareObserved contract."
+    },
+    "nativeTextHTTPCompatibility": {
+      "passed": 2,
+      "skipped": 14,
+      "total": 16,
+      "seconds": 70.372,
+      "scope": "Genuine UTF-8 normalization to READY/source ORPHAN and historical STATUS without another producer; original native HTTP/auth and exact TEST owned PostgreSQL, synthetic SDK only; independently removed random schema with namespace absence."
+    }
+  },
+  "priorWorkspace": {
+    "pr": 232,
+    "head": "ba83c082d67c6e5e8dd7e38b56e63f9a25fd0e40",
+    "main": "17de1cf69bad5b5686929ca3ff7015cb76627a84",
+    "tree": "63525dfcbb5f78fa85c8b0206a982345c8e628b6",
+    "prCI": 46386899507,
+    "mainCI": 46387017153,
+    "conclusion": "SUCCESS",
+    "treeEqual": true,
+    "cleanup": "REMOTE_LOCAL_BRANCH_DELETED_PRUNED"
+  },
+  "scope": {
+    "profile": "Explicit IMAGE factory; default TEXT remains64KiB/four reads. IMAGE source/normalized4MiB, thumbnail256KiB/five reads.",
+    "native": "Original blocked ticket at factory before claimCOMMIT; known scope.activate required. Complete observed source bytes/hash before one genuine original ImageProcessor prepare/run.",
+    "closures": "Native SUCCESS, five successful SDK reads/bodies, ALLOW, two separately variant/output-bound positive PUT/local closures for successful seal. Retirement stops starts but observes original late work.",
+    "cleanup": "Original retained native invocation only; bounded explicit retry of exact known owned directory. No source/claim/job allocation, provider activation or generic process scan."
+  },
+  "notRun": [
+    "Complete IMAGE allocation/publication/cleanup/status canonical graph and manager/service SQL/native HTTP proof",
+    "VIDEO and restart/recovery integrations",
+    "Actual TEST boot/deployment/provider/private-access/resource/physical cleanup/natural seven-day acceptance",
+    "Phases003-006 and complete Phase30 closeout"
+  ],
+  "stopBefore": 31
+}

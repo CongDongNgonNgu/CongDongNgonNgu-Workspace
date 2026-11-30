@@ -9,9 +9,17 @@
     "baseDev": "d5bb86721e9f9986e524dfd6d046a1262b4f0896",
     "head": "689c6460804910c4977e8c4e0bb537fa39536e12",
     "tree": "7efda229cd0ef315271c7799964d6a9ebc8650c8",
-    "lifecycle": "PR_OPEN_CI_PENDING",
+    "lifecycle": "MERGED_DEV_POSTMERGE_CI_PENDING",
     "ci": 46386501545,
-    "reproduction": 46386502348
+    "reproduction": 46386502348,
+    "mergedDev": "ac528e6bc1e3ded31e34ba279a516c7f8faddcff",
+    "treeEqual": true,
+    "ciConclusion": "SUCCESS",
+    "reproductionConclusion": "SUCCESS",
+    "postmergeCI": 46388739171,
+    "postmergeReproduction": 46388739108,
+    "postmergeReproductionConclusion": "SUCCESS",
+    "cleanup": "PENDING_POSTMERGE_CI"
   },
   "scope": {
     "api": "ImageProcessor prepareObserved/runObserved/retireObserved/verifyObserved; ordinary process preserved",
