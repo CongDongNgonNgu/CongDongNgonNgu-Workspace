@@ -1,0 +1,179 @@
+{
+  "phase": 30,
+  "subphase": "LNG-30-002",
+  "state": "IN_PROGRESS",
+  "acceptance": "REMEDIATE_AND_RETEST",
+  "authoredOn": "2026-11-30",
+  "backend": {
+    "branch": "feature/phase30-completed-upload-replay",
+    "baseDev": "53dad49be3a24debcd5dc9325d74fdfcf35fb4b1",
+    "lifecycle": "MERGED_DEV_POSTMERGE_CI_PENDING",
+    "pr": 114,
+    "head": "091c56767feb58b97f7a4fe0221175041e0c4ecd",
+    "tree": "31c51e57781afbb279052dd29bf05437113cb34f",
+    "initialCI": 46371777571,
+    "initialReproduction": 46371777558,
+    "initialCIConclusion": "CANCELLED_BY_FOLLOWUP_HEAD",
+    "initialReproductionConclusion": "SUCCESS",
+    "previousHead": "308608c87a7860cd8d710ee313fb176cf8a92f77",
+    "previousCI": 46371956325,
+    "previousReproduction": 46371956327,
+    "previousReproductionConclusion": "SUCCESS",
+    "ci": 46372864961,
+    "reproduction": 46372865011,
+    "reproductionConclusion": "SUCCESS",
+    "mergedDev": "d5bb86721e9f9986e524dfd6d046a1262b4f0896",
+    "treeEqual": true,
+    "ciConclusion": "SUCCESS",
+    "postmergeCI": 46384728337,
+    "postmergeReproduction": 46384728166,
+    "postmergeReproductionConclusion": "SUCCESS",
+    "cleanup": "PENDING_POSTMERGE_CI"
+  },
+  "priorWorkspace": {
+    "pr": 231,
+    "head": "41470acb129410b5fec557fb73e9e1511b9140f8",
+    "main": "dcc2f3682d6e07be772243cdeed5e5796befbdc3",
+    "tree": "831df7a2b398beedc62d6d8fe4cd43fda82fe523",
+    "prCI": 46369021429,
+    "mainCI": 46370057836,
+    "conclusion": "SUCCESS",
+    "treeEqual": true,
+    "cleanup": "REMOTE_LOCAL_BRANCH_DELETED_PRUNED"
+  },
+  "verification": {
+    "admissionAndReplayUnits": {
+      "passed": 585,
+      "suites": 38,
+      "seconds": 15.388
+    },
+    "ordinaryAndStorageUnits": {
+      "passed": 94,
+      "suites": 7,
+      "seconds": 9.282
+    },
+    "plannedOwnerUnits": {
+      "passed": 9,
+      "seconds": 4.638
+    },
+    "transportAndOwnerUnits": {
+      "passed": 21,
+      "seconds": 4.465
+    },
+    "replayServiceUnits": {
+      "passed": 7,
+      "seconds": 5.66
+    },
+    "rawReplayAdmissionSQL": {
+      "passed": 10,
+      "seconds": 25.846
+    },
+    "legacySourceAndInitialReplaySQL": {
+      "passed": 27,
+      "seconds": 277.183,
+      "scope": "19 existing controlled-source proofs and earlier eight replay admission cases"
+    },
+    "nativeReadyReplayAfterOwnedCleanup": {
+      "passed": 1,
+      "skipped": 15,
+      "seconds": 50.97,
+      "caseSeconds": 36.738,
+      "scope": "actual native HTTP/auth and owned SQL, R2 adapter with synthetic SDK transport; not actual provider cleanup"
+    },
+    "initialNativeSourceReplay": {
+      "failed": 1,
+      "passed": 10,
+      "seconds": 131.319,
+      "failure": "Test expected HTTP409 for wrong bytes; existing INTEGRITY mapping returns400. Product behavior unchanged; correction and final extended suite pending."
+    },
+    "executorMicrotaskRegression": {
+      "red": {
+        "failed": 1,
+        "passed": 21,
+        "total": 22,
+        "seconds": 6.45
+      },
+      "green": {
+        "passed": 22,
+        "seconds": 5.85
+      },
+      "finding": "Original queued thunk aborted before helper invocation left local closure unprovable. Only that actual settled thunk may attest never-dispatched helper; actual body close remains mandatory."
+    },
+    "typecheck": "PASS_FINAL_SOURCE_AND_PROOFS",
+    "build": "PASS_FINAL_PRODUCTION_AND_NATIVE_PROOFS_BEFORE_LAST_DRAIN_WAIT_ONLY_CHANGE",
+    "independentReview": "APPROVED_AFTER_MICROTASK_RACE_FIX; SERVICE_BINDER_READY_PROOF_AND_FINAL_NATIVE_OBSERVATION_REVIEWED",
+    "finalNativeAndLegacySQL": "LOCAL_SOURCE_PROOFS_PASS_WITH_SCOPES_RECORDED",
+    "combinedNativeTextAndAdmissionSQL": {
+      "passed": 41,
+      "suites": 3,
+      "seconds": 417.925,
+      "scope": "native TEXT16 including new historical READY replay; existing STATUS admission15; replay admission10",
+      "nativeTextSuiteSeconds": 353.313,
+      "statusAdmissionSeconds": 40.459,
+      "replayAdmissionSeconds": 23.901
+    },
+    "ordinaryUploadServiceSQL": {
+      "passed": 16,
+      "seconds": 89.997
+    },
+    "extendedNativeSourceBeforeFinalProofCorrections": {
+      "passed": 15,
+      "failed": 2,
+      "total": 17,
+      "seconds": 279.226,
+      "failures": [
+        "Wrong-byte test checked an asynchronously in-flight original cleanup after one manual retry; proof now awaits bounded actual settlement.",
+        "Natural expiry may produce bounded HTTP408 rather than503; proof now observes immutable DB expiry separately from the30s body bound."
+      ],
+      "scope": "Earlier compiled snapshot before history case, coherent fixture isolation and separate normal quota assertions; production behavior unchanged"
+    },
+    "drainProofCorrection": "Bounded monotonic15s wait for actual original cleanup replaces600ms test observation bound; actual SQL and product limits unchanged.",
+    "extendedNativeSource18BeforeFinalHelperProof": {
+      "passed": 16,
+      "failed": 2,
+      "total": 18,
+      "seconds": 302.083,
+      "scope": "Includes coherent exact-owned full fixture reset, normal product-rate assertions and unknown creator ACK/history case; compiled before15s drain-wait correction",
+      "failures": [
+        "Wrong-byte cleanup still in flight after old600ms observation window.",
+        "Post-response readableDidRead may be set by Node automatic req._dump(), so it is not a spool-intake observation."
+      ],
+      "rootCauseEvidence": "Actual installed Nodev24.18.0 builtin _http_server responseOnFinish calls req._dump() when application has not consumed/resumed request. Replace post-response assumption with transparent original helper invocation observation; keep actual input-close/capacity checks."
+    },
+    "finalSourceHTTPProof": {
+      "passed": 9,
+      "skipped": 9,
+      "total": 18,
+      "seconds": 229.956,
+      "scope": "Final affected helper/drain/history cases. Nine untouched source guard/custody cases passed in preceding18-case snapshot; not a single final18/18 run."
+    },
+    "originalHelperProof": "Transparent Jest spy delegates original withAttachmentUpload; asserts actual helper invocation count rather than Node post-response readableDidRead; source/SDK/SQL and actual-close/capacity gates unchanged.",
+    "plannedConcurrentReplaySQL": {
+      "passed": 2,
+      "skipped": 18,
+      "seconds": 23.159,
+      "scope": "Final test matrix verifies both ordinary and explicitly planned distinct owners: one concurrent admission, exact retained owner, no expired takeover, unchanged state/object count, exact quiesced settlement"
+    },
+    "ordinaryUploadLedgerSQL": {
+      "passed": 19,
+      "seconds": 72.601,
+      "scope": "Before test-only ordinary/planned concurrency matrix extension; all product source final"
+    }
+  },
+  "scope": {
+    "declaration": "Explicit COMPLETE creator plus finite distinct REPLAY_OWNER slots; legacy behavior preserved",
+    "mode": "Immutable optional canonical/SQL CREATE_SOURCE/COMPLETED_REPLAY; tooling DDL only",
+    "history": "Known original PENDING ACK, same-active-run private registry; survives FINALIZE and source deletion without custody transfer",
+    "closure": "Actual original input close plus actual helper settlement and owned local directory removal; cancellation and timeout are not quiescence",
+    "resources": "Own replay intake/capacity and normal upload rate/full conservative ingress; no SDK or source/claim/supervisor/job allocation; no extra read rate"
+  },
+  "notRun": [
+    "Actual TEST deployment/boot acceptance",
+    "Actual provider/private-access/resource matrix",
+    "Phase002 runtime-owned product SQL/R2 physical cleanup and independent namespace absence (owned proof-schema cleanup is separate)",
+    "Natural seven-day history",
+    "Remaining IMAGE/VIDEO and restart/recovery integration",
+    "Phases003-006 and complete closeout"
+  ],
+  "stopBefore": 31
+}
