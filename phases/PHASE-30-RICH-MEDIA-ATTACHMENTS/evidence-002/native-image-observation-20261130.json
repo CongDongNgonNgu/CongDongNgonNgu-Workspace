@@ -1,0 +1,86 @@
+{
+  "phase": 30,
+  "subphase": "LNG-30-002",
+  "state": "IN_PROGRESS",
+  "acceptance": "REMEDIATE_AND_RETEST",
+  "authoredOn": "2026-11-30",
+  "backend": {
+    "pr": 115,
+    "baseDev": "d5bb86721e9f9986e524dfd6d046a1262b4f0896",
+    "head": "689c6460804910c4977e8c4e0bb537fa39536e12",
+    "tree": "7efda229cd0ef315271c7799964d6a9ebc8650c8",
+    "lifecycle": "PR_OPEN_CI_PENDING",
+    "ci": 46386501545,
+    "reproduction": 46386502348
+  },
+  "scope": {
+    "api": "ImageProcessor prepareObserved/runObserved/retireObserved/verifyObserved; ordinary process preserved",
+    "ownership": "One original opaque invocation and exact owner. Preparation reserves native custody before bounded copy. Copied/foreign/reused handles fail.",
+    "dispatch": "Original immutable signal and monotonic deadline, closed own-DATA options, fresh trusted gate returning no-later absolute bound, synchronous check at actual spawn.",
+    "success": "Actual original STARTED result identity, independent length/SHA256 of each output plus scalars, actual task/child/output/directory closure.",
+    "retirement": "Synchronous permanent dispatch seal; QUIET/RETAINED. Unknown allocation/spawn/removal acknowledgement retains native guard and possibly live files. Only original known directory retried after actual task/child close. No PID reconstruction or namespace scan.",
+    "compatibility": "Ordinary worker, validation, environment/resource/output limits preserved; unresolved observed custody blocks another ordinary job.",
+    "lateSignals": "Closed child cannot receive kill from late IPC or asynchronous proc sample."
+  },
+  "verification": {
+    "finalProcessorSuites": {
+      "passed": 36,
+      "suites": 2,
+      "seconds": 12.843,
+      "composition": "20 ordinary/compiled-worker cases +16 observed lifecycle cases"
+    },
+    "compiledRealWorker": "PASS_THREE_MEGAPIXEL_OBSERVED_OUTPUT_WITH_ORIGINAL_GATE_AND_SUCCESS_PROVENANCE",
+    "typecheck": "PASS_FINAL",
+    "build": "PASS_FINAL",
+    "diff": "PASS_FINAL",
+    "independentApiSourceAndTestReviews": "APPROVED",
+    "redReceipts": [
+      {
+        "name": "Initial test harness import spy error",
+        "failed": 9,
+        "passed": 0,
+        "seconds": 6.157,
+        "classification": "HARNESS_FAILURE_NOT_IMPLEMENTATION_RED"
+      },
+      {
+        "name": "Original opaque API absent after correcting module spy import",
+        "failed": 9,
+        "passed": 0,
+        "seconds": 4.36,
+        "classification": "GENUINE_EXECUTABLE_RED"
+      },
+      {
+        "name": "Prepared input shutdown retirement",
+        "failed": 1,
+        "passed": 13,
+        "seconds": 4.432
+      },
+      {
+        "name": "Output boundary redistribution with equal concatenation",
+        "failed": 1,
+        "passed": 13,
+        "seconds": 4.409
+      },
+      {
+        "name": "Unknown synchronous spawn acknowledgement prematurely quiet",
+        "failed": 1,
+        "passed": 14,
+        "seconds": 4.278
+      },
+      {
+        "name": "Stale diagnostic signalled closed child",
+        "failed": 1,
+        "passed": 15,
+        "seconds": 4.4
+      }
+    ]
+  },
+  "notRun": [
+    "Complete controlled IMAGE allocation/publication and thumbnail cleanup/observation integration",
+    "VIDEO durable OS identity and inner command freshness",
+    "Actual TEST deployment/boot/provider/private-access/resource matrix",
+    "Actual runtime-owned product SQL/R2 physical cleanup and natural seven-day history",
+    "Phases003-006 and closeout"
+  ],
+  "stopBefore": 31
+}

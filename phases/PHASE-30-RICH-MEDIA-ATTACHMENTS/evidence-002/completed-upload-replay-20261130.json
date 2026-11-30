@@ -7,7 +7,7 @@
   "backend": {
     "branch": "feature/phase30-completed-upload-replay",
     "baseDev": "53dad49be3a24debcd5dc9325d74fdfcf35fb4b1",
-    "lifecycle": "MERGED_DEV_POSTMERGE_CI_PENDING",
+    "lifecycle": "MERGED_DEV_POSTMERGE_VERIFIED",
     "pr": 114,
     "head": "091c56767feb58b97f7a4fe0221175041e0c4ecd",
     "tree": "31c51e57781afbb279052dd29bf05437113cb34f",
@@ -28,7 +28,8 @@
     "postmergeCI": 46384728337,
     "postmergeReproduction": 46384728166,
     "postmergeReproductionConclusion": "SUCCESS",
-    "cleanup": "PENDING_POSTMERGE_CI"
+    "cleanup": "REMOTE_LOCAL_BRANCH_WORKTREE_DELETED_PRUNED",
+    "postmergeCIConclusion": "SUCCESS"
   },
   "priorWorkspace": {
     "pr": 231,

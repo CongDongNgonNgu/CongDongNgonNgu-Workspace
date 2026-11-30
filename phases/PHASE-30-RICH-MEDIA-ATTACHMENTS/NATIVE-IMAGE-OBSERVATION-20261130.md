@@ -1,0 +1,13 @@
+# Original native IMAGE observation - 2026-11-30
+
+Phase30-002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. [Contract](NATIVE-PROCESS-OBSERVATION-CONTRACT-20261130.md), [evidence](evidence-002/native-image-observation-20261130.json), [Backend PR115](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/115). Source foundation only; CI pending.
+
+ImageProcessor now owns one opaque prepared invocation before copying bounded input. The same original guard covers prepared/running/unresolved work and denies another ordinary job. Own-DATA options snapshot exact owner, signal, nonrenewing monotonic deadline and trusted admission. runObserved consumes the existing reservation, rechecks returned no-later gate deadline immediately before dispatch, and records actual spawn/close, output work and owned directory closure.
+
+SUCCESS requires an actual original STARTED result object with separately framed output lengths/digests and scalar metadata. Never-started/failed quiet grants no successful processing. retireObserved permanently seals dispatch synchronously and returns QUIET/RETAINED without awaiting hung work. Unknown allocation/spawn/removal acknowledgement retains original files/native capacity. Only that original invocation may retry its known directory after task and child closure. Stale old retirement cannot clear another guard; late IPC/proc samples cannot signal a closed child.
+
+Independent review found an ambiguous combined hash: moving the normalized/thumbnail split preserved concatenated bytes. A genuine failing test led to independent per-output size/hash framing. Other genuine RED fixes cover prepared shutdown, unknown synchronous spawn acknowledgement and late diagnostics. Harness import-spy failures are recorded separately from implementation RED.
+
+Final36 tests across2 suites passed12.843s, including ordinary processing and a compiled real observed three-megapixel worker with unchanged192MiB watchdog,4MiB normalized,256KiB thumbnail and320px edge limits. Final typecheck/build/diff and independent API/source/proof reviews passed. Head689c646/tree7efda229; required CI/reproduction pending.
+
+No route/config/provider/format activation, controlled IMAGE publication or VIDEO implementation. Next integrate original invocation observation into controlled processing with complete normalized/thumbnail roles and cleanup jobs, then VIDEO with durable original descendant identity and finite per-inner-command admission. Actual Linux runtime/provider/resources/private-access/physical cleanup/natural seven-day acceptance remains separate, then003-006 and full closeout. STOP before31.

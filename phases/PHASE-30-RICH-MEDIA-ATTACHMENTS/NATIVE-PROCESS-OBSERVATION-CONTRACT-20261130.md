@@ -1,6 +1,6 @@
 # Original native process observation - 2026-11-30
 
-IMAGE_EXECUTABLE_API_ACCEPTED_SOURCE_DESIGN after independent review; implementation IN_PROGRESS. VIDEO durable descendant identity and per-inner-command admission remain unresolved. Purpose, deadline, retained prepared/native custody and exact original ownership requirements are mandatory below. Next source foundation for controlled IMAGE then VIDEO after completed-upload replay lifecycle. Phase30-002 remains IN_PROGRESS; this draft grants no deployment/provider/process activation and does not complete either format.
+IMAGE_EXECUTABLE_API_ACCEPTED_SOURCE_DESIGN after independent review; implementation source/proofs published in Backend PR115; CI/lifecycle pending. VIDEO durable descendant identity and per-inner-command admission remain unresolved. Purpose, deadline, retained prepared/native custody and exact original ownership requirements are mandatory below. Next source foundation for controlled IMAGE then VIDEO after completed-upload replay lifecycle. Phase30-002 remains IN_PROGRESS; this draft grants no deployment/provider/process activation and does not complete either format.
 
 ## Established gap
 
