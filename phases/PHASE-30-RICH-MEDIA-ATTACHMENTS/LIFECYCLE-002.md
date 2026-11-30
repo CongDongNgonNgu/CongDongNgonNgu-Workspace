@@ -1,3 +1,7 @@
+# Controlled TEXT source/proof checkpoint - 2026-11-30
+
+Phase30-002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. Backend PR112/head f4756075 implements genuine controlled TEXT READY, original processing observations and exact planned cleanup.416 admission,25 ordinary units,76 storage/observation,30 controlled/internal SQL plus1 reciprocal constraint,21 legacy SQL and6 final native HTTP tests PASS; type/lint/build/diff and independent reviews PASS. PR CI46333968710/reproduction46333968655 IN_PROGRESS; merge/postmerge/temporary cleanup pending. No runtime/provider/physical cleanup/natural seven-day acceptance. See CONTROLLED-TEXT-FINALIZE-20261130.md and evidence-002/controlled-text-finalize-20261130.json. Full Phase30 objective remains active.
+
 # Source custody checkpoint - 2026-11-28
 
 Phase30-002 IN_PROGRESS/REMEDIATE_AND_RETEST;003+ NOT_STARTED. Backend PR111 merged TEST dev91224e3 with equal reviewed tree1e0c2d2; PR/dev CI and reproduction SUCCESS, temporary remote/local branch and clean worktree deleted. Original source quiescence and exact PENDING acknowledgement recovery verified by394 admission tests,40 actual SQL and9 native HTTP proofs; type/lint/build/diff and independent reviews PASS. No FINALIZE/restart/runtime/provider acceptance. Workspace227 main8dac9a7/treec1e242e/CI46094293546/cleanup verified. Controlled TEXT FINALIZE implementation continues under DEC043; all remaining Phase30 gates stay open. See SOURCE-CUSTODY-20261128.md and evidence-002/source-custody-20261128.json.
