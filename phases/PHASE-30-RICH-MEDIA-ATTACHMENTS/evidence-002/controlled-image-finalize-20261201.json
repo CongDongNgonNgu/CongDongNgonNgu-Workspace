@@ -7,7 +7,13 @@
   "backend": {
     "branch": "feature/phase30-controlled-image-finalize",
     "baseDev": "abcc308bb10aaf5d9c375d97ff9dc042c8a564a8",
-    "lifecycle": "UNCOMMITTED_IMPLEMENTATION_IN_PROGRESS"
+    "lifecycle": "READY_FOR_REVIEW_FINAL_HEAD_CI_PENDING",
+    "head": "1104de7ff65ae6b76e4965aad0df9213b7d83fdc",
+    "tree": "4d0cc87e63aaf2e25f648a5399cad2dcf8d277e5",
+    "pr": 117,
+    "url": "https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/117",
+    "ci": 46560062683,
+    "reproduction": 46560062627
   },
   "verification": {
     "declarationAdmission": {
@@ -71,8 +77,8 @@
       "text9Seconds": 37.438,
       "scope": "Actual paired prelisted objects/claims/supervision SQL, rollback second binding/final singleton, actualCOMMIT acknowledgement loss. Synthetic source/native proof inputs; no actual provider/controlled native runtime."
     },
-    "typecheck": "PASS_BEFORE_NATIVE_SQL_INTEGRATION",
-    "independentReviews": "DECLARATION_BOUNDARY_ATOMIC_PREPARATION_RESOLVER_COMPLETE_CLEANUP_DDL_AND_ISSUANCE_APPROVED; SHARED_ENGINE_REVIEW_FOUND_OPAQUE_ALIAS_FIXED_WITH_EXECUTABLE_RED_GREEN; FULL_SERVICE_NATIVE_SQL_HTTP_PENDING",
+    "typecheck": "PASS",
+    "independentReviews": "COMPLETE_DECLARATION_CLEANUP_SCHEMA_ATOMIC_PREPARATION_SOURCE_CUSTODY_RESOLVER_ISSUANCE_SHARED_ENGINE_SERVICE_STATUS_AND_NATIVE_PROOF_REVIEW_APPROVED; SOURCE_SCOPE_ONLY",
     "pureImageProfileResolver": {
       "red": {
         "failed": 3,
@@ -127,14 +133,118 @@
         "seconds": 5.742,
         "scope": "TEXT12/IMAGE25 continuation, source custody44, resolver18, atomic preparation11. Unit SQL projections do not attest actual native/provider runtime."
       }
-    }
+    },
+    "affectedUnitsFinal": {
+      "passed": 839,
+      "suites": 53,
+      "seconds": 10.708
+    },
+    "build": "PASS",
+    "diffcheck": "PASS",
+    "compiledImageDomainSQL": {
+      "passed": 6,
+      "suites": 1,
+      "seconds": 162.836,
+      "cases": [
+        "paired READY exact SOURCE ORPHAN",
+        "moderation REJECT source-only jobs",
+        "actual processing COMMIT acknowledgement lost",
+        "actual paired-artifact COMMIT acknowledgement lost",
+        "actual publication COMMIT acknowledgement lost",
+        "second supervision binding rolls back both derivatives"
+      ],
+      "scope": "Original compiled worker, actual owned SQL and original R2 adapter; SDK transport is synthetic."
+    },
+    "lateSecondDerivativePut": {
+      "passed": 1,
+      "skipped": 6,
+      "total": 7,
+      "seconds": 39.115,
+      "scope": "Original SDK promise remains STARTED after foreground cancellation, original singleton retained/jobs0; exact3jobs only after that same promise actually rejects. Focused run, not one final7/7 run."
+    },
+    "nativeImageHTTP": {
+      "passed": 7,
+      "suites": 1,
+      "seconds": 197.429,
+      "cases": [
+        "paired READY + historical STATUS without another SDK/job",
+        "cold ordinary runtime rejects opaque context",
+        "current session denied before STATUS bind",
+        "completed upload replay after pairedREADY and exact synthetic source cleanup",
+        "busy PENDING STATUS while original source HEAD blocked",
+        "historical REJECTED STATUS after actual worker/moderation",
+        "session revoked between successful sourceHEAD and GET, noGET orworker"
+      ],
+      "scope": "Real native HTTP/auth/parser/accounting, owned SQL and compiled actual image worker; synthetic SDK only."
+    },
+    "legacyTextAfterSharedEngine": {
+      "passed": 1,
+      "skipped": 25,
+      "total": 26,
+      "seconds": 35.483
+    },
+    "failedReceipts": [
+      {
+        "failed": 1,
+        "passed": 1,
+        "total": 2,
+        "seconds": 56.636,
+        "cause": "SQL fixture reused one configured singleton across different declarations/processor; each pipeline now has its original separate RunLedger."
+      },
+      {
+        "failed": 5,
+        "passed": 1,
+        "total": 6,
+        "seconds": 167.478,
+        "cause": "Actual IMAGE moderation retirement failed because product lifecycle.rejectProcessing allowed only2deferredIDs. Fixed IMAGE-specific3, TEXT2 unchanged. First failed retirement retainedsingleton and affected later fixtures."
+      },
+      {
+        "failed": 1,
+        "passed": 5,
+        "total": 6,
+        "seconds": 156.033,
+        "cause": "Processing-commit retirement was still actually executing remote quota SQL at one-second proof-poll deadline; no product timeout changed. Bounded monotonic30s polling same original task gives final6PASS."
+      },
+      {
+        "failed": 1,
+        "skipped": 5,
+        "seconds": 31.956,
+        "cause": "Focused diagnostic confirmed original retirement still advancing SQL. Another28.886s run used unchanged one-second test after an edit guard rejected indentation anchor; corrected guard then applied30s original-task polling."
+      },
+      {
+        "failed": 2,
+        "passed": 1,
+        "total": 3,
+        "seconds": 88.853,
+        "cause": "HTTP proof read body.state instead established body.data.state; logout response mock lacked append. No product behavior change."
+      },
+      {
+        "failed": 1,
+        "passed": 2,
+        "total": 3,
+        "seconds": 95.699,
+        "cause": "Remaining multiline logout mock was still clearCookie after initial replacement missed formatting; corrected append. Expanded final7PASS197.429."
+      }
+    ]
   },
   "remaining": [
-    "Complete configured shared TEXT/IMAGE continuation, service integration and STATUS/HTTP factory wiring; verify original closures/unknown outcomes",
-    "Actual compiled native IMAGE to both READY derivatives and uncertainty/ACL/cancel/cleanup proofs",
-    "VIDEO and restart/recovery",
-    "Actual TEST boot/deployment/provider/private-access/resources/physicalcleanup/natural7day gates",
-    "Phases003-006 and full closeout"
+    "Required final-head CI/artifact reproduction, source merge/dev verification and temporary-branch cleanup",
+    "IMAGE original-window expiry and actual late child/output/removal integration proofs",
+    "VIDEO original-descendant identity and finite inner-command admission, then controlled publication",
+    "Restart/recovery and full finite TEST boot/deployment/provider/private-access/resource matrix",
+    "Real exact-owned physical cleanup and natural seven-day retention",
+    "Phases003-006 and requirement-by-requirement closeout"
   ],
-  "stopBefore": 31
+  "stopBefore": 31,
+  "workspaceLifecycle": {
+    "pr233": {
+      "reviewedHead": "3699c909f8438af27f626978737b950fb5c278b3",
+      "tree": "6b66a0a1bf597b2ed406bc15ae419ce2eff85169",
+      "mergedMain": "df23dde6608ffb242a688dc97759c4efc9e1546b",
+      "prCI": 46557564495,
+      "mainCI": 46557626163,
+      "conclusion": "SUCCESS",
+      "cleanup": "REMOTE_LOCAL_BRANCH_DELETED_PRUNED"
+    }
+  }
 }
