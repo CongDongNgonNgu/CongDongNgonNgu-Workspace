@@ -1,3 +1,7 @@
+# Parent port integrated / default verification pending - 2026-12-01
+
+Phase30-002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. Backend12517/17 actual native cases0skip5323.464362ms and CI46607296807/repro46607296876 SUCCESS; merged dev1261e28/equal reviewed tree9dab927. Its postCI46609773394 CANCELLED/SUPERSEDED by reviewed124; postrepro46609773319 SUCCESS. Backend12410/10 actual compiled-parent cases0skip2989.189561ms and CI46607463439/repro46607463527 SUCCESS; merged TEST dev9d3deef0f0d04cbf632aaca07e0ff92dfb047eb1/equal reviewed treec7f7122a5da3ed1b88ce497d1a694e325087db7b. Current default CI46611369696 IN_PROGRESS/repro46611369678 SUCCESS. Retain merged123/125/124 branches/worktrees until corrected superseding default checks pass. Original post123 failure and first parent-port failure remain preserved; no blind rerun or CI bypass. Workspace237 main9206668/equal treec3651eb, PR/mainCI46608879086/46609144628 SUCCESS, temporary branch deleted remotely/locally and pruned. No runtime/VIDEO/provider/wholePhase30 acceptance; all original TEST/private-access/resources/physical cleanup/natural seven-day/003-006 gates remain. Production mainfeae4e2c186795f1b1a4034e84f3fccd86330906 unchanged. STOP before31.
+
 # Original native parent observer checkpoint
 
 Phase30-002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. No VIDEO/runtime/provider/Production acceptance or public-flag/global-worker activation. The full completion plan and actual TEST/private-access/resources/physical cleanup/natural seven-day history remain required; STOP before31.
