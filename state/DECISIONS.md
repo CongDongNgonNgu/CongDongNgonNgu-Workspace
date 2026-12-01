@@ -350,3 +350,9 @@ Use [native observation foundation](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/NA
 **Date:** 2026-11-30. **Status:** ACCEPTED_SOURCE_DESIGN; IMPLEMENTATION_IN_PROGRESS.
 
 Use [IMAGE contract](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/CONTROLLED-IMAGE-FINALIZE-CONTRACT-20261130.md). Full configured IMAGE must preserve TEXT while matching eight producer roles, two original derivative tuples and three separately prelisted cleanup kinds. A scope-owned original native ticket exists before processing-claim COMMIT; never-prepared retirement permanently closes future dispatch, and no absent object/claim/job is fabricated after rollback. SUCCESS preserves original native success, while failure closes starts and observes original late closure. First source cut PR116 implements IMAGE processing observations only; full IMAGE manager/service/canonical SQL graph and runtime acceptance remain open.
+
+## DEC-048 - Closed VIDEO inner-command admission protocol
+
+**Date:** 2026-12-01. **Status:** ACCEPTED_PROTOCOL_SOURCE_DESIGN; ORIGINAL_OS_OBSERVATION_NOT_IMPLEMENTED.
+
+Use [closed VIDEO command contract](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/VIDEO-COMMAND-ADMISSION-CONTRACT-20261201.md). Parent-selected finite ten-command offers include GNU time version verification. Synchronously consume original-channel requests before admission, latch MAYBE_SENT before transport, never retry an uncertain permit, and advance only after the captured original command-close observer. Seal blocks all late grants permanently. Protocol bookkeeping is not native STARTED/quiet/SUCCESS or an OS/process/provider grant. Actual Linux descendant identity, worker integration and runtime acceptance remain separate mandatory work.
