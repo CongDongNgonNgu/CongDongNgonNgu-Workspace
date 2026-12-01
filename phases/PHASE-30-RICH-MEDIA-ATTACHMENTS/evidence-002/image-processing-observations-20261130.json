@@ -7,12 +7,22 @@
   "backend": {
     "branch": "feature/phase30-image-processing-observations",
     "baseDev": "ac528e6bc1e3ded31e34ba279a516c7f8faddcff",
-    "lifecycle": "PR_OPEN_LOCAL_SOURCE_PROOFS_VERIFIED_CI_PENDING",
+    "lifecycle": "MERGED_DEV_POSTMERGE_VERIFIED",
     "pr": 116,
     "head": "a76c43115d13f8b85ac1a83234919f43bd011aca",
     "tree": "340ff01777edd6ab8ed370f398a3718d3f5abec5",
     "ci": 46389722492,
-    "reproduction": 46389722429
+    "reproduction": 46389722429,
+    "mergedDev": "abcc308bb10aaf5d9c375d97ff9dc042c8a564a8",
+    "treeEqual": true,
+    "ciConclusion": "SUCCESS",
+    "reproductionConclusion": "SUCCESS",
+    "postmergeCI": 46551803497,
+    "postmergeCIConclusion": "SUCCESS",
+    "postmergeReproduction": 46551803219,
+    "postmergeReproductionConclusion": "SUCCESS",
+    "cleanup": "REMOTE_LOCAL_BRANCH_WORKTREE_DELETED_PRUNED",
+    "primaryDev": "CLEAN"
   },
   "verification": {
     "storageAndProcessor": {
