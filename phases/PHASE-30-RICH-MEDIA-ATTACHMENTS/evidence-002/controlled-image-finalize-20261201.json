@@ -7,13 +7,29 @@
   "backend": {
     "branch": "feature/phase30-controlled-image-finalize",
     "baseDev": "abcc308bb10aaf5d9c375d97ff9dc042c8a564a8",
-    "lifecycle": "READY_FOR_REVIEW_FINAL_HEAD_CI_PENDING",
-    "head": "1104de7ff65ae6b76e4965aad0df9213b7d83fdc",
-    "tree": "4d0cc87e63aaf2e25f648a5399cad2dcf8d277e5",
+    "lifecycle": "MERGED_DEV_POSTMERGE_CI_AND_TEMPORARY_CLEANUP_PENDING",
+    "head": "773c1a9e12820b57cdb89fe76eaf33256e576dc9",
+    "tree": "9b9184855828254d39f3df408a684d81a9235d41",
     "pr": 117,
     "url": "https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/117",
-    "ci": 46560062683,
-    "reproduction": 46560062627
+    "ci": 46561977078,
+    "reproduction": 46561977019,
+    "earlierReviewedHead": {
+      "head": "1104de7ff65ae6b76e4965aad0df9213b7d83fdc",
+      "tree": "4d0cc87e63aaf2e25f648a5399cad2dcf8d277e5",
+      "ci": 46560062683,
+      "reproduction": 46560062627,
+      "conclusion": "SUCCESS_BUT_NEW_ACTUAL_LIFETIME_PROOF_FOUND_BLOCKING_FOREGROUND_CANCELLATION",
+      "merged": false
+    },
+    "reproductionConclusion": "SUCCESS",
+    "mergedDev": "4c14bc9f90cc86bc98bc237ba310560bcaed46d1",
+    "mergedTree": "9b9184855828254d39f3df408a684d81a9235d41",
+    "ciConclusion": "SUCCESS",
+    "postmergeCI": 46563984343,
+    "postmergeReproduction": 46563984390,
+    "postmergeConclusion": "PENDING",
+    "cleanup": "PENDING_REQUIRED_POSTMERGE_CHECKS"
   },
   "verification": {
     "declarationAdmission": {
@@ -225,11 +241,62 @@
         "seconds": 95.699,
         "cause": "Remaining multiline logout mock was still clearCookie after initial replacement missed formatting; corrected append. Expanded final7PASS197.429."
       }
-    ]
+    ],
+    "nativeForegroundFix": {
+      "actualRed": {
+        "failed": 1,
+        "passed": 1,
+        "total": 2,
+        "seconds": 105.648,
+        "scope": "Actual compiled native original rm pending: foreground abort did not finish. Initial expiry positive not yet distinguished fromSDK10s."
+      },
+      "unitRed": {
+        "failed": 1,
+        "passed": 23,
+        "total": 24,
+        "seconds": 4.683
+      },
+      "initialUnitGreen": {
+        "passed": 24,
+        "seconds": 4.478
+      },
+      "finalDeadlineAndAbortUnits": {
+        "passed": 25,
+        "seconds": 5.254,
+        "detectOpenHandles": "PASS",
+        "scope": "Both cancellation and native constructor deadline before sealing. Losing proof-race timer now cleared; no open-handle diagnostic."
+      },
+      "originalWorkerAndScopeRegression": {
+        "passed": 61,
+        "suites": 3,
+        "seconds": 13.034
+      },
+      "affectedUnits": {
+        "passed": 841,
+        "suites": 53,
+        "seconds": 15.924,
+        "scope": "One-second Jest exit warning came from losing test timer subsequently cleared in final25; actual build/type/diffPASS."
+      },
+      "actualLifetimeGreen": {
+        "passed": 2,
+        "seconds": 98.536,
+        "scope": "Natural unchanged originalDBwindow beforeSDK10s cap, original HEAD held; actual original native owned removal pending thenactualrm. No fakequiescence."
+      },
+      "review": "INDEPENDENT_SOURCE_AND_LIFETIME_PROOF_REVIEW_APPROVED",
+      "fullDomainAndHTTPAfterFix": {
+        "passed": 14,
+        "suites": 2,
+        "seconds": 408.748,
+        "http7Seconds": 214.234,
+        "domain7Seconds": 194.298,
+        "scope": "Actual compiled image worker plus original native HTTP/auth/parser/accounting and owned SQL. Original SDK transport remains synthetic. Same final code head773c1a9; no live proof process remains."
+      },
+      "lifetimeWorktreeCleanup": "INTEGRATED_AT_EXACT_COMMIT773C1A9_IN_PR117; CLEAN_LOCAL_FOLLOWUP_BRANCH_AND_WORKTREE_REMOVED; NODE_MODULES_JUNCTION_ONLY_DELETED_TARGET_PRESERVED"
+    }
   },
   "remaining": [
-    "Required final-head CI/artifact reproduction, source merge/dev verification and temporary-branch cleanup",
-    "IMAGE original-window expiry and actual late child/output/removal integration proofs",
+    "Required post-merge CI/reproduction and temporary IMAGE branch/worktree cleanup; remote TESTdev tree verified",
+    "Original actual late child closure integration and full deployed IMAGE resources/access matrix",
     "VIDEO original-descendant identity and finite inner-command admission, then controlled publication",
     "Restart/recovery and full finite TEST boot/deployment/provider/private-access/resource matrix",
     "Real exact-owned physical cleanup and natural seven-day retention",
