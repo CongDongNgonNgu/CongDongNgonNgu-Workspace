@@ -1,0 +1,140 @@
+{
+  "phase": 30,
+  "subphase": "LNG-30-002",
+  "state": "IN_PROGRESS",
+  "acceptance": "REMEDIATE_AND_RETEST",
+  "authoredOn": "2026-12-01",
+  "backend": {
+    "branch": "feature/phase30-controlled-image-finalize",
+    "baseDev": "abcc308bb10aaf5d9c375d97ff9dc042c8a564a8",
+    "lifecycle": "UNCOMMITTED_IMPLEMENTATION_IN_PROGRESS"
+  },
+  "verification": {
+    "declarationAdmission": {
+      "passed": 597,
+      "suites": 36,
+      "seconds": 10.832
+    },
+    "initialImageDeclarationRed": {
+      "failed": 10,
+      "passed": 11,
+      "total": 21,
+      "seconds": 6.584,
+      "scope": "After an initial test-only narrowing compile error was corrected"
+    },
+    "compatibilityDiscovery": {
+      "failed": 3,
+      "passed": 589,
+      "total": 592,
+      "seconds": 15.563,
+      "scope": "Unconditionally tagging legacy inert IMAGE changed three unrelated replay declaration plans"
+    },
+    "configuredBoundaryRed": {
+      "failed": 5,
+      "passed": 27,
+      "total": 32,
+      "seconds": 4.334,
+      "fix": "Any explicit IMAGE family or linked cleanup marker requires full controlled graph. Bare legacy single IMAGE stays inert and untagged; configured manager must reject it."
+    },
+    "coreImageAndLegacyStatusSQL": {
+      "passed": 24,
+      "suites": 2,
+      "seconds": 86.804,
+      "image9Seconds": 23.231,
+      "status15Seconds": 62.017,
+      "scope": "Explicit immutable IMAGE metadata/eight roles/single-or-status family; not complete cleanup graph yet"
+    },
+    "initialCoreSQLRed": {
+      "failed": 9,
+      "passed": 0,
+      "total": 9,
+      "seconds": 14.557,
+      "cause": "Missing finalization_format column42703; negative guards were not yet demonstrated"
+    },
+    "atomicImagePreparationUnits": {
+      "red": {
+        "failed": 1,
+        "passed": 10,
+        "total": 11,
+        "seconds": 30.181
+      },
+      "green": {
+        "passed": 11,
+        "seconds": 4.489
+      }
+    },
+    "atomicImageAndLegacyFinalizationSQL": {
+      "passed": 13,
+      "suites": 2,
+      "seconds": 55.386,
+      "image4Seconds": 17.728,
+      "text9Seconds": 37.438,
+      "scope": "Actual paired prelisted objects/claims/supervision SQL, rollback second binding/final singleton, actualCOMMIT acknowledgement loss. Synthetic source/native proof inputs; no actual provider/controlled native runtime."
+    },
+    "typecheck": "PASS_BEFORE_NATIVE_SQL_INTEGRATION",
+    "independentReviews": "DECLARATION_BOUNDARY_ATOMIC_PREPARATION_RESOLVER_COMPLETE_CLEANUP_DDL_AND_ISSUANCE_APPROVED; SHARED_ENGINE_REVIEW_FOUND_OPAQUE_ALIAS_FIXED_WITH_EXECUTABLE_RED_GREEN; FULL_SERVICE_NATIVE_SQL_HTTP_PENDING",
+    "pureImageProfileResolver": {
+      "red": {
+        "failed": 3,
+        "passed": 10,
+        "total": 13,
+        "seconds": 5.018
+      },
+      "green": {
+        "passed": 18
+      },
+      "combinedResolverAndDeclaration": {
+        "passed": 50,
+        "suites": 2,
+        "seconds": 5.34
+      },
+      "typecheck": "PASS_RESOLVER_AND_DECLARATION_SLICE",
+      "diff": "PASS",
+      "scope": "Pure bounded own-DATA snapshot/recomputed lowering, immutable configured IMAGE producer facts and exact variant/source/job/request correlation. Original mutable processor reference is preserved; no SQL, custody, native or runtime authority."
+    },
+    "completeImageCleanupDDLIndependentReview": {
+      "conclusion": "APPROVED_SOURCE_AND_PROOF_DESIGN",
+      "scope": "Exact eight-role IMAGE producer, all three prelisted cleanup kinds, max12/per-kind4, shared derivative attempt/distinct claim and supervision IDs, no-job escape rejection, immutable profiles and preserved legacy TEXT.",
+      "actualSql": {
+        "cases": 16,
+        "state": "RUNNING_NO_TERMINAL_RECEIPT",
+        "passed": null
+      },
+      "acceptance": "No completed SQL/runtime/IMAGE publication claim"
+    },
+    "completeImageSQL": {
+      "passed": 16,
+      "suites": 1,
+      "seconds": 60.548,
+      "scope": "Actual owned SQL complete IMAGE graphs, exact8/3, no-jobs denial and four graphs/twelve jobs. Prior 36-case run35pass1fixturefail95.098: four identical initiation candidates violated existing unique observable signature; fixture deduplicated shared candidate only. Legacy STATUS15 +internalcleanup5 passed that run."
+    },
+    "continuationBoundary": {
+      "initialExecutableRed": {
+        "failed": 16,
+        "seconds": 4.25,
+        "scope": "Missing configured IMAGE constructor after correcting test-only readonly mutation cast, absolute worker path and using repository ESM runner"
+      },
+      "originalIdentityAliasRed": {
+        "failed": 1,
+        "passed": 24,
+        "total": 25,
+        "seconds": 4.868,
+        "fix": "One original opaque normalized supervision allocation is shared between legacy and IMAGE projections; consuming either exhausts both aliases."
+      },
+      "focusedGreen": {
+        "passed": 110,
+        "suites": 5,
+        "seconds": 5.742,
+        "scope": "TEXT12/IMAGE25 continuation, source custody44, resolver18, atomic preparation11. Unit SQL projections do not attest actual native/provider runtime."
+      }
+    }
+  },
+  "remaining": [
+    "Complete configured shared TEXT/IMAGE continuation, service integration and STATUS/HTTP factory wiring; verify original closures/unknown outcomes",
+    "Actual compiled native IMAGE to both READY derivatives and uncertainty/ACL/cancel/cleanup proofs",
+    "VIDEO and restart/recovery",
+    "Actual TEST boot/deployment/provider/private-access/resources/physicalcleanup/natural7day gates",
+    "Phases003-006 and full closeout"
+  ],
+  "stopBefore": 31
+}
