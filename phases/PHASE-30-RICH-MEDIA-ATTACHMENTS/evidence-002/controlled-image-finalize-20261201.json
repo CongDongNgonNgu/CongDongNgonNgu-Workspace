@@ -7,7 +7,7 @@
   "backend": {
     "branch": "feature/phase30-controlled-image-finalize",
     "baseDev": "abcc308bb10aaf5d9c375d97ff9dc042c8a564a8",
-    "lifecycle": "MERGED_DEV_POSTMERGE_CI_AND_TEMPORARY_CLEANUP_PENDING",
+    "lifecycle": "MERGED_DEV_POSTMERGE_VERIFIED_TEMPORARY_BRANCH_WORKTREE_DELETED",
     "head": "773c1a9e12820b57cdb89fe76eaf33256e576dc9",
     "tree": "9b9184855828254d39f3df408a684d81a9235d41",
     "pr": 117,
@@ -28,8 +28,10 @@
     "ciConclusion": "SUCCESS",
     "postmergeCI": 46563984343,
     "postmergeReproduction": 46563984390,
-    "postmergeConclusion": "PENDING",
-    "cleanup": "PENDING_REQUIRED_POSTMERGE_CHECKS"
+    "postmergeConclusion": "SUCCESS",
+    "cleanup": "REMOTE_LOCAL_BRANCH_CLEAN_WORKTREE_DELETED_PRUNED; PRIMARY_DEV_CLEAN",
+    "postmergeCIConclusion": "SUCCESS",
+    "postmergeReproductionConclusion": "SUCCESS"
   },
   "verification": {
     "declarationAdmission": {
@@ -295,7 +297,6 @@
     }
   },
   "remaining": [
-    "Required post-merge CI/reproduction and temporary IMAGE branch/worktree cleanup; remote TESTdev tree verified",
     "Original actual late child closure integration and full deployed IMAGE resources/access matrix",
     "VIDEO original-descendant identity and finite inner-command admission, then controlled publication",
     "Restart/recovery and full finite TEST boot/deployment/provider/private-access/resource matrix",
@@ -310,6 +311,15 @@
       "mergedMain": "df23dde6608ffb242a688dc97759c4efc9e1546b",
       "prCI": 46557564495,
       "mainCI": 46557626163,
+      "conclusion": "SUCCESS",
+      "cleanup": "REMOTE_LOCAL_BRANCH_DELETED_PRUNED"
+    },
+    "pr234": {
+      "reviewedHead": "d9ae75ccafb217746e52c855123dac62ea6d49a0",
+      "tree": "a53b8b0fb8b7000395877614f99dfdabe3dd1593",
+      "mergedMain": "d223ebf99a2abc3b53cd53532985b30d6acf4dd8",
+      "prCI": 46564572363,
+      "mainCI": 46564682111,
       "conclusion": "SUCCESS",
       "cleanup": "REMOTE_LOCAL_BRANCH_DELETED_PRUNED"
     }
