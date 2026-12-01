@@ -1,5 +1,7 @@
 # Next eligible controlled VIDEO source work
 
+Latest: Backend128/129 verified through postmerge CI and remote/local cleanup at dev8c67b15. Three ordered versions are integrated; actual FD compatibility130 corrected native step is green/fullCIpending, worker131 initial13case Linux failed harness checks and repairs remain required. Next actual SOURCE_PROBE/SOURCE_DECODE must continue the same parent sequence, then five output commands/whole resource+SQL/profile+actualTEST acceptance. See NATIVE-SEQUENCE-LIFECYCLE-20261201.md; historical order below retains all runtime gates.
+
 Latest verified source: steps1/2 and the Time portion of3 are integrated through Backend126/127 at TEST devf6237b5 with full PR/postmerge CI and branch cleanup. Draft128 adds actual FFmpeg/FFprobe fixed version observers; final b471bef source/native20case stepSUCCESS, full CI46651861767/terminalTAP pending. Finish that exact source lifecycle, bind both version kinds into the ordered parent protocol, then the remaining seven processing commands and whole-worker/resource/SQL/TEST acceptance. See NATIVE-VERSION-OBSERVERS-20261201.md. Original runtime gates below remain unchanged.
 
 Phase30-002 remains IN_PROGRESS. Existing real parent GNU Time source port and its native C observer are the starting point; do not replace them with another unwired validator. Accepted003 depends on full002 acceptance, not these narrow source proofs. STOP before31.
