@@ -1,6 +1,6 @@
-# Parent port integrated / default verification pending - 2026-12-01
+# Parent native source lifecycle verified - 2026-12-01
 
-Phase30-002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. Backend125 and124 exact-head full CI/reproduction SUCCESS, actual17 native and10 compiled-parent cases PASS. Integrated TEST dev9d3deef/equal reviewed124 treec7f7122; default CI46611369696 still IN_PROGRESS/repro46611369678 SUCCESS, so merged123/125/124 branches retained until corrected default verification. Earlier failed post123 and first parent-port runs preserved;125 intermediate postCI superseded, not green. Workspace237 main CI/tree/branch cleanup verified. No runtime/VIDEO/provider/fullPhase30 acceptance; Production unchanged; STOP before31. See [latest lifecycle and failures](NATIVE-PARENT-OBSERVER-20261201.md).
+Phase30-002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. Backend125 and124 exact-head full CI/reproduction SUCCESS, actual17 native and10 compiled-parent cases PASS. Integrated TEST dev9d3deef/equal reviewed124 treec7f7122; corrected default CI46611369696/repro46611369678 SUCCESS; exact tree/ancestry and all three merged branch/worktree remote-local deletion/pruning verified. Primary Backend dev9d3deef clean. Earlier failed post123 and first parent-port runs preserved;125 intermediate postCI superseded, not green. Workspace237 main CI/tree/branch cleanup verified. No runtime/VIDEO/provider/fullPhase30 acceptance; Production unchanged; STOP before31. See [latest lifecycle and failures](NATIVE-PARENT-OBSERVER-20261201.md).
 
 # CI audit repair / Linux observation checkpoint - 2026-12-01
 
