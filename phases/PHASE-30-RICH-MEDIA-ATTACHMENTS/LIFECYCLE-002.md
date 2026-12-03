@@ -1,3 +1,7 @@
+# Runtime custody checkpoint - 2026-12-03
+
+Phase30-002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. TEST devb3af1ca integrates boot148 and authority151 with exact reviewed trees;148/149 postCI and temporary cleanup complete,151 postCI pending. Actual approved remote PostgreSQL18 owner proof4/4 passed; read-only catalog shows diagnostic run/control tables absent, so natural seven-day history has not started. Draft150/152-154 final CI and SDK transport fixes remain active. Public TEST deployment/pin/listener, full Nest joins/private R2/headroom/history/physical cleanup remain unaccepted. Flags/Production unchanged; STOP before31. See [current exact evidence](RUNTIME-CUSTODY-20261203.md).
+
 # Runtime prerequisites checkpoint - 2026-12-03
 
 Phase30-002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. TEST devbfbb8d7 integrates nativeSQL144, mixed145, cold146, READ147 and METADATA149 with equal reviewed trees.144-147 final/postCI and temporary cleanup verified;149 finalCI passed, postCI/cleanup pending. Boot148, R2 observer150, authority151 and PG owner152 are source candidates awaiting final CI/review/lifecycle. Authority1006tests/types/build pass; actual PG cases prepared. No deployed TEST/privateR2/public listener/pin-delivery/headroom/natural7day/physical-cleanup acceptance is claimed. Flags/Production unchanged; STOP before31. See [current exact evidence](RUNTIME-PREREQUISITES-20261203.md).
