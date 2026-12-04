@@ -2,7 +2,7 @@
 
 ## Current acceptance timing - owner override2026-12-04
 
-[DEC-049 owner direct UAT](OWNER-DIRECT-UAT-20261204.md) removes the natural seven-day observation/history prerequisite. Acceptance uses direct tests and actual owner UAT at006; minimumObservationDays=0. Product retention TTLs remain intact. Older seven-day acceptance requirements are superseded, not reported as passed.
+[DEC-049 owner direct UAT](OWNER-DIRECT-UAT-20261204.md) removes the natural seven-day observation/history prerequisite. Acceptance uses direct tests and real browser UAT performed by Codex after TEST deployment at006; owner extra testing is optional; minimumObservationDays=0. Product retention TTLs remain intact. Older seven-day acceptance requirements are superseded, not reported as passed.
 
 - One shared attachment contract is used across supported surfaces.
 - Image/short-video/approved-file validation uses MIME and content-signature checks where applicable.

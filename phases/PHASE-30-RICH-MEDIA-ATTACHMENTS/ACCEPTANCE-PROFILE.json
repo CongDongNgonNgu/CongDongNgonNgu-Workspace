@@ -2,11 +2,13 @@
   "schemaVersion": 1,
   "project": "CongDongNgonNgu",
   "phase": 30,
-  "mode": "OWNER_DIRECT_UAT",
+  "mode": "DIRECT_BROWSER_UAT",
   "minimumObservationDays": 0,
   "ownerDecisionDate": "2026-12-04",
-  "ownerUatStage": "006",
-  "ownerUatStatus": "PENDING_OWNER_TEST",
   "productRetentionPolicy": "UNCHANGED",
-  "residualPolicy": "NO_LIVE_OR_ORPHAN_RESOURCES; LIST_LEGITIMATE_TTL_RETAINED_TERMINAL_METADATA"
+  "residualPolicy": "NO_LIVE_OR_ORPHAN_RESOURCES; LIST_LEGITIMATE_TTL_RETAINED_TERMINAL_METADATA",
+  "executor": "CODEX_REAL_BROWSER",
+  "browserUatStage": "006",
+  "browserUatStatus": "PENDING_TEST_DEPLOYMENT",
+  "ownerManualTest": "OPTIONAL"
 }

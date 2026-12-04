@@ -166,7 +166,7 @@ function persistManifest(m, { initial = false } = {}) {
   }
   return file;
 }
-/** Acceptance readiness follows owner direct UAT, with no observation waiting period. */
+/** Acceptance readiness follows direct browser UAT, with no observation waiting period. */
 function acceptanceNotBefore(timestamps) {
   if (!Array.isArray(timestamps) || !timestamps.length || timestamps.length > 200) fail();
   return new Date(Math.max(...timestamps.map(utc)) + ACCEPTANCE_PROFILE.minimumObservationDays * 86400000).toISOString();
