@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "scope": "ACTUAL_TEST_FINAL_BUILD_AND_ORDINARY_DISABLED_START_ONLY",
+  "serviceId": "srv-dahnerh594qs73fp3420",
+  "sourceSha": "cc94d1a867cf81c738d4ab00273d0a2a96ba8fef",
+  "sourceTree": "cda40d60c7071ae83be5b201ef2c3acccdc7183b",
+  "deploymentId": "dep-dc94828m7kps73fa8ll0",
+  "triggeredAt": "2026-12-04T04:39:37.000Z",
+  "status": "DEPLOY_SUCCEEDED_LIVE",
+  "durationSeconds": 83,
+  "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs cc94d1a867cf81c738d4ab00273d0a2a96ba8fef",
+  "startCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+  "originalBuildCommand": "npm ci --include=dev && npm run build:attachments -- --download",
+  "autoDeploy": "DISABLED",
+  "actualNodeVersion": "24.14.1",
+  "ciNodeVersion": "24.18.1",
+  "resourceDescriptor": {
+    "sha256": "2a84f8cf0f410346d6ee5f2ea48f9445f99b22cad90b8eaee45932313a17b48e",
+    "observedFrom": "FILTERED_RENDER_BUILD_LOG_SCREENSHOT",
+    "approval": "REQUIRES_INDEPENDENT_OPERATOR_APPROVAL"
+  },
+  "browserHealth": {
+    "url": "https://congdongngonngu-back-end.onrender.com/api/v1/health",
+    "documentStatus": 200,
+    "status": "ok",
+    "service": "congdongngonngu-backend",
+    "environment": "test"
+  },
+  "diagnosticManifestDelivered": false,
+  "diagnosticRunActivated": false,
+  "providerMediaRoundTrip": "NOT_RUN",
+  "wholeRuntimeHeadroom": "NOT_RUN",
+  "fullBrowserMediaUat": "PENDING_FRONTEND_TEST_DEPLOYMENT"
+}

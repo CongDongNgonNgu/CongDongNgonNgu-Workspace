@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-04T04:26:41.776Z",
+  "sourceHead": "fd6d488fff1ff132c4df7ccd5501fabd668a0658",
+  "sourceTree": "ca8db295c93edfab33fa2c90f70a0ee82974309f",
+  "mergedDev": "adff9279fa7fc758a33002265aaf0a847023a375",
+  "finalSourceCi": 47262890747,
+  "canonicalSchema": "phase30_test_execution",
+  "apply": "INSTALLED",
+  "independentReadOnlyVerification": "PASS",
+  "tables": [
+    "activation_controls",
+    "bound_operations",
+    "internal_cleanup_entries",
+    "operation_edges",
+    "operation_slots",
+    "request_attempts",
+    "request_candidates",
+    "runs",
+    "slots",
+    "startup_expectations"
+  ],
+  "rowCounts": {
+    "activation_controls": 0,
+    "bound_operations": 0,
+    "internal_cleanup_entries": 0,
+    "operation_edges": 0,
+    "operation_slots": 0,
+    "request_attempts": 0,
+    "request_candidates": 0,
+    "runs": 0,
+    "slots": 0,
+    "startup_expectations": 0
+  },
+  "startupColumns": [
+    {
+      "column_name": "schema",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "waiting_nonce",
+      "data_type": "uuid",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "run_id",
+      "data_type": "uuid",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "activation_id",
+      "data_type": "uuid",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "source_sha",
+      "data_type": "text",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "manifest_sha256",
+      "data_type": "text",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "service",
+      "data_type": "text",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "branch",
+      "data_type": "text",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "not_before",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "expires_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "expected_deployment_id",
+      "data_type": "text",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "processor_resources_sha256",
+      "data_type": "text",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "observed_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO"
+    }
+  ],
+  "triggerCount": 29,
+  "functions": [
+    "charge_bound_operation",
+    "charge_request_attempt",
+    "check_binding_consistency",
+    "check_control_consumption",
+    "check_internal_cleanup_consistency",
+    "guard_activation_control",
+    "guard_bound_operation",
+    "guard_internal_cleanup",
+    "guard_operation_edge",
+    "guard_operation_slot",
+    "guard_request_attempt",
+    "guard_request_candidate",
+    "guard_run",
+    "guard_slot",
+    "refuse_activation_control_truncate",
+    "refuse_truncate",
+    "reject_startup_expectation_mutation",
+    "request_totals"
+  ],
+  "ownedByCurrentApprovedRole": true,
+  "priorVerificationFailure": {
+    "cause": "OPERATOR_REGEX_OMITTED_CREATE_CONSTRAINT_TRIGGER",
+    "schemaChangedDuringRecovery": false,
+    "resolution": "MATCH_BOTH_TRIGGER_FORMS_AND_EXACT_ALL29"
+  },
+  "productTablesMutated": false,
+  "operatorRowsWritten": false,
+  "deploymentActivated": false,
+  "scope": "CANONICAL_TEST_SCHEMA_ONLY; NO_RUNTIME_OR_PROVIDER_ACCEPTANCE",
+  "originalPg": {
+    "state": "CLOSED",
+    "pendingOriginalTasks": 0,
+    "clientsCreated": 1,
+    "clientsEnded": 1,
+    "leasedClients": 0,
+    "endRequested": true,
+    "endAcknowledged": true
+  }
+}
