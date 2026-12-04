@@ -1,0 +1,27 @@
+{
+  "kind": "READ_ONLY_COMPILED_PREFLIGHT",
+  "status": "PASS",
+  "observedAt": "2026-12-04T02:05:16.703Z",
+  "sourceCommit": "441416153faa1e9fd0c969d5666190870b97f35a",
+  "sourceAtExecution": "Same exact helper files before local commit; compiled with Nest build",
+  "database": "neondb",
+  "schema": "public",
+  "postgresMajor": 18,
+  "migrations": 39,
+  "normalizedChecksums": "MATCH",
+  "elapsedMs": 1717,
+  "writes": false,
+  "ddl": false,
+  "credentialsLogged": false,
+  "poolEndAwaited": true,
+  "scope": "compiled fixed migration preflight only",
+  "notProven": [
+    "canonical diagnostic schema",
+    "operator deployment truth",
+    "full runtime",
+    "private R2",
+    "headroom",
+    "natural seven-day history",
+    "physical cleanup"
+  ]
+}
