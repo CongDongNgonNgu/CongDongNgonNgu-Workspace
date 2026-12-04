@@ -1,6 +1,12 @@
 # TEST runtime rollout - 2026-12-04
 
-## Current UAT preflight
+## Current owner-directed auth prerequisite correction
+
+The owner removed AUTH_PERSISTENCE=postgres as a media TEST prerequisite. Render service-key inspection found the variable absent and no linked environment groups; source defaults ordinary NODE_ENV=test auth persistence to memory. The fixed diagnostic leaf already binds its native PostgresIdentityRepository directly to original guarded capsule.sql. Backend PR162/head0d741c3dba76d206fadb89ee30dbb55734e13d14 removes only the redundant global-persistence gate. Native session/access-token guards, current SQL user/session checks, attachment ACLs, storage validation and false capability flags remain. Ordinary application auth configuration is unchanged; no AUTH_PERSISTENCE environment value was saved.
+
+Two regression scenarios reproduced DEBT before resource loading for memory/absent settings (2failed/7passed); after correction23tests/3suites, repository typecheck/lint and build PASS. PR CI remains pending; the fix is not yet merged/deployed. Local operator driver now checks the PostgreSQL fixture through the actual protected controlled media routes after activation, rather than ordinary memory-store /auth/me. The earlier credential-file request is superseded for that next attempt; remote authentication and all actual media/provider/browser acceptance remain to be verified. Phase30-002 stays open;003-006/31 unstarted. Historical preflight failure/readback below is retained, not reclassified as a media/auth PASS.
+
+## Earlier UAT preflight
 
 Backend PR161 finalhead c71344479d207c923a1457da39d047751a689429 passed CI47279900691/reproduction47279900296 and merged TEST dev997029b581e7c3656839f865dec9a6010e8edfbf with equal reviewed treefb88179a1cf1e33dde8b44d3c48418ac6d895dde. Postmerge CI47281979836/reproduction47281979895 SUCCESS. Primary dev is clean and synchronized; exact remote/local temporary branch and worktree were removed after clean-head, ancestry, tree and CI checks. The launcher now records scoped original closure only after successful original receipt inspection, using its actual identity() API.
 
