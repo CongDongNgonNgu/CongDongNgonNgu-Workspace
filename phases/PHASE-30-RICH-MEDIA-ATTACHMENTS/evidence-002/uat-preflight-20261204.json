@@ -3,22 +3,22 @@
   "phase": "LNG-30-002",
   "status": "IN_PROGRESS_REMEDIATE_AND_RETEST",
   "backend": {
-    "pr": 163,
-    "head": "8fcfa82ebee06f751688dbd7c6997580552ae4d8",
-    "merged": "785d31afea9b1d196ecd68332634a87beff88849",
-    "tree": "38b6ca2708831489d54eee5d60429ebfe1f21d8b",
+    "pr": 164,
+    "head": "039c2294d2134a1096ed9e8ea02b2429204e007f",
+    "merged": "713b5db6529615525be1faf1640a53923328d62a",
+    "tree": "751200097229ff279c21853bcce160ecfde8177d",
     "reviewedTreeEqual": true,
     "prCI": {
-      "quality": 47300585153,
-      "reproduction": 47300585362,
+      "quality": 47306780179,
+      "reproduction": 47306780021,
       "result": "SUCCESS"
     },
     "postMergeCI": {
-      "quality": 47303956865,
-      "reproduction": 47303956872,
+      "quality": 47309714765,
+      "reproduction": 47309714709,
       "result": "SUCCESS"
     },
-    "temporaryBranch": "fix/phase30-promotion-progress",
+    "temporaryBranch": "perf/phase30-resource-read-batching",
     "remoteAndLocalBranchRemoved": true,
     "worktree": "NOT_CREATED"
   },
@@ -26,18 +26,18 @@
     "classification": "EXISTING_TEST_ONLY",
     "service": "srv-dahnerh594qs73fp3420",
     "branch": "dev",
-    "source": "785d31afea9b1d196ecd68332634a87beff88849",
-    "deployment": "dep-dc98e8mq1p3s73cr015g",
+    "source": "713b5db6529615525be1faf1640a53923328d62a",
+    "deployment": "dep-dc98ums9v7es739k2oig",
     "status": "LIVE_ORDINARY_START_RESTORED",
     "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
-    "buildSourcePin": "785d31afea9b1d196ecd68332634a87beff88849",
+    "buildSourcePin": "713b5db6529615525be1faf1640a53923328d62a",
     "autoDeploy": false,
     "restoreHealth": {
       "status": 200,
       "environment": "test",
       "ok": true,
       "securityHeaders": "CSP_FRAME_DENY_NOSNIFF",
-      "observedAt": "2026-12-04T09:28:17.876Z"
+      "observedAt": "2026-12-04T10:05:06.287Z"
     },
     "storageProvider": "r2",
     "authPersistenceKey": "ABSENT",
@@ -87,13 +87,13 @@
       "uat.mp4"
     ],
     "policies": 17,
-    "scope": "FRESH_INERT_PLAN_ONLY_FOUR_ARCHIVED_ACTUAL_RUNS",
+    "scope": "FRESH_INERT_PLAN_ONLY_FIVE_ARCHIVED_ACTUAL_RUNS",
     "launcherTests": 14,
     "nativeSessionTests": 5,
     "sealAndScopedCleanupModelTests": 4,
     "liveManifestCreated": true,
     "expectationOrControlWritten": true,
-    "providerMediaMatrix": "FIRST_INITIATE_503_REMAINING_NOT_RUN",
+    "providerMediaMatrix": "FIRST_INITIATE503_THEN500_REMAINING_NOT_RUN",
     "productRetention": "UNCHANGED",
     "naturalObservationDays": 0,
     "liveWindow": "NONE_CURRENTLY",
@@ -134,7 +134,7 @@
     "remoteAuthentication": "MUST_PASS_PROTECTED_CONTROLLED_MEDIA_ROUTES",
     "credentialRequest": "SUPERSEDED_FOR_NEXT_CONTROLLED_ATTEMPT",
     "globalAuthConfigurationChange": false,
-    "mediaRuntimeAcceptance": "MEDIA_INITIATE_503_FULL_MATRIX_NOT_RUN",
+    "mediaRuntimeAcceptance": "HTTP_INITIALIZATION_PASS_PROTECTED_MEDIA_NOT_ACCEPTED",
     "sourceMerged": "cc6f0ba4988b461f9dcf767ee19467b5f82ff264"
   },
   "runtimeAttempts": [
@@ -247,6 +247,84 @@
       "readbackPgState": "CLOSED",
       "originalAggregateClosure": "NOT_OBSERVED",
       "reproducedOverhead": "FULL_MANIFEST_RECOMPILATION_PER_64K_CHUNK_OVERHEAD_REPRODUCED_ACTUAL_REMEDIATION_PENDING"
+    },
+    {
+      "runId": "a8ba753b-8826-4bdd-9979-ebcc7754a568",
+      "deployment": "dep-dc98qkk9v7es739jlv1g",
+      "source": "713b5db6529615525be1faf1640a53923328d62a",
+      "manifestSha256": "0e39d10fa0e5e429b2f088859d7db57ef2402434f34221dead63dfaef219fea8",
+      "processorResourcesSha256": "b214e58c2da0c09d6fb04056f1307a52d2cbdec047bf722a1dd2e1fa186ecacd",
+      "result": "HTTP_PUBLISHED_FIRST_TEXT_INIT500_BEFORE_OPERATION_BINDING",
+      "mediaRequestsSent": 1,
+      "http": {
+        "operation": "text-init",
+        "attempt": "text-init-attempt",
+        "status": 500,
+        "errorCode": "INTERNAL_SERVER_ERROR",
+        "durationMs": 1740
+      },
+      "promotionMilestones": [
+        {
+          "stage": "CONFIGURED",
+          "elapsedMs": 397
+        },
+        {
+          "stage": "RESOURCES_READY",
+          "elapsedMs": 52193
+        },
+        {
+          "stage": "APPLICATION_CREATED",
+          "elapsedMs": 53602
+        },
+        {
+          "stage": "APPLICATION_INITIALIZED",
+          "elapsedMs": 55495
+        },
+        {
+          "stage": "HTTP_PUBLISHED",
+          "elapsedMs": 55902
+        }
+      ],
+      "rawRunState": "CLOSED",
+      "expired": true,
+      "controlState": "CONSUMED",
+      "consumedAt": "2026-12-04T09:54:46.802Z",
+      "session": {
+        "id": "cc5a3a8e-ce04-4d83-8852-f51aa9f22b37",
+        "revoked": true,
+        "expired": true
+      },
+      "literalOwned": {
+        "attachments": 0,
+        "objects": 0,
+        "cleanup_jobs": 0
+      },
+      "requestAttempts": [
+        {
+          "state": "AVAILABLE",
+          "count": 17
+        },
+        {
+          "state": "RESERVED",
+          "count": 1
+        }
+      ],
+      "boundOperations": [],
+      "readbackAt": "2026-12-04T10:14:43.066Z",
+      "readbackPgState": "CLOSED",
+      "originalAggregateClosure": "OWNED_DIAGNOSTIC_WAITING_CLOSED",
+      "originalClosureLoggedAt": "2026-12-04T10:00:22Z",
+      "cleanup": {
+        "kind": "UAT_EXACT_OWNED_CLEANUP",
+        "runId": "a8ba753b-8826-4bdd-9979-ebcc7754a568",
+        "scope": "LITERAL_OWNED_FIXTURES_ONLY",
+        "retained": [],
+        "exactAbsent": 8,
+        "unresolvedJobs": 0,
+        "globalScan": false,
+        "productRetention": "UNCHANGED_NOT_PURGED",
+        "observedAt": "2026-12-04T10:14:51.155Z"
+      }
     }
   ],
   "authPrerequisiteSourceLifecycle": {
@@ -268,10 +346,30 @@
     "temporaryBranch": "fix/phase30-diagnostic-auth-config",
     "remoteAndLocalBranchAndWorktreeRemoved": true
   },
-  "pendingOptimization": {
+  "milestoneSourceLifecycle": {
+    "pr": 163,
+    "head": "8fcfa82ebee06f751688dbd7c6997580552ae4d8",
+    "merged": "785d31afea9b1d196ecd68332634a87beff88849",
+    "tree": "38b6ca2708831489d54eee5d60429ebfe1f21d8b",
+    "reviewedTreeEqual": true,
+    "prCI": {
+      "quality": 47300585153,
+      "reproduction": 47300585362,
+      "result": "SUCCESS"
+    },
+    "postMergeCI": {
+      "quality": 47303956865,
+      "reproduction": 47303956872,
+      "result": "SUCCESS"
+    },
+    "temporaryBranch": "fix/phase30-promotion-progress",
+    "remoteAndLocalBranchRemoved": true,
+    "worktree": "NOT_CREATED"
+  },
+  "completedOptimization": {
     "pr": 164,
     "head": "039c2294d2134a1096ed9e8ea02b2429204e007f",
-    "status": "PR_CI_PENDING_NOT_MERGED_OR_DEPLOYED",
+    "status": "MERGED_DEPLOYED_POSTCI_AND_BRANCH_CLEANUP_VERIFIED",
     "change": "RESOURCE_CHUNKS_AT_MOST_1MIB_KEEP_PER_CHUNK_MANIFEST_VALIDATION",
     "regression": {
       "oldReadCalls": 130,
@@ -291,6 +389,29 @@
       "iterations": 100,
       "ms": 729.2
     },
-    "actualMediaImprovement": "NOT_VERIFIED"
+    "actualMediaImprovement": "STARTUP_VERIFIED_FIRST_INITIATE500_FULL_MEDIA_NOT_ACCEPTED",
+    "actualResourceReadyMs": 52193,
+    "actualHttpPublishedMs": 55902
+  },
+  "pendingRuntimeFix": {
+    "pr": 165,
+    "head": "84fe44ac2a50dd79991c7040ae0f96dce517b68d",
+    "status": "PR_CI_PENDING_NOT_MERGED_OR_DEPLOYED",
+    "problem": "NORMAL_INPUT_STREAM_CLOSE_INVALIDATES_LATER_ASYNC_GUARD_CONTROLLER_PROVENANCE",
+    "change": "ORIGINAL_LIVE_RESPONSE_PAIR_ABORT_ENDED_MISMATCH_GUARDS_RETAINED",
+    "verification": {
+      "originalRegressionStatus": 500,
+      "finalNativePolicyStatusForUnmatchedModelInput": 503,
+      "normalBodyClosePolicyCalls": 1,
+      "closedResponsePolicyCalls": 0,
+      "authentication": "EXPLICIT_MODEL_NOT_REMOTE_ACCEPTANCE",
+      "greenTests": 115,
+      "greenSuites": 5,
+      "typecheck": "PASS",
+      "build": "PASS",
+      "diffReview": "PASS"
+    },
+    "actualProtectedMediaAcceptance": "MUST_RERUN",
+    "nodeDocumentation": "https://nodejs.org/docs/latest-v24.x/api/http.html#event-close_3"
   }
 }
