@@ -1,0 +1,45 @@
+{
+  "kind": "COMPILED_DIAGNOSTIC_SCHEMA_TOOLING",
+  "sourceCandidate": "703f7dac94be481a2d0fd2b5097ce79d4519f0be",
+  "sourceAtExecution": "Exact helper/CLI source built before local commit",
+  "observedDateUTC": "2026-12-04",
+  "canonicalCheck": {
+    "mode": "CHECK",
+    "state": "ABSENT_VERIFIED",
+    "genuinePgOwner": true,
+    "ddl": false
+  },
+  "ownedApplyProof": {
+    "observedAt": "2026-12-04T02:51:34.714Z",
+    "status": "PASS",
+    "namespace": "exact generated phase22_test_[32hex], checked ownership",
+    "substitution": "one checked fixed namespace mapping only",
+    "tables": 10,
+    "initialRunControlExpectationRows": 0,
+    "repeatedApply": "REJECTED_WITHOUT_SECOND_CREATE",
+    "cleanup": {
+      "exactOwnedNamespaceDropped": true,
+      "namespaceAbsent": true,
+      "originalPgClosureInspected": true,
+      "clientsCreated": 1,
+      "clientsEnded": 1
+    }
+  },
+  "actualSchemaTests": {
+    "cases": 21,
+    "seconds": 19.14,
+    "scope": "source DDL in exact-owned random schema plus exact production SELECT"
+  },
+  "canonicalApply": "NOT_RUN",
+  "canonicalSchemaMutated": false,
+  "productOrHistoryRowsWritten": false,
+  "credentialsLogged": false,
+  "notProven": [
+    "operator deployment truth",
+    "full runtime",
+    "private R2",
+    "resource headroom",
+    "natural seven-day history",
+    "physical acceptance cleanup"
+  ]
+}
