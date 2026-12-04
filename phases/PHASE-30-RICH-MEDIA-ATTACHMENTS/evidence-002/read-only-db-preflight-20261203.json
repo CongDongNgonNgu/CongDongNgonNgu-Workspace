@@ -1,0 +1,41 @@
+{
+  "scope": "APPROVED_TEST_READ_ONLY_MIGRATION_AND_CATALOG_PREFLIGHT",
+  "sourceSha": "be0ffb639aea34f278cecccd896951ea4aa4ed56",
+  "target": {
+    "exactApprovedRemoteVerified": true,
+    "database": "neondb",
+    "schema": "public",
+    "postgresMajor": 18
+  },
+  "migration": {
+    "observedAt": "2026-12-03T13:02:48.867Z",
+    "algorithm": "database/migrate.cjs: UTF8 CRLF->LF and CR->LF before SHA256",
+    "expectedFiles": 39,
+    "recordedFiles": 39,
+    "latest": "0039_phase30_attachments.sql",
+    "missing": [],
+    "mismatched": [],
+    "extra": []
+  },
+  "diagnosticCatalog": {
+    "observedAt": "2026-12-03T13:02:18.561Z",
+    "runs": false,
+    "activationControls": false,
+    "startupExpectations": false
+  },
+  "initialRawComparison": {
+    "validForMigrator": false,
+    "reason": "Raw Windows working-tree bytes were compared before inspecting the migrator normalization; corrected by exact existing algorithm."
+  },
+  "operations": {
+    "readOnlyTransaction": true,
+    "ddlExecuted": false,
+    "productWrites": false,
+    "credentialsPrinted": false
+  },
+  "claims": {
+    "runtimeAcceptance": false,
+    "diagnosticHistoryStarted": false,
+    "fullPhase30Complete": false
+  }
+}
