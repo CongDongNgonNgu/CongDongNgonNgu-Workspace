@@ -1,5 +1,7 @@
 # Phase 30 — Rich Media & Attachments Platform
 
+Latest TEST rollout: [canonical schema installed and read back](RUNTIME-ROLLOUT-20261204.md); runtime157/launcher160 lifecycle and cleanup verified; exact TEST final build Live and browser health200, media/runtime acceptance and full browser UAT still pending.
+
 Current source/Render checkpoint: [runtime delivery2026-12-04](RUNTIME-DELIVERY-20261204.md). Browser access restored;157/160 CI pending, TEST deployment/browser UAT not yet performed. DEC-049 direct browser UAT has no natural seven-day wait.
 
 ## Current acceptance timing - owner override2026-12-04
