@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "observedDate": "2026-12-04",
+  "scope": "AUTHENTICATED_READ_ONLY_RENDER_UI_AND_LOCAL_SOURCE_VERIFICATION",
+  "render": {
+    "serviceId": "srv-dahnerh594qs73fp3420",
+    "branch": "dev",
+    "plan": "Free",
+    "autoDeploy": "DISABLED",
+    "liveSourceSha": "76a384528e39017e24f48ec179aa7b2d05854f7e",
+    "liveDeploymentId": "dep-dbpt6krrjlhs73b1ap0g",
+    "buildCommand": "npm ci --include=dev && npm run build:attachments -- --download",
+    "startCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "shellSsh": "NOT_SUPPORTED_ON_FREE_COMPUTE",
+    "settingsChanged": false,
+    "deploymentTriggered": false
+  },
+  "runtimeSource": {
+    "pr": 157,
+    "head": "fd6d488fff1ff132c4df7ccd5501fabd668a0658",
+    "tree": "ca8db295c93edfab33fa2c90f70a0ee82974309f",
+    "local": {
+      "tests": 103,
+      "suites": 4,
+      "detectOpenHandles": true,
+      "seconds": 21.621,
+      "typecheck": "PASS",
+      "build": "PASS"
+    },
+    "ci": {
+      "runId": 47262890747,
+      "state": "IN_PROGRESS"
+    },
+    "reproduction": {
+      "runId": 47262890694,
+      "state": "SUCCESS"
+    }
+  },
+  "launchSource": {
+    "pr": 160,
+    "head": "1e9367ca0bca13c2d10984f50ac58b438f8c5d48",
+    "tree": "cda40d60c7071ae83be5b201ef2c3acccdc7183b",
+    "local": {
+      "tests": 12,
+      "state": "PASS",
+      "seconds": 0.2275774,
+      "scope": "BUILD_PROCESS_FILE_RUNTIME_MODELS_PLUS_TWO_ACTUAL_NODE_CLI_SUBPROCESSES"
+    },
+    "ci": {
+      "runId": 47264133911,
+      "state": "IN_PROGRESS"
+    }
+  },
+  "acceptance": {
+    "mode": "DIRECT_BROWSER_UAT",
+    "executor": "CODEX_REAL_BROWSER",
+    "minimumObservationDays": 0,
+    "ownerManualTest": "OPTIONAL",
+    "status": "PENDING_TEST_DEPLOYMENT"
+  },
+  "phase30": "IN_PROGRESS",
+  "phase30_002": "REMEDIATE_AND_RETEST",
+  "phase30_003_006": "NOT_STARTED"
+}

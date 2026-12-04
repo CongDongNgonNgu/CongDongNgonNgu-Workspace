@@ -1,3 +1,7 @@
+# Runtime delivery and browser access - 2026-12-04
+
+Phase30-002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. Runtime157 fd6d488 has103 local tests/type/build PASS and reproduction SUCCESS, full CI pending. Launcher/final-build160 1e9367c has12 focused tests PASS, CI pending. Authenticated Render UI available again: exact TEST service/dev/Free still live76a3845, auto-deploy OFF, Shell/SSH unsupported; no settings or deployment changed. Acceptance DIRECT_BROWSER_UAT by Codex after TEST deployment, minimumObservationDays0, owner extra testing OPTIONAL. Full actual TEST/provider/headroom/cleanup and003-006 remain. STOP before31. [Current evidence](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/RUNTIME-DELIVERY-20261204.md).
+
 # Owner direct UAT - 2026-12-04
 
 OWNER_SCOPE_OVERRIDE=DEC-049; ACCEPTANCE_PROFILE=DIRECT_BROWSER_UAT; MINIMUM_OBSERVATION_DAYS=0; BROWSER_UAT_STATUS=PENDING_TEST_DEPLOYMENT; EXECUTOR=CODEX_REAL_BROWSER; OWNER_MANUAL_TEST=OPTIONAL. Natural seven-day observation/history is no longer a Phase30 completion gate.002 backend gates proceed without a calendar wait; Codex performs real browser UAT after TEST deployment at006 once the supported UI is usable; owner extra testing is optional. Product TTLs remain unchanged; legitimate retained terminal metadata is listed, while live/orphan resources and uncertain writes must be resolved. All older seven-day acceptance requirements below are superseded. Phase30 remains IN_PROGRESS; STOP before31. [Owner decision](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/OWNER-DIRECT-UAT-20261204.md).

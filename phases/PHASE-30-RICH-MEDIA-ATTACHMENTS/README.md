@@ -1,5 +1,7 @@
 # Phase 30 — Rich Media & Attachments Platform
 
+Current source/Render checkpoint: [runtime delivery2026-12-04](RUNTIME-DELIVERY-20261204.md). Browser access restored;157/160 CI pending, TEST deployment/browser UAT not yet performed. DEC-049 direct browser UAT has no natural seven-day wait.
+
 ## Current acceptance timing - owner override2026-12-04
 
 [DEC-049 owner direct UAT](OWNER-DIRECT-UAT-20261204.md) removes the natural seven-day observation/history prerequisite. Acceptance uses direct tests and real browser UAT performed by Codex after TEST deployment at006; owner extra testing is optional; minimumObservationDays=0. Product retention TTLs remain intact. Older seven-day acceptance requirements are superseded, not reported as passed.

@@ -1,5 +1,7 @@
 # Owner direct UAT - 2026-12-04
 
+Current source/Render checkpoint: [runtime delivery2026-12-04](RUNTIME-DELIVERY-20261204.md). Browser access restored;157/160 CI pending, TEST deployment/browser UAT not yet performed. DEC-049 direct browser UAT has no natural seven-day wait.
+
 OWNER_SCOPE_OVERRIDE=DEC-049; ACCEPTANCE_PROFILE=DIRECT_BROWSER_UAT; MINIMUM_OBSERVATION_DAYS=0; BROWSER_UAT_STATUS=PENDING_TEST_DEPLOYMENT; EXECUTOR=CODEX_REAL_BROWSER; OWNER_MANUAL_TEST=OPTIONAL. Natural seven-day observation/history is no longer a Phase30 completion gate.002 backend gates proceed without a calendar wait; Codex performs real browser UAT after TEST deployment at006 once the supported UI is usable; owner extra testing is optional. Product TTLs remain unchanged; legitimate retained terminal metadata is listed, while live/orphan resources and uncertain writes must be resolved. All older seven-day acceptance requirements below are superseded. Phase30 remains IN_PROGRESS; STOP before31. [Owner decision](OWNER-DIRECT-UAT-20261204.md).
 
 # Schema preparation and original users - 2026-12-04
