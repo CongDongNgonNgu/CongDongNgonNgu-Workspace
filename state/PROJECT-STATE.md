@@ -1,3 +1,7 @@
+# Owner direct UAT - 2026-12-04
+
+OWNER_SCOPE_OVERRIDE=DEC-049; ACCEPTANCE_PROFILE=OWNER_DIRECT_UAT; MINIMUM_OBSERVATION_DAYS=0; OWNER_UAT_STATUS=PENDING_OWNER_TEST. Natural seven-day observation/history is no longer a Phase30 completion gate.002 backend gates proceed without a calendar wait; owner direct UAT occurs at006 once the supported UI is usable. Product TTLs remain unchanged; legitimate retained terminal metadata is listed, while live/orphan resources and uncertain writes must be resolved. All older seven-day acceptance requirements below are superseded. Phase30 remains IN_PROGRESS; STOP before31. [Owner decision](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/OWNER-DIRECT-UAT-20261204.md).
+
 # Schema preparation and original users - 2026-12-04
 
 Phase30-002 remains IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. TEST dev67e8744 integrates reviewed original PG users159; final/postCI and temporary cleanup verified. Published startup157 CI passed but stays draft; full same-server runtime/aggregate shutdown remains incomplete. Immutable schema and explicit absent-only installer are reviewed/tested source; actual compiled owned-schema recipe passed with exact fixture cleanup. Canonical schema/history remain absent/unstarted. No deployed TEST/privateR2/headroom/physical-cleanup acceptance. Production/four false flags unchanged; STOP before31. See [current evidence](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/RUNTIME-PREPARATION-20261204.md).

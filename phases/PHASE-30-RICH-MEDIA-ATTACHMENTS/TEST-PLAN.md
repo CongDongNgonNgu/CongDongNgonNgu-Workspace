@@ -1,5 +1,9 @@
 # Phase 30 Test Plan
 
+## Current acceptance timing - owner override2026-12-04
+
+[DEC-049 owner direct UAT](OWNER-DIRECT-UAT-20261204.md) removes the natural seven-day observation/history prerequisite. Acceptance uses direct tests and actual owner UAT at006; minimumObservationDays=0. Product retention TTLs remain intact. Older seven-day acceptance requirements are superseded, not reported as passed.
+
 Test valid/invalid image, short video and approved document types; renamed/spoofed extensions; oversize/count limits; interrupted/retried uploads; duplicate finalize; delete/revoke; cross-user/group/message authorization; expired/signed URL behavior where used; orphan cleanup; preview fallback; mobile composer; keyboard/focus; long filenames/Unicode; network errors.
 
 Never use real private user media for synthetic acceptance.

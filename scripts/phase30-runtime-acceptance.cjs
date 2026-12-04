@@ -4,6 +4,7 @@
 const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
+const ACCEPTANCE_PROFILE = Object.freeze(require("../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/ACCEPTANCE-PROFILE.json"));
 const ORIGIN = "https://congdongngonngu-back-end.onrender.com";
 const RESEARCH_ROOT = path.resolve(__dirname, "../../phase30-runtime-research");
 const UUID =
@@ -165,6 +166,12 @@ function persistManifest(m, { initial = false } = {}) {
   }
   return file;
 }
+/** Acceptance readiness follows owner direct UAT, with no observation waiting period. */
+function acceptanceNotBefore(timestamps) {
+  if (!Array.isArray(timestamps) || !timestamps.length || timestamps.length > 200) fail();
+  return new Date(Math.max(...timestamps.map(utc)) + ACCEPTANCE_PROFILE.minimumObservationDays * 86400000).toISOString();
+}
+/** Product metadata purge eligibility only. This does not delay Phase30 acceptance. */
 function retentionNotBefore(timestamps) {
   if (
     !Array.isArray(timestamps) ||
@@ -504,6 +511,8 @@ module.exports = {
   assertManifestPath,
   persistManifest,
   assertManifestAdvance,
+  ACCEPTANCE_PROFILE,
+  acceptanceNotBefore,
   retentionNotBefore,
   validateMode,
   validateOperatorReceipt,

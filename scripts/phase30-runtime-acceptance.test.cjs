@@ -50,7 +50,7 @@ test("manifest rejects tokens, duplicate IDs and ownership substitution", () => 
     }),
   );
 });
-test("retention records actual UTC timestamps and the latest seven-day boundary", () => {
+test("product purge TTL preserves its seven-day boundary independently of acceptance", () => {
   const result = h.retentionNotBefore([
     "2026-11-02T01:00:00.000Z",
     "2026-11-03T01:00:00.000Z",
@@ -323,4 +323,13 @@ test("community catalog references and metadata text do not grant domain scope",
   assert.doesNotThrow(() => h.assertRequest(m, "PATCH", "attachments/" + id + "/metadata", {caption: "0068e56a-f0ae-45bb-bb98-7f9d8bbd1c50"}));
   for (const scope of [{kind: "GROUP_CONVERSATION", conversationId: id}, {...input.scope, groupId: id}, {kind: "STUDY_GROUP", groupId: id}])
     assert.throws(() => h.assertRequest(m, "POST", "attachments", {...input, scope}));
+});
+
+test('owner direct UAT has no natural seven-day acceptance delay',()=>{
+ const latest='2026-12-04T03:00:00.000Z';
+ assert.equal(h.acceptanceNotBefore(['2026-12-04T02:00:00.000Z',latest]),latest);
+ assert.equal(h.ACCEPTANCE_PROFILE.mode,'OWNER_DIRECT_UAT');
+ assert.equal(h.ACCEPTANCE_PROFILE.minimumObservationDays,0);
+ assert.throws(()=>h.acceptanceNotBefore(['2026-12-04']));
+ assert.throws(()=>h.acceptanceNotBefore([]));
 });
