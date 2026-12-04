@@ -1,5 +1,9 @@
 # Phase 30 — Rich Media & Attachments Platform
 
+## Current acceptance timing - owner override2026-12-04
+
+[DEC-049 owner direct UAT](OWNER-DIRECT-UAT-20261204.md) removes the natural seven-day observation/history prerequisite. Acceptance uses direct tests and actual owner UAT at006; minimumObservationDays=0. Product retention TTLs remain intact. Older seven-day acceptance requirements are superseded, not reported as passed.
+
 **Status:** IN_PROGRESS - LNG-30-001 architecture DONE; receipt/terminal relay precedes002
 
 ## Objective

@@ -1,5 +1,7 @@
 # Terminal ownership retention and atomic purge - review candidate
 
+Current scope note2026-12-04: [DEC-049](OWNER-DIRECT-UAT-20261204.md) removes the Phase30 seven-day natural observation/acceptance wait. The product purge eligibility and integrity rules below remain unchanged. Retained terminal metadata is inventoried under its real TTL; do not purge early or delay Phase30 merely to observe that TTL.
+
 2026-10-26 status: integrated disabled-source conditional review approved; source merged via PR55 and affected21 terminal SQL tests completed. See REVIEW-002-SOURCE.md and LIFECYCLE-002.md. Main CI146 failed, enabled TEST and exact-owned application fixture cleanup remain pending; the implementation-only status below is historical. No synthetic age/fixture exception is approved.
 
 2026-10-24. DESIGN_REVIEWED_FOR_IMPLEMENTATION_ONLY. Independent /root/unsent_implementation review: GO with complete guarded eligibility, retained binding history, bounded all-or-nothing graph deletion and no second quota release. Source implementation/tests remain in progress; final source review and deployed acceptance remain pending. No production migration or provider operation is authorized by this document.

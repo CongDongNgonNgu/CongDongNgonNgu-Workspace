@@ -1,5 +1,9 @@
 # Phase 30 Tasks
 
+## Current acceptance timing - owner override2026-12-04
+
+[DEC-049 owner direct UAT](OWNER-DIRECT-UAT-20261204.md) removes the natural seven-day observation/history prerequisite. Acceptance uses direct tests and actual owner UAT at006; minimumObservationDays=0. Product retention TTLs remain intact. Older seven-day acceptance requirements are superseded, not reported as passed.
+
 ## LNG-30-001 — Architecture & threat model
 Freeze attachment entity/storage/access/lifecycle contracts, allowed types/limits, privacy model and abuse controls.
 
