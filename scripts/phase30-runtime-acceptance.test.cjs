@@ -325,11 +325,13 @@ test("community catalog references and metadata text do not grant domain scope",
     assert.throws(() => h.assertRequest(m, "POST", "attachments", {...input, scope}));
 });
 
-test('owner direct UAT has no natural seven-day acceptance delay',()=>{
+test('direct browser UAT has no natural seven-day acceptance delay',()=>{
  const latest='2026-12-04T03:00:00.000Z';
  assert.equal(h.acceptanceNotBefore(['2026-12-04T02:00:00.000Z',latest]),latest);
- assert.equal(h.ACCEPTANCE_PROFILE.mode,'OWNER_DIRECT_UAT');
+ assert.equal(h.ACCEPTANCE_PROFILE.mode,'DIRECT_BROWSER_UAT');
  assert.equal(h.ACCEPTANCE_PROFILE.minimumObservationDays,0);
+ assert.equal(h.ACCEPTANCE_PROFILE.executor,'CODEX_REAL_BROWSER');
+ assert.equal(h.ACCEPTANCE_PROFILE.ownerManualTest,'OPTIONAL');
  assert.throws(()=>h.acceptanceNotBefore(['2026-12-04']));
  assert.throws(()=>h.acceptanceNotBefore([]));
 });

@@ -1,6 +1,6 @@
 # Owner direct UAT - 2026-12-04
 
-OWNER_SCOPE_OVERRIDE=DEC-049; ACCEPTANCE_PROFILE=OWNER_DIRECT_UAT; MINIMUM_OBSERVATION_DAYS=0; OWNER_UAT_STATUS=PENDING_OWNER_TEST. Natural seven-day observation/history is no longer a Phase30 completion gate.002 backend gates proceed without a calendar wait; owner direct UAT occurs at006 once the supported UI is usable. Product TTLs remain unchanged; legitimate retained terminal metadata is listed, while live/orphan resources and uncertain writes must be resolved. All older seven-day acceptance requirements below are superseded. Phase30 remains IN_PROGRESS; STOP before31. [Owner decision](OWNER-DIRECT-UAT-20261204.md).
+OWNER_SCOPE_OVERRIDE=DEC-049; ACCEPTANCE_PROFILE=DIRECT_BROWSER_UAT; MINIMUM_OBSERVATION_DAYS=0; BROWSER_UAT_STATUS=PENDING_TEST_DEPLOYMENT; EXECUTOR=CODEX_REAL_BROWSER; OWNER_MANUAL_TEST=OPTIONAL. Natural seven-day observation/history is no longer a Phase30 completion gate.002 backend gates proceed without a calendar wait; Codex performs real browser UAT after TEST deployment at006 once the supported UI is usable; owner extra testing is optional. Product TTLs remain unchanged; legitimate retained terminal metadata is listed, while live/orphan resources and uncertain writes must be resolved. All older seven-day acceptance requirements below are superseded. Phase30 remains IN_PROGRESS; STOP before31. [Owner decision](OWNER-DIRECT-UAT-20261204.md).
 
 # Schema preparation and original users - 2026-12-04
 
