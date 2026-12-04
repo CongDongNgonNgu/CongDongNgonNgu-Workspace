@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "phase": "LNG-30-002",
+  "status": "IN_PROGRESS_REMEDIATE_AND_RETEST",
+  "backend": {
+    "pr": 161,
+    "head": "c71344479d207c923a1457da39d047751a689429",
+    "merged": "997029b581e7c3656839f865dec9a6010e8edfbf",
+    "tree": "fb88179a1cf1e33dde8b44d3c48418ac6d895dde",
+    "reviewedTreeEqual": true,
+    "prCI": {
+      "quality": 47279900691,
+      "reproduction": 47279900296,
+      "result": "SUCCESS"
+    },
+    "postMergeCI": {
+      "quality": 47281979836,
+      "reproduction": 47281979895,
+      "result": "SUCCESS"
+    },
+    "temporaryBranch": "feature/phase30-runtime-close-log",
+    "remoteAndLocalBranchAndWorktreeRemoved": true
+  },
+  "render": {
+    "classification": "EXISTING_TEST_ONLY",
+    "service": "srv-dahnerh594qs73fp3420",
+    "branch": "dev",
+    "source": "997029b581e7c3656839f865dec9a6010e8edfbf",
+    "deployment": "dep-dc95tjvlk1mc73dthgpg",
+    "triggeredAt": "2026-12-04T06:33:51.000Z",
+    "status": "LIVE",
+    "durationSeconds": 76,
+    "descriptorSha256": "751bb741b4334a03724b1305cde84d567bb314a416ec3c84f2240166030655fb",
+    "descriptorObservation": "FILTERED_ACTUAL_BUILD_LOG_SCREENSHOT_TRANSCRIPTION",
+    "descriptorApproval": "NO_LIVE_RUN_APPROVAL_OR_ACTIVATION",
+    "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "buildSourcePin": "997029b581e7c3656839f865dec9a6010e8edfbf",
+    "autoDeploy": false
+  },
+  "browser": {
+    "health": "OBSERVED_SUCCESS_TEST_JSON",
+    "fullMediaUat": "NOT_RUN"
+  },
+  "authAttempt": {
+    "label": "UAT Media",
+    "mechanism": "NATIVE_OPERATOR_TEMPORARY_SESSION_EXISTING_APPROVED_UAT_ACCOUNT",
+    "maximumSeconds": 590,
+    "result": "UAT_ACTUAL_AUTH_FAILED",
+    "httpStatus": "NOT_CAPTURED_IN_FIRST_ATTEMPT",
+    "cause": "UNCONFIRMED",
+    "credentialPathRequested": true,
+    "noPasswordReset": true,
+    "noNewAccount": true
+  },
+  "readback": {
+    "kind": "UAT_AUTH_PREFLIGHT_READBACK",
+    "observedAt": "2026-12-04T06:46:05.981Z",
+    "scope": "APPROVED_ACTOR_SESSIONS_LAST_30_MINUTES",
+    "sessions": [
+      {
+        "id": "1b819c89-32c0-406e-a34a-11e999dbe4d8",
+        "created_at": "2026-12-04T06:41:27.515Z",
+        "expires_at": "2026-12-04T06:51:17.996Z",
+        "revoked_at": "2026-12-04T06:41:28.491Z",
+        "within_ten_minutes": true
+      }
+    ],
+    "canonicalCounts": {
+      "expectations": 0,
+      "controls": 0,
+      "runs": 0
+    },
+    "pgState": "CLOSED"
+  },
+  "preparation": {
+    "syntheticFiles": [
+      "uat.txt",
+      "uat.jpg",
+      "uat.mp4"
+    ],
+    "policies": 17,
+    "scope": "INERT_DATA_ONLY",
+    "launcherTests": 14,
+    "nativeSessionTests": 5,
+    "sealAndScopedCleanupModelTests": 4,
+    "liveManifestCreated": false,
+    "expectationOrControlWritten": false,
+    "providerMediaMatrix": "NOT_RUN",
+    "productRetention": "UNCHANGED",
+    "naturalObservationDays": 0
+  },
+  "operatorScriptHashes": {
+    "phase30-uat-session.cjs": "694dcb112523d58bd337329f049e424ef87c2bd6de50e3e295bab8754551af07",
+    "phase30-uat-seal.cjs": "5dfa2cdb13f9e7c261a374ab07c0de3c9137ffbe4db9bc896f73865bcdba614d",
+    "phase30-uat-driver.cjs": "59c97f4ae6a00e5c54f78160cb8905ad98d56c29060077656b5c43c3121558e9",
+    "phase30-uat-control.cjs": "570e5e33d87e0a296f4bcb64cf6a5c0ecb3942448a9941f63edab81d8c8b2c2c",
+    "phase30-uat-cleanup.cjs": "00017bc40a1aa68f0f54540818c49752eb181152ee81dfeab6f75202dadd0d37",
+    "phase30-uat-retire.cjs": "a11b005a2b17e421e559d2e920db61cb243022a5b7c0ab8df25eb35f01411802"
+  }
+}
