@@ -1,6 +1,6 @@
 # Schema preparation and original users - 2026-12-04
 
-Phase30-002 remains IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. TEST dev67e8744 integrates reviewed original PG users159; finalCI passed, postCI/cleanup pending. Published startup157 CI passed but stays draft; full same-server runtime/aggregate shutdown remains incomplete. Immutable schema and explicit absent-only installer are reviewed/tested source; actual compiled owned-schema recipe passed with exact fixture cleanup. Canonical schema/history remain absent/unstarted. No deployed TEST/privateR2/headroom/physical-cleanup acceptance. Production/four false flags unchanged; STOP before31. See [current evidence](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/RUNTIME-PREPARATION-20261204.md).
+Phase30-002 remains IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED. TEST dev67e8744 integrates reviewed original PG users159; final/postCI and temporary cleanup verified. Published startup157 CI passed but stays draft; full same-server runtime/aggregate shutdown remains incomplete. Immutable schema and explicit absent-only installer are reviewed/tested source; actual compiled owned-schema recipe passed with exact fixture cleanup. Canonical schema/history remain absent/unstarted. No deployed TEST/privateR2/headroom/physical-cleanup acceptance. Production/four false flags unchanged; STOP before31. See [current evidence](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/RUNTIME-PREPARATION-20261204.md).
 
 # Diagnostic startup progress - 2026-12-04
 
