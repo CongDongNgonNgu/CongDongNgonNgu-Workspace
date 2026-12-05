@@ -20,6 +20,8 @@ jobs:
       - run: node --test scripts/phase30-native-simd/*.test.cjs
       - name: Source-only candidate archive guards - no native execution or delivery
         run: python3 -m unittest discover -s scripts/phase30-native-simd -p "test_*candidate*.py" -v
+      - name: Preserve exact raw Phase30 benchmark evidence bytes
+        run: node scripts/phase30-verify-raw-evidence.cjs
       - run: git diff --check
 
   phase30-acceptance-tool:
