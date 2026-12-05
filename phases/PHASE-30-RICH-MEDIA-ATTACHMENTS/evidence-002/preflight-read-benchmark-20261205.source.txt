@@ -1,0 +1,31 @@
+'use strict';
+// Read-only local benchmark. This never executes a foreign binary or establishes Render acceptance.
+const fs=require('node:fs'),fsp=require('node:fs/promises'),path=require('node:path'),crypto=require('node:crypto'),{spawnSync}=require('node:child_process');
+const backend=path.join(__dirname,'CongDongNgonNgu-Back-End'),bundle=path.join(__dirname,'phase30-feasibility/simd-backend-package-gBot9z/processors'),out=path.join(__dirname,'phase30-feasibility/preflight-read-batching-20261205.json');
+const {MINIMAL_NATIVE_DISTRIBUTION}=require(path.join(backend,'dist/attachments/video-processing/native-distribution.js')),{MINIMAL_NATIVE}=require(path.join(backend,'dist/attachments/video-processing/native-identity.js')),{WHOLE_VIDEO_WORKER_GRAPH}=require(path.join(backend,'dist/attachments/video-processing/controlled-video-worker-custody.js'));
+const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+function workload(){
+ const file=(name,file,pin)=>({name,file,bytes:pin.bytes,sha256:pin.sha256});
+ const local=(name,p)=>{const b=fs.readFileSync(p);return file(name,p,{bytes:b.length,sha256:sha(b)});};
+ return [local('LOCAL_NODE_EXECUTABLE_NOT_RENDER_PIN',process.execPath),local('compiled/whole-video-worker.js',path.join(backend,'dist/attachments/video-processing/whole-video-worker.js')),...WHOLE_VIDEO_WORKER_GRAPH.map(n=>local('compiled/'+n,path.join(backend,'dist/attachments',n))),...MINIMAL_NATIVE_DISTRIBUTION.map(p=>file('distribution/'+p.file,path.join(bundle,p.file),p)),...['ffmpeg','ffprobe'].map(n=>file('native/'+n,path.join(bundle,'bin',n),MINIMAL_NATIVE[n])),...['ffmpeg','ffprobe'].map(n=>file('retained-image/'+n,path.join(bundle,'bin',n),MINIMAL_NATIVE[n]))];
+}
+async function measure(chunkSize){
+ const files=workload(),cpu=process.cpuUsage(),began=performance.now();let dataReads=0,eofReads=0,totalBytes=0,maxHashSliceMs=0,shortReads=0;
+ for(const item of files){
+  const handle=await fsp.open(item.file,'r');
+  try{
+   const info=await handle.stat();if(!info.isFile()||info.size!==item.bytes)throw Error('BENCHMARK_PIN_SIZE');const digest=crypto.createHash('sha256'),buffer=Buffer.alloc(Math.min(chunkSize,item.bytes));let at=0;
+   while(at<item.bytes){const wanted=Math.min(buffer.length,item.bytes-at),{bytesRead}=await handle.read(buffer,0,wanted,at);dataReads++;if(bytesRead<1)throw Error('BENCHMARK_TRUNCATED');if(bytesRead<wanted)shortReads++;const t=performance.now();digest.update(buffer.subarray(0,bytesRead));maxHashSliceMs=Math.max(maxHashSliceMs,performance.now()-t);at+=bytesRead;totalBytes+=bytesRead;}
+   const extra=await handle.read(buffer,0,1,at);eofReads++;if(extra.bytesRead!==0||digest.digest('hex')!==item.sha256)throw Error('BENCHMARK_PIN_HASH_OR_EOF');
+  }finally{await handle.close();}
+ }
+ const elapsedMs=performance.now()-began,usage=process.cpuUsage(cpu),resources=process.resourceUsage();return {chunkSize,files:files.length,totalBytes,dataReads,eofReads,shortReads,elapsedMs,cpuUserUs:usage.user,cpuSystemUs:usage.system,maxHashSliceMs,maxRssKiB:resources.maxRSS,rssBytesAtEnd:process.memoryUsage().rss};
+}
+if(process.argv[2]==='--child'){
+ const size=Number(process.argv[3]);if(![65536,1048576].includes(size)||process.argv.length!==4)throw Error('BENCHMARK_ARGUMENTS');measure(size).then(r=>console.log(JSON.stringify(r))).catch(()=>{console.error('PREFLIGHT_BENCHMARK_FAILED');process.exitCode=1;});
+}else{
+ if(process.argv.length!==2)throw Error('BENCHMARK_ARGUMENTS');if(fs.existsSync(out))throw Error('BENCHMARK_EVIDENCE_EXISTS');
+ const runs=[];for(const chunkSize of [65536,1048576,1048576,65536]){const r=spawnSync(process.execPath,[__filename,'--child',String(chunkSize)],{cwd:__dirname,windowsHide:true,encoding:'utf8',timeout:60000,maxBuffer:16384});if(r.error||r.status!==0||r.stderr)throw Error('BENCHMARK_CHILD_FAILED');const record=JSON.parse(r.stdout.trim());runs.push(record);console.log(JSON.stringify({run:runs.length,...record}));}
+ if(runs.some(r=>r.totalBytes!==runs[0].totalBytes||r.eofReads!==runs[0].eofReads))throw Error('BENCHMARK_WORKLOAD_MISMATCH');
+ const receipt={scope:'LOCAL_PINNED_FULL_FILE_VERIFICATION_NOT_RENDER_ACCEPTANCE',platform:process.platform,nodeVersion:process.version,ordering:'FRESH_PROCESS_ABBA_64K_1M_1M_64K',cache:'OS_CACHE_NOT_RESET_NO_COLD_CACHE_CLAIM; LOCAL_NODE_AND_GRAPH_PINS_PREPARE_BEFORE_MEASUREMENT',exclusions:['SQL admission','broker IPC and copying','Linux executable/runtime behavior','Render CPU/resource equivalence'],files:workload().map(({name,bytes,sha256})=>({name,bytes,sha256})),runs};fs.writeFileSync(out,JSON.stringify(receipt,null,2)+'\n',{flag:'wx'});
+}

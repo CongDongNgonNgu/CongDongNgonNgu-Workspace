@@ -1,0 +1,308 @@
+{
+  "scope": "LOCAL_PINNED_FULL_FILE_VERIFICATION_NOT_RENDER_ACCEPTANCE",
+  "platform": "win32",
+  "nodeVersion": "v24.18.0",
+  "ordering": "FRESH_PROCESS_ABBA_64K_1M_1M_64K",
+  "cache": "OS_CACHE_NOT_RESET_NO_COLD_CACHE_CLAIM; LOCAL_NODE_AND_GRAPH_PINS_PREPARE_BEFORE_MEASUREMENT",
+  "exclusions": [
+    "SQL admission",
+    "broker IPC and copying",
+    "Linux executable/runtime behavior",
+    "Render CPU/resource equivalence"
+  ],
+  "files": [
+    {
+      "name": "LOCAL_NODE_EXECUTABLE_NOT_RENDER_PIN",
+      "bytes": 92534088,
+      "sha256": "9a4eb5f1c29c6a2e93852ead46b999e284a6a5ca8bab4d4e241d587d025a52de"
+    },
+    {
+      "name": "compiled/whole-video-worker.js",
+      "bytes": 3070,
+      "sha256": "3e3b91b28106497cec600964adc1dddcfb96e241f40890bd0f71b9798c10aeba"
+    },
+    {
+      "name": "compiled/video/mp4.js",
+      "bytes": 11547,
+      "sha256": "2ced4bf6ef1964ecc7bec7987f180591284868edd0e0b52c048c0a7997204526"
+    },
+    {
+      "name": "compiled/video/binary.js",
+      "bytes": 4060,
+      "sha256": "10f9f6063743f3dc05e078a314b09574b405e1b02e22ebbe9ad6d782cf0c5c1b"
+    },
+    {
+      "name": "compiled/video/avc.js",
+      "bytes": 7746,
+      "sha256": "71115c32398971e302a80db313a0b0a9ef56b49671e918c4e805d7189927ddde"
+    },
+    {
+      "name": "compiled/video/aac.js",
+      "bytes": 2576,
+      "sha256": "54c37d65724e213dc1c5a7bd3f46fdcdbd6a0b9f21629c3b85e0edef5cd997d4"
+    },
+    {
+      "name": "compiled/video/sample-tables.js",
+      "bytes": 5441,
+      "sha256": "eab5c3daa2f12691b38986c83123240e0a2eb817fe219c9e0b409ec966f90f8e"
+    },
+    {
+      "name": "compiled/video/metadata.js",
+      "bytes": 2907,
+      "sha256": "ec9ce834b500b2b54e370f270a133676a9352a7e4885cb140d7938e21b82d0db"
+    },
+    {
+      "name": "compiled/validation/metadata.js",
+      "bytes": 1863,
+      "sha256": "18ab39ca14e5930d3b15d6db028ba43ab8c495ed7c82fa000f19380db2079162"
+    },
+    {
+      "name": "compiled/validation/validation-error.js",
+      "bytes": 568,
+      "sha256": "1ecbbd85df4bcefbfe07f5db8c8f964591d5aff32a5f45ed42e409a70e3e9ba7"
+    },
+    {
+      "name": "compiled/video-processing/whole-video-worker-protocol.js",
+      "bytes": 6661,
+      "sha256": "52b2479999dbe80f983a372519e0d677b62ca4f3fb211a535567f239ae0f95b8"
+    },
+    {
+      "name": "compiled/validation/image.js",
+      "bytes": 1285,
+      "sha256": "fc33bdf899240d0e0a914d8c04f9f2d895dba7d5939c68ce15577cb104ba2ca9"
+    },
+    {
+      "name": "compiled/validation/jpeg.js",
+      "bytes": 6925,
+      "sha256": "4ce4fb5d0e21d61635082670101db51dfbfa241702ee66c0a159c66bd60cc0df"
+    },
+    {
+      "name": "compiled/validation/png.js",
+      "bytes": 6680,
+      "sha256": "75452363b4f675706a34a1e2cfd5074692fc7c4b1a39c1f23b5902fa547c68c4"
+    },
+    {
+      "name": "compiled/validation/webp.js",
+      "bytes": 4426,
+      "sha256": "7bc27f77e50620e66ae344a93093441d63c871a519eafcfda0c93cb07fb96d08"
+    },
+    {
+      "name": "compiled/validation/structure.js",
+      "bytes": 686,
+      "sha256": "4fbee445664e01492522608a336563d0e720caf85eabdd862ec18486a9d6b14d"
+    },
+    {
+      "name": "compiled/processing/strip-image-metadata.js",
+      "bytes": 4532,
+      "sha256": "f57b962506091e1c7009c46beb5cc4d72aa7c3460e2f27d09fa44bb42aa67004"
+    },
+    {
+      "name": "distribution/BUILDING.md",
+      "bytes": 1110,
+      "sha256": "092be1680f71f191b4351f86dd22391c2a06c5325893fd717896a69c572c9751"
+    },
+    {
+      "name": "distribution/SOURCE-MATERIALS.md",
+      "bytes": 3018,
+      "sha256": "36beba2db2e770be55228c1ff6c8e72ff03051ff697579e102327eeb4899b2c5"
+    },
+    {
+      "name": "distribution/build/gcc-notice-source.json",
+      "bytes": 651,
+      "sha256": "0865ac9cb2279a8d6579cccaa302d389e89608e389105d8125f5049883e847f1"
+    },
+    {
+      "name": "distribution/build/native-build-inputs.json",
+      "bytes": 167788,
+      "sha256": "97d71d605cb3af2b41565a1784143332fa3576a3517c459968a38d280c432a32"
+    },
+    {
+      "name": "distribution/build/runtime-source-manifest.json",
+      "bytes": 1903,
+      "sha256": "f9ecb6c0c97375ab4e424d052f2211ef3c4dba2cb7e9d983e3ee8fd4fa4ac454"
+    },
+    {
+      "name": "distribution/evidence/observations.json",
+      "bytes": 3439560,
+      "sha256": "45a6054c1604d20c2c1350c6cd93d04c7860dbc349d64c311ba85bb2e2bd48de"
+    },
+    {
+      "name": "distribution/distribution-manifest.json",
+      "bytes": 3433,
+      "sha256": "51815496f1994d30b6d712bc79e3aba94ab2c10b80829821fadfce0524cb6cf3"
+    },
+    {
+      "name": "distribution/notices/ffmpeg/COPYING.GPLv2",
+      "bytes": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "name": "distribution/notices/ffmpeg/COPYING.GPLv3",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "name": "distribution/notices/ffmpeg/COPYING.LGPLv2.1",
+      "bytes": 26517,
+      "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+    },
+    {
+      "name": "distribution/notices/ffmpeg/COPYING.LGPLv3",
+      "bytes": 7651,
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "name": "distribution/notices/ffmpeg/CREDITS",
+      "bytes": 277,
+      "sha256": "28ecc96d495fa5ad48c76739a8f8d2c8980548d7a171585a6eb3f27a9ac8e4a2"
+    },
+    {
+      "name": "distribution/notices/ffmpeg/LICENSE.md",
+      "bytes": 4346,
+      "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+    },
+    {
+      "name": "distribution/notices/gcc/COPYING.RUNTIME",
+      "bytes": 3324,
+      "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74"
+    },
+    {
+      "name": "distribution/notices/gcc/COPYING3",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "name": "distribution/notices/glibc/COPYING.LIB",
+      "bytes": 26530,
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    {
+      "name": "distribution/notices/nasm/AUTHORS",
+      "bytes": 3060,
+      "sha256": "8a7bd0cc6c517a220265548bf2ecf62fe89bf682b6a9938afb7521008679149e"
+    },
+    {
+      "name": "distribution/notices/nasm/LICENSE",
+      "bytes": 1521,
+      "sha256": "1563996c52e220e15ef2418e67d39488255aa8c28c89e617074d3afe3ee329e0"
+    },
+    {
+      "name": "distribution/source/ffmpeg.tar.gz",
+      "bytes": 17330151,
+      "sha256": "cd6175d64b7f152469d48ceffa0dcb3bf36bb3bcae42aece46570d48563cdb85"
+    },
+    {
+      "name": "distribution/source/gcc/Makefile.in",
+      "bytes": 39964,
+      "sha256": "c215d843ba933a8e63f4ae4f9848a58382bf53b15371970b4ff6a9623dea520c"
+    },
+    {
+      "name": "distribution/source/gcc/crtstuff.c",
+      "bytes": 26399,
+      "sha256": "5859380c2242ce108b323fe216847df6f2be052fa98ca56eb6284daacda3befd"
+    },
+    {
+      "name": "distribution/source/gcc/libgcc2.c",
+      "bytes": 74797,
+      "sha256": "0bf1fa3e4b9be1fd45a47682cb119d4f8fda17f02398d157a189d49c6f2d2919"
+    },
+    {
+      "name": "distribution/source/glibc/glibc_2.36-9+deb12u10.debian.tar.xz",
+      "bytes": 902612,
+      "sha256": "6ad2f9dfc88bec54f0bacab04d14f71dbd3eea0cedd91a23a8911fd09847fbc9"
+    },
+    {
+      "name": "distribution/source/glibc/glibc_2.36-9+deb12u10.dsc",
+      "bytes": 9765,
+      "sha256": "ba6d00fde9d2f11af56861674dc87c5dc5a7c3f2c1c0a7dd4d63d76639e6ec98"
+    },
+    {
+      "name": "distribution/source/glibc/glibc_2.36.orig.tar.xz",
+      "bytes": 19363988,
+      "sha256": "a543c02070d46ccaf866957efd13f10c924daa74c86a90a0254db09a92a708ee"
+    },
+    {
+      "name": "distribution/source/nasm.tar.gz",
+      "bytes": 1688160,
+      "sha256": "5bc940dd8a4245686976a8f7e96ba9340a0915f2d5b88356874890e207bdb581"
+    },
+    {
+      "name": "native/ffmpeg",
+      "bytes": 7081296,
+      "sha256": "031ffb3a5ccd03437daf983c121b9f01d3974ed8e295057faa912925f84db5f3"
+    },
+    {
+      "name": "native/ffprobe",
+      "bytes": 6868128,
+      "sha256": "36e837d351e47d525dd6438f0141c2c7dc4bc7d49e27e3836acff137a601b9b3"
+    },
+    {
+      "name": "retained-image/ffmpeg",
+      "bytes": 7081296,
+      "sha256": "031ffb3a5ccd03437daf983c121b9f01d3974ed8e295057faa912925f84db5f3"
+    },
+    {
+      "name": "retained-image/ffprobe",
+      "bytes": 6868128,
+      "sha256": "36e837d351e47d525dd6438f0141c2c7dc4bc7d49e27e3836acff137a601b9b3"
+    }
+  ],
+  "runs": [
+    {
+      "chunkSize": 65536,
+      "files": 47,
+      "totalBytes": 163718820,
+      "dataReads": 2534,
+      "eofReads": 47,
+      "shortReads": 0,
+      "elapsedMs": 439.0609,
+      "cpuUserUs": 156000,
+      "cpuSystemUs": 63000,
+      "maxHashSliceMs": 0.2693999999999619,
+      "maxRssKiB": 153536,
+      "rssBytesAtEnd": 67612672
+    },
+    {
+      "chunkSize": 1048576,
+      "files": 47,
+      "totalBytes": 163718820,
+      "dataReads": 197,
+      "eofReads": 47,
+      "shortReads": 0,
+      "elapsedMs": 137.3521,
+      "cpuUserUs": 109000,
+      "cpuSystemUs": 16000,
+      "maxHashSliceMs": 0.8899000000000115,
+      "maxRssKiB": 153432,
+      "rssBytesAtEnd": 76517376
+    },
+    {
+      "chunkSize": 1048576,
+      "files": 47,
+      "totalBytes": 163718820,
+      "dataReads": 197,
+      "eofReads": 47,
+      "shortReads": 0,
+      "elapsedMs": 145.1945,
+      "cpuUserUs": 94000,
+      "cpuSystemUs": 32000,
+      "maxHashSliceMs": 1.0679000000000087,
+      "maxRssKiB": 153324,
+      "rssBytesAtEnd": 76443648
+    },
+    {
+      "chunkSize": 65536,
+      "files": 47,
+      "totalBytes": 163718820,
+      "dataReads": 2534,
+      "eofReads": 47,
+      "shortReads": 0,
+      "elapsedMs": 225.4622,
+      "cpuUserUs": 188000,
+      "cpuSystemUs": 47000,
+      "maxHashSliceMs": 0.2458000000000311,
+      "maxRssKiB": 153280,
+      "rssBytesAtEnd": 67559424
+    }
+  ]
+}
