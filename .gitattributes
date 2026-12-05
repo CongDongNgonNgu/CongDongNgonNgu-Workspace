@@ -1,0 +1,5 @@
+# Preserve exact benchmark evidence bytes across Windows/Linux checkouts.
+phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/evidence-002/preflight-read-batching-20261205.json -text
+phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/evidence-002/preflight-read-benchmark-20261205.source.txt -text
+phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/evidence-002/native-preflight-cost-20261205.json -text
+phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/evidence-002/native-preflight-cost-20261205.source.txt -text
