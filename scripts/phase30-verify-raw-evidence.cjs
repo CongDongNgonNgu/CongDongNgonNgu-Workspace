@@ -8,6 +8,7 @@ function verifyRawEvidence(){
  const groups=[
   [state.preflightReadBatching?.benchmark,'preflight-read-batching-20261205.json','preflight-read-benchmark-20261205.source.txt'],
   [state.nativePreflightCostMeasurement?.benchmark,'native-preflight-cost-20261205.json','native-preflight-cost-20261205.source.txt'],
+  [state.sealedCopyBatching?.benchmark,'sealed-copy-batching-20261205.json','sealed-copy-batching-20261205.source.txt'],
  ];
  const files=[];
  for(const [metadata,receipt,source]of groups){
