@@ -3,39 +3,39 @@
   "phase": "LNG-30-002",
   "status": "IN_PROGRESS_REMEDIATE_AND_RETEST",
   "backend": {
-    "pr": 176,
-    "head": "a0925264264e41b21052164ab145e20195ade166",
-    "merged": "c1809845e089314b88ea2ac755847f5e0f7f9dee",
-    "tree": "034e43b35513392735cb39ad484c5c8cb51a5533",
+    "pr": 177,
+    "head": "3ec17938ce0148cbeabe3a11e3bc943d4cef6225",
+    "merged": "28f23f2a52ef66a30e6d34b55e0b2d9906fd4e58",
+    "tree": "cd0e7e726222449e12a7b3234f3f4f2b2532c433",
     "reviewedTreeEqual": true,
     "prCI": {
-      "quality": 47732853779,
-      "reproduction": 47732855017,
+      "quality": 47755674732,
+      "reproduction": 47755674749,
       "result": "SUCCESS"
     },
     "postMergeCI": {
-      "quality": 47734666886,
-      "reproduction": 47734666737,
+      "quality": 47758067108,
+      "reproduction": 47758067278,
       "result": "SUCCESS"
     },
-    "temporaryBranch": "perf/phase30-boot-revalidation",
+    "temporaryBranch": "test/phase30-parent-cpu-profile",
     "remoteAndLocalBranchRemoved": true,
     "worktreeRemoved": true,
     "remoteTrackingPruned": true,
-    "change": "REUSE_PRIVATE_ORIGINAL_COLD_FROZEN_STRUCTURAL_GRAPH_ON_BOOT_REVALIDATION",
-    "freshOriginalPinsFullManifestHashProcessGuardsEnvelopeAuthSqlAndLimitsUnchanged": true,
-    "noSharedCacheOrClockRenewal": true,
+    "change": "OBSERVE_API_PROCESS_CPU_DURING_PARENT_PREFLIGHT_PHASES",
+    "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+    "authorizationOriginalPromisesClosureJoinsAndLimitsUnchanged": true,
     "fullPipelineImprovementObserved": false
   },
   "render": {
     "classification": "EXISTING_TEST_ONLY",
     "service": "srv-dahnerh594qs73fp3420",
     "branch": "dev",
-    "source": "c1809845e089314b88ea2ac755847f5e0f7f9dee",
-    "deployment": "dep-dcb1ugqvcj2c73bo30tg",
+    "source": "28f23f2a52ef66a30e6d34b55e0b2d9906fd4e58",
+    "deployment": "dep-dcb4jr3rjlhs73c0lo7g",
     "status": "LIVE_ORDINARY_START_RESTORED",
     "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
-    "buildSourcePin": "c1809845e089314b88ea2ac755847f5e0f7f9dee",
+    "buildSourcePin": "28f23f2a52ef66a30e6d34b55e0b2d9906fd4e58",
     "autoDeploy": false,
     "restoreHealth": {
       "status": 200,
@@ -45,14 +45,14 @@
       "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
       "frame": "DENY",
       "nosniff": "nosniff",
-      "observedAt": "2026-12-07T05:17:05.086Z",
+      "observedAt": "2026-12-07T06:25:42.509Z",
       "securityHeaders": "CSP_FRAME_DENY_NOSNIFF"
     },
     "storageProvider": "r2",
     "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
     "activeDiagnosticRun": false,
-    "processorResourcesSha256": "02fa42536cef1c5b8bdb6ba15df56f5e6d6f14f9f1e77d66ae331ae13e5516ba",
-    "priorRestorationHealthProbe": "FAILED_TIMEOUT_NO_STATUS_CAPTURED"
+    "processorResourcesSha256": "ef628e82ba7b662587fc9365a181c3bf76bd8adefb84782457c857434705b7b1",
+    "priorRestorationHealthProbe": "UAT_HEALTH_PROBE_FAILED_NO_STATUS_OR_CAUSE_CAPTURED"
   },
   "browser": {
     "health": "EARLIER_REAL_BROWSER_TEST_JSON_PASS_LATEST_RESTORE_HTTP_ONLY",
@@ -74,13 +74,13 @@
   },
   "readback": {
     "kind": "UAT_EXACT_RUN_READBACK",
-    "runId": "9f6bfd4a-7b48-4426-ab4c-dd5098790c4f",
+    "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
     "state": [
       {
         "run_state": "CLOSED",
         "expired": true,
         "control_state": "CONSUMED",
-        "consumed_at": "2026-12-07T02:44:23.193Z"
+        "consumed_at": "2026-12-07T05:49:52.955Z"
       }
     ],
     "owned": {
@@ -90,7 +90,7 @@
     },
     "sessions": [
       {
-        "id": "e70c1a2f-1c20-4c27-a937-2fdbf7d68b41",
+        "id": "fa15fb98-0f16-4cf0-af4a-38aef2b71e5c",
         "revoked": true,
         "expired": true
       }
@@ -121,7 +121,7 @@
     ],
     "attachmentStates": [
       {
-        "id": "4e694d97-ad01-4faf-9f16-6020e9bb7ec3",
+        "id": "3046116f-38d0-465e-b24b-ed7bb3eb4f20",
         "format": "VIDEO",
         "state": "DELETED",
         "rejection_code": "PROCESSING_FAILED",
@@ -132,7 +132,7 @@
       }
     ],
     "producerLeases": [],
-    "observedAt": "2026-12-07T05:15:46.897Z",
+    "observedAt": "2026-12-07T06:21:37.700Z",
     "pgState": "CLOSED"
   },
   "preparation": {
@@ -7615,6 +7615,1323 @@
           }
         ]
       }
+    },
+    {
+      "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+      "source": "28f23f2a52ef66a30e6d34b55e0b2d9906fd4e58",
+      "deployment": "dep-dcb4gp0u01pc73f5t71g",
+      "manifestSha256": "be80c8e86779499288ba6bbc331a7f150540657e3ed6eae77730f2ece6456087",
+      "processorResourcesSha256": "ef628e82ba7b662587fc9365a181c3bf76bd8adefb84782457c857434705b7b1",
+      "notBefore": "2026-12-07T05:45:27.775Z",
+      "expiresAt": "2026-12-07T05:55:17.000Z",
+      "http": [
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video-init",
+          "attempt": "video-init-attempt",
+          "status": 201,
+          "state": "TEMPORARY",
+          "errorCode": null,
+          "durationMs": 2308,
+          "observedAt": "2026-12-07T05:51:00.468Z"
+        },
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video-upload",
+          "attempt": "video-upload-attempt",
+          "status": 200,
+          "state": "PENDING",
+          "errorCode": null,
+          "durationMs": 7061,
+          "observedAt": "2026-12-07T05:51:07.530Z"
+        },
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video-finalize",
+          "attempt": "video-z-producer",
+          "status": 500,
+          "state": null,
+          "errorCode": "INTERNAL_SERVER_ERROR",
+          "durationMs": 18540,
+          "observedAt": "2026-12-07T05:51:26.071Z"
+        },
+        {
+          "kind": "UAT_DRIVER_FAILED",
+          "code": "UAT_MEDIA_OPERATION_FAILED",
+          "observedAt": "2026-12-07T05:51:28.070Z"
+        }
+      ],
+      "diagnostics": [
+        {
+          "kind": "DIAGNOSTIC_VIDEO_API_RESOURCE_SNAPSHOT",
+          "stage": "BEFORE_WORKER",
+          "remainingOriginalBudgetMs": 14697,
+          "apiCurrentRssBytes": 129638400,
+          "apiProcessLifetimeMaxRssBytes": 132820992,
+          "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE"
+        },
+        {
+          "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+          "role": "WHOLE_VIDEO_WORKER",
+          "outcome": "SOURCE_VALIDATED_ORIGINAL_RETAINED",
+          "originalClosureObserved": false,
+          "archiveObservation": "NOT_APPLICABLE",
+          "phases": [
+            {
+              "phase": "HOST",
+              "observedMs": 86,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 160,
+                "system": 12
+              }
+            },
+            {
+              "phase": "NODE_FILE",
+              "observedMs": 3810,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 554652,
+                "system": 27730
+              }
+            },
+            {
+              "phase": "WORKER_FILE",
+              "observedMs": 0,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 324,
+                "system": 23
+              }
+            },
+            {
+              "phase": "BROKER_FILE",
+              "observedMs": 0,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 320,
+                "system": 22
+              }
+            },
+            {
+              "phase": "WORKER_GRAPH",
+              "observedMs": 90,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 1564,
+                "system": 2778
+              }
+            },
+            {
+              "phase": "SCRATCH_SETUP",
+              "observedMs": 7,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 1763,
+                "system": 57
+              }
+            },
+            {
+              "phase": "BROKER_ADMISSION",
+              "observedMs": 37,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 6946,
+                "system": 287
+              }
+            },
+            {
+              "phase": "BROKER_PREPARATION_OBSERVED",
+              "observedMs": 57,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 4586,
+                "system": 2856
+              }
+            },
+            {
+              "phase": "WORKER_ADMISSION",
+              "observedMs": 37,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 6625,
+                "system": 198
+              }
+            },
+            {
+              "phase": "PERMIT_WORKER_SOURCE_VALIDATION",
+              "observedMs": 760,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 3413,
+                "system": 105
+              }
+            }
+          ],
+          "totalObservedMs": 4889,
+          "phasesTruncated": false,
+          "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+          "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+          "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+        },
+        {
+          "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+          "role": "TIME_VERSION",
+          "outcome": "COMMAND_SUCCESS_ORIGINAL_CLOSED",
+          "originalClosureObserved": true,
+          "archiveObservation": "NOT_APPLICABLE",
+          "phases": [
+            {
+              "phase": "HOST",
+              "observedMs": 113,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 29546,
+                "system": 0
+              }
+            },
+            {
+              "phase": "TIME_BUNDLE_AND_EXECUTABLE",
+              "observedMs": 791,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 96614,
+                "system": 3969
+              }
+            },
+            {
+              "phase": "BROKER_ADMISSION",
+              "observedMs": 119,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 6630,
+                "system": 2042
+              }
+            },
+            {
+              "phase": "BROKER_PREPARATION_OBSERVED",
+              "observedMs": 5,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 3291,
+                "system": 1943
+              }
+            },
+            {
+              "phase": "COMMAND_ADMISSION",
+              "observedMs": 90,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 6866,
+                "system": 2059
+              }
+            },
+            {
+              "phase": "PERMIT_EXECUTION_ORIGINAL_CLOSE",
+              "observedMs": 3,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 2149,
+                "system": 0
+              }
+            }
+          ],
+          "totalObservedMs": 1124,
+          "phasesTruncated": false,
+          "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+          "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+          "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+        },
+        {
+          "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+          "sequence": 0,
+          "elapsedMs": 6714,
+          "commandElapsedMs": 1322,
+          "remainingOriginalBudgetMs": 7983,
+          "apiCurrentRssBytes": 134508544,
+          "apiProcessLifetimeMaxRssBytes": 138293248,
+          "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+          "combinedObservedJobPeakBytes": 113131520,
+          "scratchReservationBytes": 17299632,
+          "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+        },
+        {
+          "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+          "role": "FFMPEG_VERSION",
+          "outcome": "COMMAND_SUCCESS_ORIGINAL_CLOSED",
+          "originalClosureObserved": true,
+          "archiveObservation": "VERIFIED_NOW",
+          "phases": [
+            {
+              "phase": "HOST",
+              "observedMs": 77,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 1548,
+                "system": 2520
+              }
+            },
+            {
+              "phase": "MANIFEST",
+              "observedMs": 0,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 583,
+                "system": 338
+              }
+            },
+            {
+              "phase": "FF_ARCHIVES",
+              "observedMs": 1401,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 181595,
+                "system": 17411
+              }
+            },
+            {
+              "phase": "EXECUTABLES_TIME_BUNDLE_AND_BROKER",
+              "observedMs": 394,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 41384,
+                "system": 9585
+              }
+            },
+            {
+              "phase": "BROKER_ADMISSION",
+              "observedMs": 1228,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 179417,
+                "system": 3669
+              }
+            },
+            {
+              "phase": "BROKER_PREPARATION_OBSERVED",
+              "observedMs": 292,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 28246,
+                "system": 5975
+              }
+            },
+            {
+              "phase": "COMMAND_ADMISSION",
+              "observedMs": 1505,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 200189,
+                "system": 11907
+              }
+            },
+            {
+              "phase": "PERMIT_EXECUTION_ORIGINAL_CLOSE",
+              "observedMs": 101,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 2300,
+                "system": 0
+              }
+            }
+          ],
+          "totalObservedMs": 5001,
+          "phasesTruncated": false,
+          "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+          "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+          "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+        },
+        {
+          "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+          "sequence": 1,
+          "elapsedMs": 11716,
+          "commandElapsedMs": 5002,
+          "remainingOriginalBudgetMs": 2980,
+          "apiCurrentRssBytes": 137805824,
+          "apiProcessLifetimeMaxRssBytes": 153120768,
+          "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+          "combinedObservedJobPeakBytes": 121139200,
+          "scratchReservationBytes": 17299632,
+          "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+        },
+        {
+          "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+          "role": "FFPROBE_VERSION",
+          "outcome": "COMMAND_SUCCESS_ORIGINAL_CLOSED",
+          "originalClosureObserved": true,
+          "archiveObservation": "REUSED",
+          "phases": [
+            {
+              "phase": "HOST",
+              "observedMs": 10,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 3669,
+                "system": 1033
+              }
+            },
+            {
+              "phase": "MANIFEST",
+              "observedMs": 2,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 698,
+                "system": 50
+              }
+            },
+            {
+              "phase": "FF_ARCHIVES",
+              "observedMs": 0,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 26,
+                "system": 2
+              }
+            },
+            {
+              "phase": "EXECUTABLES_TIME_BUNDLE_AND_BROKER",
+              "observedMs": 369,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 45304,
+                "system": 10750
+              }
+            },
+            {
+              "phase": "BROKER_ADMISSION",
+              "observedMs": 1193,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 147010,
+                "system": 13504
+              }
+            },
+            {
+              "phase": "BROKER_PREPARATION_OBSERVED",
+              "observedMs": 301,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 29647,
+                "system": 7785
+              }
+            },
+            {
+              "phase": "COMMAND_ADMISSION",
+              "observedMs": 813,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 104704,
+                "system": 3106
+              }
+            },
+            {
+              "phase": "PERMIT_EXECUTION_ORIGINAL_CLOSE",
+              "observedMs": 3,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 904,
+                "system": 883
+              }
+            }
+          ],
+          "totalObservedMs": 2695,
+          "phasesTruncated": false,
+          "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+          "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+          "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+        },
+        {
+          "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+          "sequence": 2,
+          "elapsedMs": 14414,
+          "commandElapsedMs": 2697,
+          "remainingOriginalBudgetMs": 282,
+          "apiCurrentRssBytes": 140259328,
+          "apiProcessLifetimeMaxRssBytes": 156438528,
+          "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+          "combinedObservedJobPeakBytes": 135983104,
+          "scratchReservationBytes": 17299632,
+          "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+        },
+        {
+          "kind": "DIAGNOSTIC_VIDEO_WORKER_FAILURE",
+          "stage": "WORKER_EXECUTION",
+          "reason": "SESSION_FAILURE",
+          "spawnAttempted": true,
+          "uncertain": false,
+          "elapsedMs": 15006,
+          "remainingOriginalBudgetMs": -399,
+          "originalDeadlineExpired": true,
+          "cancelled": true,
+          "resourceSampleRecords": 9,
+          "terminalStatus": "NOT_OBSERVED",
+          "terminalOk": null,
+          "rootCode": null,
+          "rootSignal": null
+        },
+        {
+          "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+          "role": "SOURCE_PROBE",
+          "outcome": "FOREGROUND_FAILURE",
+          "originalClosureObserved": false,
+          "archiveObservation": "REUSED",
+          "phases": [
+            {
+              "phase": "HOST",
+              "observedMs": 4,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 2274,
+                "system": 1713
+              }
+            },
+            {
+              "phase": "MANIFEST",
+              "observedMs": 69,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 870,
+                "system": 149
+              }
+            },
+            {
+              "phase": "FF_ARCHIVES",
+              "observedMs": 0,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 27,
+                "system": 2
+              }
+            },
+            {
+              "phase": "EXECUTABLES_TIME_BUNDLE_AND_BROKER",
+              "observedMs": 111,
+              "completed": true,
+              "cpuUsageMicros": {
+                "user": 25825,
+                "system": 1026
+              }
+            },
+            {
+              "phase": "BROKER_ADMISSION",
+              "observedMs": 588,
+              "completed": false,
+              "cpuUsageMicros": {
+                "user": 63957,
+                "system": 5248
+              }
+            }
+          ],
+          "totalObservedMs": 773,
+          "phasesTruncated": false,
+          "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+          "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+          "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+        },
+        {
+          "kind": "DIAGNOSTIC_NATIVE_SOURCE_FAILURE",
+          "command": "SOURCE_PROBE",
+          "code": "PROCESSING_CANCELLED",
+          "state": "BROKER_GATE",
+          "elapsedMs": 774,
+          "expired": true,
+          "brokerSpawnIntent": false,
+          "commandPermitIntent": false,
+          "nativeStarted": false
+        },
+        {
+          "kind": "DIAGNOSTIC_VIDEO_JOB_FAILURE",
+          "stage": "NATIVE_COMMAND",
+          "sequence": 3,
+          "elapsedMs": 15190,
+          "remainingOriginalBudgetMs": -494
+        },
+        {
+          "kind": "DIAGNOSTIC_VIDEO_WORKER_TERMINAL",
+          "role": "WHOLE_VIDEO_WORKER",
+          "elapsedMs": 15104,
+          "remainingOriginalBudgetMs": -497,
+          "originalDeadlineExpired": true,
+          "cancelled": true,
+          "resourceSampleRecords": 9,
+          "terminalStatus": "WORKER_CLOSED",
+          "terminalOk": false,
+          "rootCode": -1,
+          "rootSignal": 9,
+          "originalClosureObserved": false,
+          "scope": "VALIDATED_C_TERMINAL_NOT_ORIGINAL_JOIN"
+        }
+      ],
+      "promotion": [
+        {
+          "kind": "DIAGNOSTIC_PROMOTION",
+          "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+          "stage": "CONFIGURED",
+          "elapsedMs": 398
+        },
+        {
+          "kind": "DIAGNOSTIC_PROMOTION",
+          "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+          "stage": "RESOURCES_READY",
+          "elapsedMs": 4707
+        },
+        {
+          "kind": "DIAGNOSTIC_PROMOTION",
+          "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+          "stage": "APPLICATION_CREATED",
+          "elapsedMs": 5308
+        },
+        {
+          "kind": "DIAGNOSTIC_PROMOTION",
+          "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+          "stage": "APPLICATION_INITIALIZED",
+          "elapsedMs": 7402
+        },
+        {
+          "kind": "DIAGNOSTIC_PROMOTION",
+          "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+          "stage": "HTTP_PUBLISHED",
+          "elapsedMs": 7700
+        }
+      ],
+      "operatorClockReceipts": {
+        "waiting": {
+          "kind": "UAT_EXPECTATION_INSERTED",
+          "waitingNonce": "238071a8-c638-4723-9ce6-2ef02aafd436",
+          "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+          "clock": {
+            "kind": "UAT_OPERATOR_DB_CLOCK_READY",
+            "originalObservedAt": "2026-12-07T05:49:13.454Z",
+            "dbObservedAt": "2026-12-07T05:49:14.084Z",
+            "waitedMs": 394
+          }
+        },
+        "boot": {
+          "kind": "UAT_CONTROL_RECEIPT_STORED",
+          "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+          "state": "CONSUMED",
+          "runState": "ACTIVE",
+          "clock": {
+            "kind": "UAT_OPERATOR_DB_CLOCK_READY",
+            "originalObservedAt": "2026-12-07T05:49:52.493Z",
+            "dbObservedAt": "2026-12-07T05:49:52.524Z",
+            "waitedMs": 46
+          }
+        }
+      },
+      "health": {
+        "baseline": [
+          {
+            "status": null,
+            "error": "UAT_HEALTH_PROBE_FAILED",
+            "observedAt": "2026-12-07T05:50:26.173Z",
+            "durationMs": 10696
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:50:27.592Z",
+            "durationMs": 411
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:50:29.083Z",
+            "durationMs": 482
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:50:30.582Z",
+            "durationMs": 483
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:50:31.791Z",
+            "durationMs": 199
+          }
+        ],
+        "overlap": [
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:08.199Z",
+            "durationMs": 4311
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:09.982Z",
+            "durationMs": 773
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:11.789Z",
+            "durationMs": 803
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:13.178Z",
+            "durationMs": 376
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:14.777Z",
+            "durationMs": 586
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:17.377Z",
+            "durationMs": 1600
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:18.879Z",
+            "durationMs": 503
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:20.678Z",
+            "durationMs": 796
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:22.500Z",
+            "durationMs": 806
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:24.172Z",
+            "durationMs": 663
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:25.975Z",
+            "durationMs": 788
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:27.187Z",
+            "durationMs": 209
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:28.571Z",
+            "durationMs": 373
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:30.181Z",
+            "durationMs": 599
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:31.492Z",
+            "durationMs": 300
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:32.776Z",
+            "durationMs": 278
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:35.769Z",
+            "durationMs": 1993
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:37.084Z",
+            "durationMs": 302
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:38.372Z",
+            "durationMs": 288
+          },
+          {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "cacheControl": null,
+            "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+            "frame": "DENY",
+            "nosniff": "nosniff",
+            "observedAt": "2026-12-07T05:51:39.683Z",
+            "durationMs": 296
+          }
+        ],
+        "resourceHeadroomAcceptance": "NOT_CLAIMED_API_SAMPLES_AND_LIFETIME_MAX_ARE_NOT_PER_JOB_OR_CONTAINER_PEAK"
+      },
+      "resourceSummary": {
+        "workerResourceSampleRecords": 9,
+        "apiSampleRecords": 4,
+        "apiCurrentRssBytes": {
+          "minimum": 129638400,
+          "maximum": 140259328
+        },
+        "apiProcessLifetimeMaxRssBytes": {
+          "minimum": 132820992,
+          "maximum": 156438528
+        },
+        "combinedObservedWorkerAndSerialNativePeakBytes": 135983104,
+        "nativeParentWallPhaseSumsMs": {
+          "HOST": 204,
+          "TIME_BUNDLE_AND_EXECUTABLE": 791,
+          "BROKER_ADMISSION": 3128,
+          "BROKER_PREPARATION_OBSERVED": 598,
+          "COMMAND_ADMISSION": 2408,
+          "PERMIT_EXECUTION_ORIGINAL_CLOSE": 107,
+          "MANIFEST": 71,
+          "FF_ARCHIVES": 1401,
+          "EXECUTABLES_TIME_BUNDLE_AND_BROKER": 874
+        },
+        "nativeParentApiProcessCpuPhaseSumsMicros": {
+          "HOST": {
+            "user": 37037,
+            "system": 5266
+          },
+          "TIME_BUNDLE_AND_EXECUTABLE": {
+            "user": 96614,
+            "system": 3969
+          },
+          "BROKER_ADMISSION": {
+            "user": 397014,
+            "system": 24463
+          },
+          "BROKER_PREPARATION_OBSERVED": {
+            "user": 61184,
+            "system": 15703
+          },
+          "COMMAND_ADMISSION": {
+            "user": 311759,
+            "system": 17072
+          },
+          "PERMIT_EXECUTION_ORIGINAL_CLOSE": {
+            "user": 5353,
+            "system": 883
+          },
+          "MANIFEST": {
+            "user": 2151,
+            "system": 537
+          },
+          "FF_ARCHIVES": {
+            "user": 181648,
+            "system": 17415
+          },
+          "EXECUTABLES_TIME_BUNDLE_AND_BROKER": {
+            "user": 112513,
+            "system": 21361
+          }
+        },
+        "scope": "API_PROCESS_DURING_HEALTH_OVERLAP_NOT_EXCLUSIVE_SQL_C_OR_JOB_CPU_NO_CAUSAL_PIPELINE_GAIN"
+      },
+      "readyObserved": false,
+      "positiveProviderGetObserved": false,
+      "remainingStatusMetadataContentThumbnail": "NOT_RUN",
+      "result": "THREE_NATIVE_COMMANDS_CLOSED_SOURCE_PROBE_BROKER_GATE_ORIGINAL_BUDGET_EXPIRED_API_CPU_OBSERVED_EXACT_CLEANUP_VERIFIED",
+      "bootObserved": true,
+      "closedReceipt": {
+        "kind": "DIAGNOSTIC_RUNTIME_CLOSED",
+        "scope": "OWNED_DIAGNOSTIC_WAITING_CLOSED",
+        "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+        "waitingNonce": "238071a8-c638-4723-9ce6-2ef02aafd436",
+        "sourceSha": "28f23f2a52ef66a30e6d34b55e0b2d9906fd4e58",
+        "manifestSha256": "be80c8e86779499288ba6bbc331a7f150540657e3ed6eae77730f2ece6456087"
+      },
+      "originalRuntimeClosureTimestamp": "NOT_CAPTURED_NOT_INFERRED_FROM_EXPIRY",
+      "readbackBeforeCleanup": {
+        "kind": "UAT_EXACT_RUN_READBACK",
+        "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+        "state": [
+          {
+            "run_state": "ACTIVE",
+            "expired": false,
+            "control_state": "CONSUMED",
+            "consumed_at": "2026-12-07T05:49:52.955Z"
+          }
+        ],
+        "owned": {
+          "attachments": 1,
+          "objects": 1,
+          "cleanup_jobs": 0
+        },
+        "sessions": [
+          {
+            "id": "fa15fb98-0f16-4cf0-af4a-38aef2b71e5c",
+            "revoked": true,
+            "expired": false
+          }
+        ],
+        "attempts": [
+          {
+            "state": "AVAILABLE",
+            "count": 4
+          },
+          {
+            "state": "BOUND",
+            "count": 3
+          }
+        ],
+        "operations": [
+          {
+            "operation_key": "policy-i001",
+            "state": "BOUND"
+          },
+          {
+            "operation_key": "policy-i003",
+            "state": "BOUND"
+          },
+          {
+            "operation_key": "policy-i006",
+            "state": "BOUND"
+          }
+        ],
+        "attachmentStates": [
+          {
+            "id": "3046116f-38d0-465e-b24b-ed7bb3eb4f20",
+            "format": "VIDEO",
+            "state": "PENDING",
+            "rejection_code": null,
+            "physically_clean": false,
+            "upload_slot_held": false,
+            "pending_slot_held": true,
+            "lease_owner": "ccf726dd-19a9-40c5-93c1-9b391ff8250f"
+          }
+        ],
+        "producerLeases": [
+          {
+            "attachment_id": "3046116f-38d0-465e-b24b-ed7bb3eb4f20",
+            "owner": "ccf726dd-19a9-40c5-93c1-9b391ff8250f"
+          }
+        ],
+        "observedAt": "2026-12-07T05:53:20.154Z",
+        "pgState": "CLOSED"
+      },
+      "preRetirementReadback": {
+        "kind": "UAT_EXACT_RUN_READBACK",
+        "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+        "state": [
+          {
+            "run_state": "CLOSED",
+            "expired": true,
+            "control_state": "CONSUMED",
+            "consumed_at": "2026-12-07T05:49:52.955Z"
+          }
+        ],
+        "owned": {
+          "attachments": 1,
+          "objects": 1,
+          "cleanup_jobs": 1
+        },
+        "sessions": [
+          {
+            "id": "fa15fb98-0f16-4cf0-af4a-38aef2b71e5c",
+            "revoked": true,
+            "expired": true
+          }
+        ],
+        "attempts": [
+          {
+            "state": "AVAILABLE",
+            "count": 4
+          },
+          {
+            "state": "BOUND",
+            "count": 3
+          }
+        ],
+        "operations": [
+          {
+            "operation_key": "policy-i001",
+            "state": "BOUND"
+          },
+          {
+            "operation_key": "policy-i003",
+            "state": "BOUND"
+          },
+          {
+            "operation_key": "policy-i006",
+            "state": "BOUND"
+          }
+        ],
+        "attachmentStates": [
+          {
+            "id": "3046116f-38d0-465e-b24b-ed7bb3eb4f20",
+            "format": "VIDEO",
+            "state": "REJECTED",
+            "rejection_code": "PROCESSING_FAILED",
+            "physically_clean": false,
+            "upload_slot_held": false,
+            "pending_slot_held": false,
+            "lease_owner": null
+          }
+        ],
+        "producerLeases": [],
+        "observedAt": "2026-12-07T05:56:02.302Z",
+        "pgState": "CLOSED"
+      },
+      "cleanup": {
+        "kind": "UAT_EXACT_OWNED_CLEANUP",
+        "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+        "scope": "LITERAL_OWNED_FIXTURES_ONLY",
+        "retained": [
+          {
+            "id": "3046116f-38d0-465e-b24b-ed7bb3eb4f20",
+            "state": "DELETED",
+            "physically_clean": true
+          }
+        ],
+        "exactAbsent": 3,
+        "unresolvedJobs": 0,
+        "globalScan": false,
+        "productRetention": "UNCHANGED_NOT_PURGED",
+        "observedAt": "2026-12-07T05:56:22.792Z"
+      },
+      "independentReadback": {
+        "kind": "UAT_EXACT_RUN_READBACK",
+        "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+        "state": [
+          {
+            "run_state": "CLOSED",
+            "expired": true,
+            "control_state": "CONSUMED",
+            "consumed_at": "2026-12-07T05:49:52.955Z"
+          }
+        ],
+        "owned": {
+          "attachments": 1,
+          "objects": 1,
+          "cleanup_jobs": 1
+        },
+        "sessions": [
+          {
+            "id": "fa15fb98-0f16-4cf0-af4a-38aef2b71e5c",
+            "revoked": true,
+            "expired": true
+          }
+        ],
+        "attempts": [
+          {
+            "state": "AVAILABLE",
+            "count": 4
+          },
+          {
+            "state": "BOUND",
+            "count": 3
+          }
+        ],
+        "operations": [
+          {
+            "operation_key": "policy-i001",
+            "state": "BOUND"
+          },
+          {
+            "operation_key": "policy-i003",
+            "state": "BOUND"
+          },
+          {
+            "operation_key": "policy-i006",
+            "state": "BOUND"
+          }
+        ],
+        "attachmentStates": [
+          {
+            "id": "3046116f-38d0-465e-b24b-ed7bb3eb4f20",
+            "format": "VIDEO",
+            "state": "DELETED",
+            "rejection_code": "PROCESSING_FAILED",
+            "physically_clean": true,
+            "upload_slot_held": false,
+            "pending_slot_held": false,
+            "lease_owner": null
+          }
+        ],
+        "producerLeases": [],
+        "observedAt": "2026-12-07T06:21:37.700Z",
+        "pgState": "CLOSED"
+      },
+      "interruption": {
+        "runId": "c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d",
+        "rejection": {
+          "reason": "AUTOMATIC_APPROVAL_REVIEW_USAGE_LIMIT",
+          "exactTimestamp": "NOT_CAPTURED",
+          "actionExecuted": false,
+          "unsafeDetermination": false,
+          "affectedAction": "SAVE_COMPLETED_CLEANUP_RECEIPT_AND_INDEPENDENT_READBACK_AND_HEALTH"
+        },
+        "cleanupCompletedBeforeRejection": true,
+        "actualCleanupObservedAt": "2026-12-07T05:56:22.792Z",
+        "resumption": {
+          "readbackAccepted": true,
+          "creditBalance": "NOT_OBSERVED",
+          "independentReadback": "run-readback.json"
+        }
+      },
+      "ordinaryRestoration": {
+        "source": "28f23f2a52ef66a30e6d34b55e0b2d9906fd4e58",
+        "deployment": "dep-dcb4jr3rjlhs73c0lo7g",
+        "descriptorSha256": "ef628e82ba7b662587fc9365a181c3bf76bd8adefb84782457c857434705b7b1",
+        "status": "LIVE_ORDINARY_START_RESTORED",
+        "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+        "priorHealthProbe": "UAT_HEALTH_PROBE_FAILED_NO_STATUS_OR_CAUSE_CAPTURED",
+        "health": {
+          "status": 200,
+          "environment": "test",
+          "ok": true,
+          "cacheControl": null,
+          "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+          "frame": "DENY",
+          "nosniff": "nosniff",
+          "observedAt": "2026-12-07T06:25:42.509Z"
+        }
+      },
+      "archive": {
+        "files": 21,
+        "hashIndex": "phase30-uat-media/runs/c29b8cdd-82f1-40ba-b1ef-58eddd71fa3d/index.json",
+        "indexSha256": "ee2ed4867250362088ad9dcdefd60ced4dac254e0d6470e77e5597a03b1549d4",
+        "allListedBytesAndSha256Verified": true,
+        "indexEntries": [
+          {
+            "name": "inert-read-plan.json",
+            "bytes": 9796,
+            "sha256": "c63855379de14a1e69a21c5a9aee1592c9af2e2c598f6b6ae2153e76f0f3d232"
+          },
+          {
+            "name": "inputs.json",
+            "bytes": 608,
+            "sha256": "3a51ef0e47007e39ede6449f60827b228411a3fc793eec073d1ac4883a327e40"
+          },
+          {
+            "name": "live-manifest.json",
+            "bytes": 9795,
+            "sha256": "be80c8e86779499288ba6bbc331a7f150540657e3ed6eae77730f2ece6456087"
+          },
+          {
+            "name": "start-command.txt",
+            "bytes": 3204,
+            "sha256": "7a7d0bf3c8f3cc776151fbe44a2149375c7988a8c63b19c4ca738ee15f00c5e5"
+          },
+          {
+            "name": "http-results.jsonl",
+            "bytes": 695,
+            "sha256": "dc192a37c5f455ac2a7ef3554a7768d819a78613da14d7dc6b78a364ddad31ab"
+          },
+          {
+            "name": "waiting.json",
+            "bytes": 478,
+            "sha256": "133ec45b568dc1c1bafd5cc913b583361a8e301dbaf9c754b6870d5d026de1bb"
+          },
+          {
+            "name": "boot.json",
+            "bytes": 503,
+            "sha256": "41bad6e46a61cc69507368265aa48c3d48bd1d302477cd2fedce3e26336beb03"
+          },
+          {
+            "name": "closed.json",
+            "bytes": 344,
+            "sha256": "7e91791ba14d216fc4fb244438628c45d7cbc1ade558492cfbccd38b3a790e2b"
+          },
+          {
+            "name": "observed-build-log.json",
+            "bytes": 238,
+            "sha256": "fc599b775aac3bb761a915168327347e1991e1f786930577a0e34d751c63648a"
+          },
+          {
+            "name": "runtime-approval.json",
+            "bytes": 510,
+            "sha256": "09cb422ac257d8743c36c6506540e03ccaa405a3b7873640818e8dbbd6909f44"
+          },
+          {
+            "name": "pre-cleanup-readback.json",
+            "bytes": 1399,
+            "sha256": "27349e20d874df6078054f41fa2cdee012cee803a1cf619b99a8b573fae71da8"
+          },
+          {
+            "name": "run-readback.json",
+            "bytes": 1246,
+            "sha256": "544c4955bd21d73adb37b15d1c80a73b0bdb57bebf7aa36c8f3b19d23cab5630"
+          },
+          {
+            "name": "cleanup-receipt.json",
+            "bytes": 431,
+            "sha256": "af1df13fba5b639e5f77638cd7d9b96f992639e133c6ab94de23dfc0df317dc0"
+          },
+          {
+            "name": "processing-diagnostics.json",
+            "bytes": 12896,
+            "sha256": "90d741f01310d319651903e6dcda6623feb6279ffe0a5f42c8730d9b266fcbef"
+          },
+          {
+            "name": "promotion-diagnostics.json",
+            "bytes": 768,
+            "sha256": "b8fb9632fdb5ee405deeafa78fd06ba9600fdcd2dd5d67dc561ad497cb839e09"
+          },
+          {
+            "name": "baseline-health.json",
+            "bytes": 1442,
+            "sha256": "8d2794d3f8610485cd53ea373f4ff4b08ddef9a784aff18f2236c4328ab8eb3e"
+          },
+          {
+            "name": "overlap-health.json",
+            "bytes": 6506,
+            "sha256": "3bb952db12430d3170651b6fb8ba18b9cd0f559f0cad92dd5f2eac5f6f50b7dc"
+          },
+          {
+            "name": "ordinary-restoration.json",
+            "bytes": 783,
+            "sha256": "668a49211cbee78958c3099c013bc72df0701a39d2292fc848d2d26fa8718bbc"
+          },
+          {
+            "name": "operator-clock-receipts.json",
+            "bytes": 726,
+            "sha256": "979a5f1b30d46d5c5329ff8fe3c48f0a4d798c72e09f3d95ca281b1ed8eab514"
+          },
+          {
+            "name": "pre-retirement-readback.json",
+            "bytes": 1248,
+            "sha256": "88f01c443f7ad6bf981e7d453785999be9277fe99a69f3b2e276ce69c04df9d9"
+          },
+          {
+            "name": "interruption-receipt.json",
+            "bytes": 560,
+            "sha256": "0904ca9e26c7197683a337f476eb5ed8fccfaa0e08593c95f6a65336480a4789"
+          }
+        ]
+      }
     }
   ],
   "authPrerequisiteSourceLifecycle": {
@@ -7858,12 +9175,12 @@
     "branchCleanup": "REMOTE_AND_LOCAL_TEMPORARY_BRANCH_REMOVED"
   },
   "currentOrdinaryTest": {
-    "source": "c1809845e089314b88ea2ac755847f5e0f7f9dee",
-    "deployment": "dep-dcb1ugqvcj2c73bo30tg",
-    "descriptorSha256": "02fa42536cef1c5b8bdb6ba15df56f5e6d6f14f9f1e77d66ae331ae13e5516ba",
+    "source": "28f23f2a52ef66a30e6d34b55e0b2d9906fd4e58",
+    "deployment": "dep-dcb4jr3rjlhs73c0lo7g",
+    "descriptorSha256": "ef628e82ba7b662587fc9365a181c3bf76bd8adefb84782457c857434705b7b1",
     "status": "LIVE_ORDINARY_START_RESTORED",
     "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
-    "priorHealthProbe": "FAILED_TIMEOUT_NO_STATUS_CAPTURED",
+    "priorHealthProbe": "UAT_HEALTH_PROBE_FAILED_NO_STATUS_OR_CAUSE_CAPTURED",
     "health": {
       "status": 200,
       "environment": "test",
@@ -7872,7 +9189,7 @@
       "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
       "frame": "DENY",
       "nosniff": "nosniff",
-      "observedAt": "2026-12-07T05:17:05.086Z"
+      "observedAt": "2026-12-07T06:25:42.509Z"
     }
   },
   "originalClockBridgeRemediation": {
@@ -7982,7 +9299,7 @@
     "sourcePublicationCorrelation": "BOUNDED_READONLY_SQL_AND_ACTUAL_FINALIZE_HTTP_FACTS_NOT_A_PERSISTED_SDK_GET_RECEIPT_SOURCE_REGET_CLASSIFICATION_UNCHANGED",
     "actualSqlPlan": "NEON_TEST_EXPLAIN_READONLY_PASS_ORIGINAL_PG_CLOSED_PROVIDER_REQUESTS0_SESSION_FALSE"
   },
-  "nextRuntimeAction": "Run21 actual Boot and seven native closures still fail OUTPUT_DECODE under the original15s deadline; no READY/provider-positive GET or stable causal pipeline gain is established. Original runtime CLOSED receipt, exact cleanup and independent final readback/restoration are now archived and verified. Investigate parent-observed preparation/admission costs with source-level evidence while preserving caps, fresh original auth/session/SQL/process guards and closure joins. Run20 first nonce closure remains NOT_OBSERVED and startup cause NOT_CAPTURED; run18 cause remains NOT_CAPTURED. Full002 positive processor/provider/resource/headroom/boundary/negative gates precede003-006; observationDays0 under DEC-049;STOP before31.",
+  "nextRuntimeAction": "Run22 closes three native versions then SOURCE_PROBE BROKER_GATE expires under the original15s deadline. API process CPU during parent phases and overlapping health traffic is not exclusive SQL/C/job CPU or a causal pipeline improvement. Matching original runtime CLOSED, original successful exact cleanup, resumed independent readback and ordinary TEST restoration are verified. Reader PR178/head2eb8a09ac89a3caf479c54475f8244c856185245 is open, not merged/adopted; review and complete its source lifecycle before any new exact-source runtime attempt. Preserve caps, original promises/closure joins and fresh auth/session/SQL/process guards. Full002 positive processor/provider/resource/headroom/boundary/negative acceptance remains open;003-006 unstarted; observationDays0;STOP before31. Run18 cause and run20 first-nonce closure uncertainty remain unchanged.",
   "nativePreflightCostMeasurement": {
     "pr": 171,
     "head": "438be6396ece3d07030e7e2f3f3e8e050d62cca8",
@@ -8573,5 +9890,30 @@
     },
     "run20Cause": "NOT_CAPTURED_CLOCK_SKEW_IS_AN_INDEPENDENT_OBSERVATION",
     "deadlineScope": "10S_BOUNDS_SUCCESSFUL_READINESS_NOT_GUARANTEED_RETURN_WHILE_GENUINE_ORIGINAL_QUERY_IS_PENDING_LATE_RESULT_REJECTS"
+  },
+  "parentCpuProfile": {
+    "pr": 177,
+    "head": "3ec17938ce0148cbeabe3a11e3bc943d4cef6225",
+    "merged": "28f23f2a52ef66a30e6d34b55e0b2d9906fd4e58",
+    "tree": "cd0e7e726222449e12a7b3234f3f4f2b2532c433",
+    "reviewedTreeEqual": true,
+    "prCI": {
+      "quality": 47755674732,
+      "reproduction": 47755674749,
+      "result": "SUCCESS"
+    },
+    "postMergeCI": {
+      "quality": 47758067108,
+      "reproduction": 47758067278,
+      "result": "SUCCESS"
+    },
+    "temporaryBranch": "test/phase30-parent-cpu-profile",
+    "remoteAndLocalBranchRemoved": true,
+    "worktreeRemoved": true,
+    "remoteTrackingPruned": true,
+    "change": "OBSERVE_API_PROCESS_CPU_DURING_PARENT_PREFLIGHT_PHASES",
+    "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+    "authorizationOriginalPromisesClosureJoinsAndLimitsUnchanged": true,
+    "fullPipelineImprovementObserved": false
   }
 }
