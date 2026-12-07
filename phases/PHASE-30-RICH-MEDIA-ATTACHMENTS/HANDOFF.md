@@ -1,3 +1,7 @@
+# Run19 original-budget diagnosis and delayed cleanup verified - 2026-12-07
+
+Phase30-001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006/31 NOT_STARTED. PR175 diagnostics merged TESTdev482d665/equal reviewed tree2393670e; final/postmerge CI/reproduction and remote/local temporary cleanup verified. Actual run19 closes7native commands through OUTPUT_PROBE at14498ms/288ms original budget remaining, then OUTPUT_DECODE BROKER_GATE expires before broker/command start. Worker SESSION_FAILURE records remaining-14ms and9resource samples; validated terminal is not original join. No READY/provider-positive GET. Dec5 credit-denied actions did not execute (exact rejection time NOT_CAPTURED); Dec7 approved resumption, exact cleanup and final independent readback/ordinary482d665 health200 are actual. All21 archive hashes verified. Run18 cause stays NOT_CAPTURED; no retroactive diagnosis. Caps/auth/SQL/retention unchanged, observation days0; full002 gates remain open; STOP before31. See [current runtime evidence](RUNTIME-ROLLOUT-20261204.md).
+
 # Owner direct UAT - 2026-12-04
 
 Latest TEST rollout: [canonical schema installed and read back](RUNTIME-ROLLOUT-20261204.md); runtime157/launcher160 lifecycle and cleanup verified; exact TEST final build Live and browser health200, media/runtime acceptance and full browser UAT still pending.
