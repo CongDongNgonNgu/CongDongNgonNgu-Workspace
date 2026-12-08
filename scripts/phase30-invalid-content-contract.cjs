@@ -56,7 +56,8 @@ function compileInvalidContentExpectations(value) {
   keys(input, ['validationCase', 'approvedActorId', 'fixtures', 'model']);
   check(input.validationCase === 'PINNED_INVALID_CONTENT_V1' && isUuid(input.approvedActorId));
   const fixtures = list(input.fixtures); check(fixtures.length >= 1 && fixtures.length <= 3);
-  const model = record(input.model, ['schema', 'envelope', 'inventory', 'operations', 'allocationSlots']);
+  // Accept the full canonical cold-model shape; do not project away its authority fields.
+  const model = record(input.model, ['schema', 'envelope', 'inventory', 'operations', 'allocationSlots', 'objectIdentities', 'internalCleanup', 'normalizedCleanup', 'thumbnailCleanup']);
   check(model.schema === 1);
   const inventory = record(model.inventory, ['actors', 'attachments']);
   const actors = list(inventory.actors); check(actors.length === 1);

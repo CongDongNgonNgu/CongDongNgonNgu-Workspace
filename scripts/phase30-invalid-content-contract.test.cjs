@@ -142,3 +142,20 @@ test('UUID fields reject objects without invoking string coercion', () => {
   }
   assert.equal(calls, 0);
 });
+test('accepts the canonical nine-field cold model without stripping authority fields', () => {
+  const x = input([0, 3]);
+  // Same top-level shape as the real cold model. The authority compiler, not this
+  // helper, owns validity and completeness of these identity/cleanup records.
+  Object.assign(x.model, {
+    objectIdentities: [{ attachmentId: x.model.inventory.attachments[0].id, variant: 'source', operationKey: 'txt_nul-upload', attemptId: '66666666-6666-4666-8666-666666666666', objectId: '77777777-7777-4777-8777-777777777777', putClaimId: '88888888-8888-4888-8888-888888888888', supervisionId: '99999999-9999-4999-8999-999999999999' }],
+    internalCleanup: [{ key: 'txt_nul-cleanup-source', sourceOperationKey: 'txt_nul-upload', retirementOperationKey: 'txt_nul-finalize', attachmentId: x.model.inventory.attachments[0].id, objectId: '77777777-7777-4777-8777-777777777777', jobSlotKey: 'txt_nul-source-job' }],
+    normalizedCleanup: [],
+    thumbnailCleanup: [],
+  });
+  const before = structuredClone(x.model), expectations = api.compileInvalidContentExpectations(x);
+  assert.equal(Object.keys(x.model).length, 9);
+  assert.deepEqual(x.model, before);
+  for (const e of expectations) api.assertInvalidContentResult(e, ...goodResult(e));
+  x.model.foreignAuthorityField = [];
+  assert.throws(() => api.compileInvalidContentExpectations(x));
+});
