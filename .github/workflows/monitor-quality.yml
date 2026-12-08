@@ -48,3 +48,5 @@ jobs:
           node --check scripts/phase30-runtime-acceptance.cjs
           node --test scripts/phase30-runtime-acceptance.test.cjs
           node scripts/phase30-runtime-acceptance.cjs selftest
+          node --check scripts/phase30-invalid-content-contract.cjs
+          node --test scripts/phase30-invalid-content-contract.test.cjs
