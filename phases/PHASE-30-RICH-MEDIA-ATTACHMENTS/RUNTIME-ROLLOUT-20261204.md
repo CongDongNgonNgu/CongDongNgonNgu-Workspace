@@ -1,3 +1,41 @@
+# Current Phase30 source185 / runs36-38 checkpoint - 2026-12-08
+
+Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days remain 0; no AUTH_PERSISTENCE prerequisite. Stop before Phase31.
+
+## Source and Workspace lifecycle
+
+Backend [PR185](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/185) head89ef317831537aa5cfedcd17955a6ddbef151592 merged3789600e705d1d6cd31c5fb6fe66998e096b963e, equal reviewed treeca6be0c46dfdc9fe47923c7eb6f9b157ad8d3645. PR CI47998628358 (quality147248046316/47steps; smoke147248045851/7steps), reproduction47998628446 (jobs147248046294/147248046690); postmerge CI48000833450 (quality147255240851/47steps; smoke147255240553/7steps), reproduction48000833417 (jobs147255240534/147255240818,12steps each): all SUCCESS, production SKIPPED. Exact perf/phase30-rbsp-buffer remote/local branch/worktree removed and refs pruned; dependencies/deferred SQL preserved. Backend primary remains clean production-mainfeae4e2c186795f1b1a4034e84f3fccd86330906; TESTdev source is distinct. Full source185-lifecycle.json is hash-bound in run36.
+
+Workspace PR280 mergeda244fb585b768fdbb9de4edb898dbf8bada4df36/equal treeb9d658cffbf46d4890f8f14dcdf130a91585e7ae; PR CI47999249531/postmerge47999420644 SUCCESS. Exact docs/phase30-run35-checkpoint remote/local branch/worktree removed and refs pruned; primary clean. This checkpoint preserves all35 prior attempt objects, six raw benchmark files and the separate run32 supplemental evidence. Earlier OPEN-PR185 text below is historical.
+
+## Bounded run outcomes
+
+| Run | Actual capture | HTTP init / upload / finalize | Result |
+|---|---|---|---|
+|36|false/default|201/757ms;200 PENDING/14128ms;500/16068ms|Six original closures; NORMALIZE13902ms with196ms remaining; NORMALIZED_VALIDATION deadline|
+|37|requested true; NOT_EXECUTED|NOT_RUN|Automatic approval review failed to complete due to usage limit; no unsafe determination, activation, expectation insertion or media rows|
+|38|true; COMPLETE|201/697ms;200 PENDING/11806ms;500/17279ms|Six original closures; NORMALIZE14104ms with497ms remaining; NORMALIZED_VALIDATION deadline|
+
+Runs36/38 retain four remaining matrix attempts NOT_RUN after finalize failure. Returned frames are matching UI observations, not absolute log completeness. Separate C terminal rootSignal9 is neither kill-cause proof nor original join. Run38 capture has473samples/16labels/32buckets, total elapsed sampling16991851us/nativeDebtfalse; includes unrelated main-isolate work and is not CPU accounting or proof of GC cause. Health samples:60/all200/max1184ms for36;60/all200/max1010ms for38. Samples do not establish continuous container headroom or causal improvement.
+
+## Closure, cleanup and ordinary TEST
+
+Matching original CLOSED receipts are retained for36-38; observation/recovery timestamps do not prove exact actual closure time (NOT_CAPTURED). Run36 exact cleanup06:38:37.341Z/readback06:38:38.549Z and38 cleanup08:04:55.462Z/readback08:04:56.783Z confirm3absent/zero unresolved debt, retained DELETED physically_clean/no holds/no producer leases, revoked+expired SID/PGCLOSED. Run37 original driver exit0/UAT_SESSION_REVOKED_AND_PG_CLOSED; late recovery retains original CLOSED without backdating approval or renewing the window. Readback07:48:34.379Z has state[]/owned0/attempts[]/leases[]/SIDrevoked+expired/PGCLOSED; no media cleanup was needed.
+
+Ordinary restoration36 dep-dcbqchec6qcc73ckebm0/health20006:42:04.830Z;37 dep-dcbrdme8bjmc73a4m200/health20007:52:58.443Z; current38 dep-dcbrl9om7kps73d845vg/health20008:10:47.141Z. Current Live TEST source3789600/descriptor17ab1c192b0ba42ac929f1b2d04fda535413290517e35a6145f29e17249e064b, exact saved fourfalse ordinary npm run start, security headers retained; no active diagnostic run.
+
+## Evidence scope and next investigation
+
+The local RBSP private-VM WindowsNode24.18 ABBA benchmark (20 full parses,384NAL comparisons/10invalid cases) is archived in36: prototype candidate SHA256da323cfcf91236b761355ea415d71e9e59948ffa68d6fffd41cc8c6584ebbcde differs from actual committed LF function SHA2564a7480398b4b8ee249cd155ca193a1fe05d4f1eead4ad79e1d2a02c55d9dff96 (working-tree CRLF formatted SHA2567e7a864f3f2b9f28931492a44bc6ee3f35347e871bf520d7189e63b4c95d1909). These hashes have explicit EOL scope; raw benchmark bytes remain unchanged. It measures local parsing only; neither this nor the earlier version-image allocation savings establishes Render latency, GC, headroom or15s acceptance. No new fix candidate adopted. Stream single-write is REJECTED as immaterial/incompatible with64KiB receiver; PG result retention is a LOCAL_EXPERIMENTAL_CANDIDATE_NOT_ADOPTED with a confirmed failing regression test and implementation in progress; it is not merged/deployed and establishes no Render root cause or15s acceptance. Run23 baseline READY/trusted GET and run26 negative rejection retain their scoped meaning.
+
+Immutable archive indexes under phase30-uat-media/runs/:
+
+- 36 3d7b5994-a5a0-46d0-8663-a558920f72a3:41files, SHA256e85fbc3a2c6a34d974d01418cba40604e61e113593df60cc4a751bf53dc55656.
+- 37 c2095a6d-f899-43ff-8db2-93f01d7b8cba:24files, SHA256dbfdfe048d34f3d5cbdea45f539f6bc0e2555f36122064bb4e257cd54bc010ca.
+- 38 8895f8df-c2f8-4ba2-a5f4-a4c4a7d36dcd:39files, SHA25668f64972ed265924173a0b3a67484b26ead6a5e98b781f37c9d355edb93196c8.
+
+All104 archived file byte counts/hashes and allthree index hashes were verified. Exact references and receipt objects are in [canonical JSON](evidence-002/uat-preflight-20261204.json); the root archives remain external evidence and are not copied into the repository. Earlier checkpoints below remain historical.
+
 # Current Phase30 source184 / runs34-35 default-mode checkpoint - 2026-12-08
 
 Phase30-001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006/31 NOT_STARTED. Source184 TESTdev99f3045/equal reviewed tree8aade1fd lifecycle COMPLETE, postmerge CI/reproduction SUCCESS and exact temporary branch/worktree cleanup verified. Retained version-image helper saves16,046,574 counted allocated bytes across2local Windows fixtures; no Render latency/GC or causal pipeline improvement claimed. Run34 startup-only: late activation exhausted original roughly590s window; HTTP matrix NOT_RUN, matching original CLOSED/exact cleanup/readback/SIDrevocation/ordinary restoration verified. Run35 actual CPUcapturefalse/default path: init201/734ms, upload200 PENDING/18501ms, finalize500/16549ms; five original native closures, NORMALIZE expired at COMMAND_GATE before native start; remaining4 matrix attempts NOT_RUN. Exact cleanup05:50:39.280Z/independent readback05:50:40.439Z verified; ordinary TEST restored Live99f/dep-dcbpm3u7bikc738hrtl0, exact fourfalse ordinary npm start and health200/security headers05:54:42.181Z.31+38 archive file counts/hashes/indexes verified. No READY/full002/performance/headroom or causal fix claim; observation days0/no AUTH_PERSISTENCE gate;STOP before31.
