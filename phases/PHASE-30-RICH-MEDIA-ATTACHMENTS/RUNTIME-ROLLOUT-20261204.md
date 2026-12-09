@@ -1,3 +1,33 @@
+# Current Phase30 source186 / run39 checkpoint - 2026-12-08
+
+Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days remain 0; no AUTH_PERSISTENCE prerequisite. Stop before Phase31.
+
+## Verified source lifecycle
+
+Backend [PR186](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/186) headb01bcaea537102380bc69967aa49446bc6ed5d93 merged79800a68c509396e77b9b556db7acd24bb82919d, equal reviewed tree4c03c68df64d6e7d7c04fe156600bd0df99dc485. PR CI48018994567 (quality147315053463/47steps; smoke147315053951/7steps), reproduction48018994540 (jobs147315054554/147315054708); postmerge CI48021942243 (quality147324924578/47steps; smoke147324924997/7steps), reproduction48021942215 (jobs147324924315/147324924561): SUCCESS; production SKIPPED. Exact perf/phase30-pg-success-retention remote/local branch/worktree absent and refs pruned; dependencies/deferred SQL preserved. Full source186-lifecycle.json is hash-bound in run39.
+
+Workspace [PR281](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Workspace/pull/281) merged7edadc0a4c60a1b623382922384e4767cd5ae0fe/equal reviewed treec90301e6362c48dfa4ca4982f8ade5f41647fd2d; PR CI48019129566/postmerge48019364522 SUCCESS, exact temporary branch/worktree removed and refs pruned. Its lifecycle receipt is separately archived in run39.
+
+## Default-mode run39 outcome
+
+Run0fe5a57d-40e6-4896-b9ac-08d973a249ae used the unchanged synthetic720p15s24fpsAAC fixture2918996bytes/SHA256598f6d9aa585d9e2922bc28ef919960f6bd57ad14244051ba132e6ff97acfd98, CPUcapturefalse. Original window08:46:37.984Z-08:56:27.000Z; diagnostic deploymentdep-dcbs91dg1s2s73ajapp0. HTTP results: init201 TEMPORARY/1012ms; upload200 PENDING/12810ms; producer finalize500 INTERNAL_SERVER_ERROR/16748ms. UAT_DRIVER_FAILED is a separate non-HTTP record; four remaining matrix attempts NOT_RUN.
+
+The36 matching UI frames are scoped observations, not absolute log completeness. Four original native command closures sequence0-3 occurred at6133/8694/10323/12109ms; last SOURCE_PROBE retained2084ms. SOURCE_DECODE reports PROCESSING_CANCELLED, COMMAND_STARTED,2086ms, expiredtrue, brokerSpawnIntent/commandPermitIntent/nativeStartedtrue; job failure NATIVE_COMMAND sequence4 at14197ms/-4remaining. Separate C terminal at13906ms/92remaining/rootSignal9/expiredfalse/cancelledfalse is neither kill-cause proof nor original join. HTTP_PUBLISHED elapsed6006ms;60 timestamped health samples all200/max2188ms do not prove continuous container headroom or cause.
+
+## Closure and ordinary TEST
+
+Matching original CLOSED receipt retained; exact closure timestamp NOT_CAPTURED because the receipt has none. Exact cleanup08:57:34.485Z confirms3absent/zero unresolved jobs, retained DELETED physically_clean, no global scan or retention purge. Independent readback08:57:35.708Z confirms CLOSED/expired/CONSUMED, revoked+expired SID, no upload/pending holds or producer leases and PGCLOSED.
+
+Current ordinary TEST is Live source79800a68c509396e77b9b556db7acd24bb82919d/descriptor422e97976c81af6bee4d60e1a8af9778db02bc2454aa87601e8affd38f05aab9, restorationdep-dcbsdrmk1f9s73epn0jg. Saved exact fourfalse ordinary npm run start and health200/security headers09:08:58.568Z are retained; no active diagnostic run.
+
+## Evidence limits and continuation
+
+Source186 clears completed fulfilled PG-result promises while retaining pending/rejected originals and ownership/debt rules. The archived WindowsNode24.18 synthetic private-VM benchmark reports500distinct results reachable through promises before versus0 in the private experiment, and observed heap-increase difference2430784bytes. This single local GC/allocator-dependent experiment is not a Render memory estimate, latency improvement or15s remedy. Run39 establishes neither a causal runtime regression nor GC/kill cause. Earlier LOCAL_EXPERIMENTAL_CANDIDATE_NOT_ADOPTED source185 text below is historical.
+
+Archive phase30-uat-media/runs/0fe5a57d-40e6-4896-b9ac-08d973a249ae/index.json:42indexed files, SHA256423fd73f4d6f9c6345b67d28a3a0ff66b17109158c0a174e88538aaeddb046af. All42 byte counts/hashes and index hash verified. Canonical JSON preserves all38 prior attempt objects, historical fields and six raw benchmark files, and saves previousSource185 current pointers before updating. Root archive remains external evidence. Continue bounded evidence-driven002 remediation with original authority and budgets; no READY/full002/resource/performance acceptance.
+
+Exact references and receipt objects: [canonical JSON](evidence-002/uat-preflight-20261204.json). Earlier checkpoints below remain historical.
+
 # Current Phase30 source185 / runs36-38 checkpoint - 2026-12-08
 
 Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days remain 0; no AUTH_PERSISTENCE prerequisite. Stop before Phase31.
