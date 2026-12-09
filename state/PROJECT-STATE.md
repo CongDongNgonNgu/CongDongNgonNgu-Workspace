@@ -1,3 +1,9 @@
+# Current Phase30 source187 / runs42-43 checkpoint - 2026-12-09
+
+Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days0; no AUTH_PERSISTENCE prerequisite; STOP before Phase31. Run42 aborted before deployment on CLI/source mismatch: no HTTP, runtime or media; SID revoked/PG closed and empty scoped readback verified. Run43 one metadata-free JPEG2000x1500/3MP/3990972B reaches READY across7HTTP; three private R2 GETs verify full EOF/hash. Matching original CLOSED, exact cleanup3absent/0debt and ordinary source187 restoration verified. Finalize12667ms is whole HTTP, not isolated10s worker proof;60health200/max677ms is not headroom proof. Source187/Workspace284-285 CI and temporary cleanup complete. Boundary VIDEO15s on187, remaining15 local-only V2 fixtures and other002 gates remain unproven. No full002 acceptance.
+
+Evidence, lifecycle and archive hashes: [runtime rollout](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/RUNTIME-ROLLOUT-20261204.md). Earlier checkpoints below remain historical.
+
 # Current Phase30 source186 / runs40-41 invalid-content checkpoint - 2026-12-09
 
 Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days remain 0; no AUTH_PERSISTENCE prerequisite. Stop before Phase31. Runs40-41 passed 25 actual HTTP requests across four selected pinned invalid-content fixtures: producer 415 ATTACHMENT_INVALID_CONTENT, status/metadata 200 REJECTED and content/image-thumbnail opaque 404 as applicable. Matching original CLOSED receipts, exact cleanup/readbacks and ordinary TEST restoration are verified. Run41 uses an eight-byte PNG signature declared JPEG; it is not a valid full PNG or standalone mismatch proof. Run39 video boundary failure remains unresolved. No full 001 hard-matrix, format enablement, all-formats, 15s remedy, headroom or full 002 acceptance claim.
