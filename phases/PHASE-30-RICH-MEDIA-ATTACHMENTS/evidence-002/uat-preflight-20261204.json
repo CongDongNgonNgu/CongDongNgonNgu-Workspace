@@ -3,56 +3,55 @@
   "phase": "LNG-30-002",
   "status": "IN_PROGRESS_REMEDIATE_AND_RETEST",
   "backend": {
-    "pr": 185,
-    "head": "89ef317831537aa5cfedcd17955a6ddbef151592",
-    "merged": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
-    "tree": "ca6be0c46dfdc9fe47923c7eb6f9b157ad8d3645",
+    "pr": 186,
+    "head": "b01bcaea537102380bc69967aa49446bc6ed5d93",
+    "merged": "79800a68c509396e77b9b556db7acd24bb82919d",
+    "tree": "4c03c68df64d6e7d7c04fe156600bd0df99dc485",
     "reviewedTreeEqual": true,
     "status": "COMPLETE",
     "sourceLifecycle": {
-      "pr": 185,
-      "head": "89ef317831537aa5cfedcd17955a6ddbef151592",
-      "merge": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
-      "tree": "ca6be0c46dfdc9fe47923c7eb6f9b157ad8d3645",
+      "pr": 186,
+      "head": "b01bcaea537102380bc69967aa49446bc6ed5d93",
+      "merge": "79800a68c509396e77b9b556db7acd24bb82919d",
+      "tree": "4c03c68df64d6e7d7c04fe156600bd0df99dc485",
       "prCI": {
-        "run": 47998628358,
+        "run": 48018994567,
         "status": "SUCCESS",
-        "qualityJob": 147248046316,
+        "qualityJob": 147315053463,
+        "smokeJob": 147315053951,
+        "productionJob": 147324377830,
+        "production": "SKIPPED",
         "qualitySteps": 47,
-        "smokeJob": 147248045851,
-        "smokeSteps": 7,
-        "productionJob": 147254967829,
-        "production": "SKIPPED"
+        "smokeSteps": 7
       },
       "prReproduction": {
-        "run": 47998628446,
+        "run": 48018994540,
         "status": "SUCCESS",
         "jobs": [
-          147248046294,
-          147248046690
+          147315054554,
+          147315054708
         ]
       },
       "postMergeCI": {
-        "run": 48000833450,
+        "run": 48021942243,
         "status": "SUCCESS",
-        "qualityJob": 147255240851,
+        "qualityJob": 147324924578,
         "qualitySteps": 47,
-        "smokeJob": 147255240553,
+        "smokeJob": 147324924997,
         "smokeSteps": 7,
-        "productionJob": 147262945079,
+        "productionJob": 147334255245,
         "production": "SKIPPED"
       },
       "postMergeReproduction": {
-        "run": 48000833417,
+        "run": 48021942215,
         "status": "SUCCESS",
         "jobs": [
-          147255240534,
-          147255240818
-        ],
-        "stepsEach": 12
+          147324924315,
+          147324924561
+        ]
       },
       "cleanup": {
-        "branch": "perf/phase30-rbsp-buffer",
+        "branch": "perf/phase30-pg-success-retention",
         "remoteBranchAbsent": true,
         "localBranchAbsent": true,
         "worktreeAbsent": true,
@@ -60,48 +59,49 @@
         "primaryDependenciesPreserved": true,
         "deferredSqlPreserved": true
       },
+      "lifecycle": "COMPLETE",
       "runtimeAcceptance": false,
-      "observedAt": "2026-12-08T06:35:56.439Z"
+      "observedAt": "2026-12-08T09:08:58.571Z"
     },
-    "sourceLifecycleFile": "phase30-uat-media/runs/3d7b5994-a5a0-46d0-8663-a558920f72a3/source185-lifecycle.json",
+    "sourceLifecycleFile": "phase30-uat-media/runs/0fe5a57d-40e6-4896-b9ac-08d973a249ae/source186-lifecycle.json",
     "prCI": {
-      "run": 47998628358,
+      "run": 48018994567,
       "status": "SUCCESS",
-      "qualityJob": 147248046316,
+      "qualityJob": 147315053463,
+      "smokeJob": 147315053951,
+      "productionJob": 147324377830,
+      "production": "SKIPPED",
       "qualitySteps": 47,
-      "smokeJob": 147248045851,
-      "smokeSteps": 7,
-      "productionJob": 147254967829,
-      "production": "SKIPPED"
+      "smokeSteps": 7
     },
     "postMergeCI": {
-      "run": 48000833450,
+      "run": 48021942243,
       "status": "SUCCESS",
-      "qualityJob": 147255240851,
+      "qualityJob": 147324924578,
       "qualitySteps": 47,
-      "smokeJob": 147255240553,
+      "smokeJob": 147324924997,
       "smokeSteps": 7,
-      "productionJob": 147262945079,
+      "productionJob": 147334255245,
       "production": "SKIPPED"
     },
-    "temporaryBranch": "perf/phase30-rbsp-buffer",
+    "temporaryBranch": "perf/phase30-pg-success-retention",
     "remoteAndLocalBranchRemoved": true,
     "worktreeRemoved": true,
     "remoteTrackingPruned": true,
     "primaryDependenciesPreserved": true,
     "deferredSqlUntouched": true,
-    "change": "RBSP_SINGLE_BUFFER_LOCAL_ALLOCATION_OPTIMIZATION_NOT_RENDER_CAUSAL_FIX_OR_ACCEPTANCE",
+    "change": "FULFILLED_PG_RESULT_PROMISE_RETENTION_FIX_NOT_PROVEN_RENDER_LATENCY_GC_HEADROOM_OR_15S_REMEDY",
     "noSpeedupClaim": true
   },
   "render": {
     "classification": "EXISTING_TEST_ONLY",
     "service": "srv-dahnerh594qs73fp3420",
     "branch": "dev",
-    "source": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
-    "deployment": "dep-dcbrl9om7kps73d845vg",
+    "source": "79800a68c509396e77b9b556db7acd24bb82919d",
+    "deployment": "dep-dcbsdrmk1f9s73epn0jg",
     "status": "LIVE_ORDINARY_START_RESTORED",
     "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
-    "buildSourcePin": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
+    "buildSourcePin": "79800a68c509396e77b9b556db7acd24bb82919d",
     "autoDeploy": false,
     "restoreHealth": {
       "status": 200,
@@ -111,12 +111,12 @@
       "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
       "frame": "DENY",
       "nosniff": "nosniff",
-      "observedAt": "2026-12-08T08:10:47.141Z"
+      "observedAt": "2026-12-08T09:08:58.568Z"
     },
     "storageProvider": "r2",
     "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
     "activeDiagnosticRun": false,
-    "processorResourcesSha256": "17ab1c192b0ba42ac929f1b2d04fda535413290517e35a6145f29e17249e064b"
+    "processorResourcesSha256": "422e97976c81af6bee4d60e1a8af9778db02bc2454aa87601e8affd38f05aab9"
   },
   "browser": {
     "health": "EARLIER_REAL_BROWSER_TEST_JSON_PASS_LATEST_RESTORE_HTTP_ONLY",
@@ -138,13 +138,13 @@
   },
   "readback": {
     "kind": "UAT_EXACT_RUN_READBACK",
-    "runId": "8895f8df-c2f8-4ba2-a5f4-a4c4a7d36dcd",
+    "runId": "0fe5a57d-40e6-4896-b9ac-08d973a249ae",
     "state": [
       {
         "run_state": "CLOSED",
         "expired": true,
         "control_state": "CONSUMED",
-        "consumed_at": "2026-12-08T07:57:58.215Z"
+        "consumed_at": "2026-12-08T08:51:53.442Z"
       }
     ],
     "owned": {
@@ -154,7 +154,7 @@
     },
     "sessions": [
       {
-        "id": "8a0e1721-bb0b-40a9-b747-048256107759",
+        "id": "85b5e7a3-4d9d-4cc0-95b8-51acafaffdb5",
         "revoked": true,
         "expired": true
       }
@@ -185,7 +185,7 @@
     ],
     "attachmentStates": [
       {
-        "id": "32634c49-e7a7-45b2-b0ee-ea645398e534",
+        "id": "3b03b558-7a9d-4335-868e-0c82c5520070",
         "format": "VIDEO",
         "state": "DELETED",
         "rejection_code": "PROCESSING_FAILED",
@@ -196,7 +196,7 @@
       }
     ],
     "producerLeases": [],
-    "observedAt": "2026-12-08T08:04:56.783Z",
+    "observedAt": "2026-12-08T08:57:35.708Z",
     "pgState": "CLOSED"
   },
   "preparation": {
@@ -23786,6 +23786,581 @@
         "evidenceFile": "api-cpu-observation.json",
         "interpretation": "ELAPSED_SAMPLING_INCLUDES_UNRELATED_MAIN_ISOLATE_WORK_NOT_EXCLUSIVE_CPU_ACCOUNTING_OR_GC_CAUSE"
       }
+    },
+    {
+      "runId": "0fe5a57d-40e6-4896-b9ac-08d973a249ae",
+      "source": "79800a68c509396e77b9b556db7acd24bb82919d",
+      "notBefore": "2026-12-08T08:46:37.984Z",
+      "expiresAt": "2026-12-08T08:56:27.000Z",
+      "manifestSha256": "3120f50eba18928cc8b4594eb2ccaa888a22490c68640c4140b9fd09b0cdb12e",
+      "waitingNonce": "45d8016b-c982-494a-b420-da95c7706610",
+      "inputs": {
+        "label": "UAT Media",
+        "mode": "PREPARATION_ONLY_NO_SESSION_OR_ACTIVATION",
+        "approvedActorId": "a2addeae-8e0c-4880-828f-0978e3476ba3",
+        "languageId": "c2303206-9d1c-4a83-b524-041e7b7e9a71",
+        "fixtures": [
+          {
+            "kind": "VIDEO",
+            "file": "uat.mp4",
+            "mime": "video/mp4",
+            "bytes": 2918996,
+            "sha256": "598f6d9aa585d9e2922bc28ef919960f6bd57ad14244051ba132e6ff97acfd98"
+          }
+        ],
+        "case": "BOUNDARY_720P_15S_24FPS_AAC_DEFAULT_CPU_CAPTURE_OFF_POST_PG_RESULT_RETENTION_RETEST",
+        "boundaryFailureRetained": "phase30-uat-media\\runs\\6f843b03-a3c8-4b92-89a8-3f6c2a00e42a",
+        "currentBoundaryFailureRetained": "phase30-uat-media/runs/8895f8df-c2f8-4ba2-a5f4-a4c4a7d36dcd",
+        "lastNegativeEvidence": "phase30-uat-media/runs/47ded2a1-6b2f-4267-a971-261cd3ce0352",
+        "lastStartupFailure": "phase30-uat-media/runs/55fdc27e-8f6a-4d62-9fd3-cc4658a943d3",
+        "diagnosticApiCpuCapture": false,
+        "lastOperatorStartupFailure": "phase30-uat-media/runs/c2095a6d-f899-43ff-8db2-93f01d7b8cba",
+        "operatorTerminalMode": "TTY",
+        "supplementalPriorBoundaryEvidence": "phase30-uat-media/supplemental/cd448f3a-b08a-4761-9cde-e45d6a47b606/index.json",
+        "supplementalPriorBoundaryIndexSha256": "aa9dff4ea22e91363071cab2867b2f473117a193ea6bc88be0076d8b8e01f609",
+        "versionImageAllocationEvidence": [
+          "version-image-allocation-baseline.json",
+          "version-image-allocation-after.json"
+        ],
+        "preparationModeReason": "VERIFY_DEFAULT_RUNTIME_AFTER_REVIEWED_PG_RETENTION_CHANGE_NOT_PRECLAIMED_FIX",
+        "previousDefaultModeBoundaryFailure": "phase30-uat-media/runs/3d7b5994-a5a0-46d0-8663-a558920f72a3",
+        "rbspLocalBenchmark": "rbsp-local-benchmark.json",
+        "lastOperatorFailureReason": "AUTOMATIC_APPROVAL_REVIEW_USAGE_LIMIT_NO_ACTIVATION_OR_HTTP",
+        "pgResultRetentionLocalBenchmark": "pg-result-retention-local-benchmark.json"
+      },
+      "cpuCaptureRequested": false,
+      "cpuCaptureExecuted": false,
+      "cpuCaptureEnabled": false,
+      "http": [
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video-init",
+          "attempt": "video-init-attempt",
+          "status": 201,
+          "state": "TEMPORARY",
+          "errorCode": null,
+          "durationMs": 1012,
+          "observedAt": "2026-12-08T08:53:01.514Z"
+        },
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video-upload",
+          "attempt": "video-upload-attempt",
+          "status": 200,
+          "state": "PENDING",
+          "errorCode": null,
+          "durationMs": 12810,
+          "observedAt": "2026-12-08T08:53:14.325Z"
+        },
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video-finalize",
+          "attempt": "video-z-producer",
+          "status": 500,
+          "state": null,
+          "errorCode": "INTERNAL_SERVER_ERROR",
+          "durationMs": 16748,
+          "observedAt": "2026-12-08T08:53:31.074Z"
+        }
+      ],
+      "nonHttpDriverRecords": [
+        {
+          "kind": "UAT_DRIVER_FAILED",
+          "code": "UAT_MEDIA_OPERATION_FAILED",
+          "observedAt": "2026-12-08T08:53:31.522Z"
+        }
+      ],
+      "remainingMatrixAttempts": "FOUR_NOT_RUN_AFTER_FINALIZE_FAILURE",
+      "attemptSummary": {
+        "kind": "UAT_DEFAULT_MODE_BOUNDARY_FAILED",
+        "runId": "0fe5a57d-40e6-4896-b9ac-08d973a249ae",
+        "sourceSha": "79800a68c509396e77b9b556db7acd24bb82919d",
+        "cpuCaptureEnabled": false,
+        "driverExitCode": 1,
+        "httpResultsFile": "http-results.jsonl",
+        "processingFile": "processing-observation.json",
+        "remainingRequests": "NOT_RUN_AFTER_FINALIZE_FAILURE",
+        "nativeCommandClosures": 4,
+        "lastClosed": "SOURCE_PROBE_SEQUENCE3",
+        "failure": "SOURCE_DECODE_COMMAND_STARTED_CANCELLED_EXPIRED_TRUE",
+        "separateWorkerTerminal": {
+          "kind": "DIAGNOSTIC_VIDEO_WORKER_TERMINAL",
+          "role": "WHOLE_VIDEO_WORKER",
+          "elapsedMs": 13906,
+          "remainingOriginalBudgetMs": 92,
+          "originalDeadlineExpired": false,
+          "cancelled": false,
+          "resourceSampleRecords": 15,
+          "terminalStatus": "WORKER_CLOSED",
+          "terminalOk": false,
+          "rootCode": -1,
+          "rootSignal": 9,
+          "originalClosureObserved": false,
+          "scope": "VALIDATED_C_TERMINAL_NOT_ORIGINAL_JOIN"
+        },
+        "workerTerminalScope": "NOT_CAUSE_OR_ORIGINAL_JOIN",
+        "health": {
+          "count": 60,
+          "all200": true,
+          "maxMs": 2188,
+          "scope": "TIMESTAMPED_SAMPLES_NOT_CONTAINER_HEADROOM_OR_CAUSE"
+        },
+        "pgRetentionResult": "LOCAL_RETENTION_FIX_RETAINED_NOT_A_PROVEN_15S_REMEDY_OR_CAUSAL_RUNTIME_REGRESSION",
+        "closure": "closed.json",
+        "cleanup": "cleanup-receipt.json",
+        "readback": "run-readback.json",
+        "phase30Acceptance": false
+      },
+      "originalRuntimeClosed": {
+        "kind": "DIAGNOSTIC_RUNTIME_CLOSED",
+        "scope": "OWNED_DIAGNOSTIC_WAITING_CLOSED",
+        "runId": "0fe5a57d-40e6-4896-b9ac-08d973a249ae",
+        "waitingNonce": "45d8016b-c982-494a-b420-da95c7706610",
+        "sourceSha": "79800a68c509396e77b9b556db7acd24bb82919d",
+        "manifestSha256": "3120f50eba18928cc8b4594eb2ccaa888a22490c68640c4140b9fd09b0cdb12e"
+      },
+      "exactRuntimeClosureTimestamp": "NOT_CAPTURED_RECEIPT_HAS_NO_TIMESTAMP",
+      "independentReadback": {
+        "kind": "UAT_EXACT_RUN_READBACK",
+        "runId": "0fe5a57d-40e6-4896-b9ac-08d973a249ae",
+        "state": [
+          {
+            "run_state": "CLOSED",
+            "expired": true,
+            "control_state": "CONSUMED",
+            "consumed_at": "2026-12-08T08:51:53.442Z"
+          }
+        ],
+        "owned": {
+          "attachments": 1,
+          "objects": 1,
+          "cleanup_jobs": 1
+        },
+        "sessions": [
+          {
+            "id": "85b5e7a3-4d9d-4cc0-95b8-51acafaffdb5",
+            "revoked": true,
+            "expired": true
+          }
+        ],
+        "attempts": [
+          {
+            "state": "AVAILABLE",
+            "count": 4
+          },
+          {
+            "state": "BOUND",
+            "count": 3
+          }
+        ],
+        "operations": [
+          {
+            "operation_key": "policy-i001",
+            "state": "BOUND"
+          },
+          {
+            "operation_key": "policy-i003",
+            "state": "BOUND"
+          },
+          {
+            "operation_key": "policy-i006",
+            "state": "BOUND"
+          }
+        ],
+        "attachmentStates": [
+          {
+            "id": "3b03b558-7a9d-4335-868e-0c82c5520070",
+            "format": "VIDEO",
+            "state": "DELETED",
+            "rejection_code": "PROCESSING_FAILED",
+            "physically_clean": true,
+            "upload_slot_held": false,
+            "pending_slot_held": false,
+            "lease_owner": null
+          }
+        ],
+        "producerLeases": [],
+        "observedAt": "2026-12-08T08:57:35.708Z",
+        "pgState": "CLOSED"
+      },
+      "ordinaryRestoration": {
+        "source": "79800a68c509396e77b9b556db7acd24bb82919d",
+        "deployment": "dep-dcbsdrmk1f9s73epn0jg",
+        "descriptorSha256": "422e97976c81af6bee4d60e1a8af9778db02bc2454aa87601e8affd38f05aab9",
+        "status": "LIVE_ORDINARY_START_RESTORED",
+        "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+        "observedBuild": {
+          "kind": "DIAGNOSTIC_BUILD",
+          "sourceSha": "79800a68c509396e77b9b556db7acd24bb82919d",
+          "descriptorSha256": "422e97976c81af6bee4d60e1a8af9778db02bc2454aa87601e8affd38f05aab9",
+          "approval": "REQUIRES_INDEPENDENT_OPERATOR_APPROVAL"
+        },
+        "health": {
+          "status": 200,
+          "environment": "test",
+          "ok": true,
+          "cacheControl": null,
+          "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+          "frame": "DENY",
+          "nosniff": "nosniff",
+          "observedAt": "2026-12-08T09:08:58.568Z"
+        },
+        "savedCommandExactObserved": true,
+        "allFourFlagsFalse": true
+      },
+      "archive": {
+        "index": "phase30-uat-media/runs/0fe5a57d-40e6-4896-b9ac-08d973a249ae/index.json",
+        "sha256": "423fd73f4d6f9c6345b67d28a3a0ff66b17109158c0a174e88538aaeddb046af",
+        "files": 42,
+        "allBytesAndHashesVerified": true,
+        "exactFileReferences": [
+          {
+            "name": "attempt-summary.json",
+            "bytes": 1409,
+            "sha256": "261cd0768af653ba4a53c070768cd9ae622144b12bbe0f160ab504f44066a7fc"
+          },
+          {
+            "name": "boot.json",
+            "bytes": 503,
+            "sha256": "59e22bf0f06c6d30a54b7c1b8ce00c29556a73e6ec5296e6df17c39098dce3d7"
+          },
+          {
+            "name": "cleanup-receipt.json",
+            "bytes": 357,
+            "sha256": "9a021038544c54c286dfb8e8eb20c65941397feb5d8da7ef15b164e91a0cef5d"
+          },
+          {
+            "name": "closed.json",
+            "bytes": 344,
+            "sha256": "1cce5f36d5dce2acf7dc3f8d289cd1c34bd292e229e1e7acea0db1227441c3d6"
+          },
+          {
+            "name": "full-app-health-baseline.json",
+            "bytes": 2059,
+            "sha256": "f9571ed38203ec930c7d174d276638f3dfc778c7b4d12772fb2d75e731178045"
+          },
+          {
+            "name": "http-results.jsonl",
+            "bytes": 696,
+            "sha256": "f54b4c4537d7711b8358d4036e6eec464390f8a36ba79ab5a2b6bf241938ae96"
+          },
+          {
+            "name": "inert-read-plan.json",
+            "bytes": 13090,
+            "sha256": "d3a55a4a35a9f64f524b9d62617b6615927d202ac59cdd6bc3f96e67b08c1e29"
+          },
+          {
+            "name": "inputs.json",
+            "bytes": 1844,
+            "sha256": "7125621a7a6e927ac93968725f13615f6c009aaadfe586ac51936228bdcfc66e"
+          },
+          {
+            "name": "live-manifest.json",
+            "bytes": 9794,
+            "sha256": "3120f50eba18928cc8b4594eb2ccaa888a22490c68640c4140b9fd09b0cdb12e"
+          },
+          {
+            "name": "observed-build-log.json",
+            "bytes": 238,
+            "sha256": "a3838574de91af4b622ebf66defb7740a66d45c75e16ef2ac435723996d3b5a9"
+          },
+          {
+            "name": "observed-start-command-exact.txt",
+            "bytes": 3233,
+            "sha256": "852edb46295392e04a94dc83661fc59e953226a95391463514ebaaa627b3559f"
+          },
+          {
+            "name": "operator-script-snapshot.json",
+            "bytes": 1391,
+            "sha256": "d4e4dd6c5a4b1c9efd40c3c93bda1512b8637f6e04cff47cb7e4213a0491a029"
+          },
+          {
+            "name": "ordinary-preflight.json",
+            "bytes": 281,
+            "sha256": "3d85fe79ebbe592c782fed9530ad9a82f28b3403c538138f25a92be087f243ff"
+          },
+          {
+            "name": "ordinary-restoration.json",
+            "bytes": 844,
+            "sha256": "eb9cf0a2745e01be694bad46e2b32267d90a4440f901f4d7713f98927926b3dc"
+          },
+          {
+            "name": "overlap-health-observation.json",
+            "bytes": 23829,
+            "sha256": "81d29505b8dafec65ed0275339430939bc778c203982a78cab97043a8622be35"
+          },
+          {
+            "name": "pg-result-retention-local-benchmark.json",
+            "bytes": 2953,
+            "sha256": "31d48bdda0b4f6e52ded40c2bb53de01a0d38006f412cb8274bbea3aac6ceac6"
+          },
+          {
+            "name": "phase30-uat-command-verify.cjs",
+            "bytes": 6614,
+            "sha256": "11fdf89948c3086bb561a8694365602551419e8c9342750a994bb013988323e6"
+          },
+          {
+            "name": "phase30-uat-command-verify.test.cjs",
+            "bytes": 4290,
+            "sha256": "ab436bde5875addf378be6c2dd14e3926fa54df6f34c2473e05787f555ba96b8"
+          },
+          {
+            "name": "phase30-uat-cpu-mode.test.cjs",
+            "bytes": 4406,
+            "sha256": "43bfbd60a2e6192d2406716d2e49220ce7c741e627350c8eb832e1877782e176"
+          },
+          {
+            "name": "phase30-uat-driver.cjs",
+            "bytes": 10078,
+            "sha256": "94943c6c734ab38f2e0cf523066ac40692d19f864f46cd7aa5bd4570cef6721c"
+          },
+          {
+            "name": "phase30-uat-driver.test.cjs",
+            "bytes": 2406,
+            "sha256": "f3ccc1be225cd4bf884f47f84859736565d814c876aa59a63d328e20af82b415"
+          },
+          {
+            "name": "phase30-uat-negative.test.cjs",
+            "bytes": 4205,
+            "sha256": "7ed93a9eeb8b0ba5b3a09e61d0402b0652f7b51604d33e22e234289660c9af1b"
+          },
+          {
+            "name": "post-restoration-health.json",
+            "bytes": 281,
+            "sha256": "cc645a44a3aee2e1b6ede789516b331e6b6d47166af81e933259e0f13fcb46c5"
+          },
+          {
+            "name": "pre-cleanup-readback.json",
+            "bytes": 1248,
+            "sha256": "107010b06d614b891ac4441068ee60303bd4e0f14b5b7ffb6b6353c787c22970"
+          },
+          {
+            "name": "pre-retirement-readback.json",
+            "bytes": 1399,
+            "sha256": "b7cd499bd97671bd0bf173c187d1c53a49e0d6069083a25fb1ca1af51fc92807"
+          },
+          {
+            "name": "processing-observation.json",
+            "bytes": 41304,
+            "sha256": "67165816940bbf7ad9517e13166e807cd14a18a28fdd2f8cc94a8dd7600ddb45"
+          },
+          {
+            "name": "processing-raw-part-0.json",
+            "bytes": 7500,
+            "sha256": "9c101ef4ac817e79874a4d9ef4716743f77220c0aaaf78e7bb73905ec539a258"
+          },
+          {
+            "name": "processing-raw-part-1.json",
+            "bytes": 7500,
+            "sha256": "14e5720bbacdf717152c0a9b52953ed4c223428e0a9166ed83ce22d3ccd7ae28"
+          },
+          {
+            "name": "processing-raw-part-2.json",
+            "bytes": 7500,
+            "sha256": "e5c08f9cf160d4490127eab61d160e3c86958bfbf7ee784f52a20ef37a1b2a54"
+          },
+          {
+            "name": "processing-raw-part-3.json",
+            "bytes": 6236,
+            "sha256": "ccfba32ada0473c80e460be8931e39c282cff66062905f1afb31a24fd7d237df"
+          },
+          {
+            "name": "promotion-observation.json",
+            "bytes": 939,
+            "sha256": "e172fce51bc6533e1824f646de2abe8d8a6fc132f69ca54b7e40e32d3ab81cc8"
+          },
+          {
+            "name": "rbsp-local-benchmark.json",
+            "bytes": 3280,
+            "sha256": "43a9c90e4a3629dc81472545d47b1c35eff41ff1c9499f048f6a251a9ea5bda4"
+          },
+          {
+            "name": "run-readback.json",
+            "bytes": 1246,
+            "sha256": "88cac1a0fe0033f202be53878d06b87f6ead027a6e0582e86794ba4d30139a47"
+          },
+          {
+            "name": "runtime-approval.json",
+            "bytes": 510,
+            "sha256": "1e916d9842d8a765f3cbf97146c7a963a8c9cd6c6996e26c77cada6017f0295b"
+          },
+          {
+            "name": "source186-lifecycle.json",
+            "bytes": 1307,
+            "sha256": "950f41be6fc6d2b68e0e4f1be04b2fb449ddc46fedd4cea1454a57ee2002bc47"
+          },
+          {
+            "name": "source186-ordinary-preflight.json",
+            "bytes": 928,
+            "sha256": "e8dbbe8d0d9b1f289cbffa6981297d37a5a31deae714bc4da409fb330798c107"
+          },
+          {
+            "name": "source186-pending-lifecycle.json",
+            "bytes": 975,
+            "sha256": "909979da5ba332f684a43321525e270a9cafb3500d75d2c8b533e83fc283f613"
+          },
+          {
+            "name": "start-command.txt",
+            "bytes": 3234,
+            "sha256": "9662d3c537df4de1a87e6da57cf84a66198d0381b044edbad37186cc49e49c3b"
+          },
+          {
+            "name": "version-image-allocation-after.json",
+            "bytes": 3113,
+            "sha256": "5be47e70fe8ba9394782ed82abea5973c60574dedb1595da746b8f630aeae230"
+          },
+          {
+            "name": "version-image-allocation-baseline.json",
+            "bytes": 2318,
+            "sha256": "672fac61d0d35a4e15a540af05f1e6d67e823fec459b0eac692fc567097682e6"
+          },
+          {
+            "name": "waiting.json",
+            "bytes": 478,
+            "sha256": "099032aeb489c6df5675fbdd7ad9edd8aade526da77340568250929da5432cca"
+          },
+          {
+            "name": "workspace281-lifecycle.json",
+            "bytes": 857,
+            "sha256": "b85f7bd0ac7a92eae2fae5a2f04ea931dbdb6dd11a6d7fa5d86dbf1c9ad4bc89"
+          }
+        ]
+      },
+      "status": "DEFAULT_CPU_OFF_BOUNDARY_FINALIZE_500_SOURCE_DECODE_STARTED_EXPIRED_EXACT_CLEANUP_ORDINARY_RESTORED_NOT_PHASE_ACCEPTANCE",
+      "acceptance": "NO_READY_NO_FULL_002_ACCEPTANCE",
+      "diagnosticsSummary": {
+        "observationFile": "processing-observation.json",
+        "observedAt": "2026-12-08T08:55:08.158Z",
+        "scope": "ALL_MATCHING_UI_FRAMES_NOT_ABSOLUTE_LOG_COMPLETENESS",
+        "returnedFrames": 36,
+        "originalCommands": [
+          {
+            "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+            "sequence": 0,
+            "elapsedMs": 6133,
+            "commandElapsedMs": 333,
+            "remainingOriginalBudgetMs": 8060,
+            "apiCurrentRssBytes": 144973824,
+            "apiProcessLifetimeMaxRssBytes": 146317312,
+            "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+            "combinedObservedJobPeakBytes": 142540800,
+            "scratchReservationBytes": 19464860,
+            "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+          },
+          {
+            "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+            "sequence": 1,
+            "elapsedMs": 8694,
+            "commandElapsedMs": 2560,
+            "remainingOriginalBudgetMs": 5499,
+            "apiCurrentRssBytes": 152838144,
+            "apiProcessLifetimeMaxRssBytes": 152838144,
+            "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+            "combinedObservedJobPeakBytes": 151101440,
+            "scratchReservationBytes": 19464860,
+            "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+          },
+          {
+            "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+            "sequence": 2,
+            "elapsedMs": 10323,
+            "commandElapsedMs": 1628,
+            "remainingOriginalBudgetMs": 3870,
+            "apiCurrentRssBytes": 145592320,
+            "apiProcessLifetimeMaxRssBytes": 159653888,
+            "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+            "combinedObservedJobPeakBytes": 158285824,
+            "scratchReservationBytes": 19464860,
+            "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+          },
+          {
+            "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+            "sequence": 3,
+            "elapsedMs": 12109,
+            "commandElapsedMs": 1786,
+            "remainingOriginalBudgetMs": 2084,
+            "apiCurrentRssBytes": 147914752,
+            "apiProcessLifetimeMaxRssBytes": 159653888,
+            "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+            "combinedObservedJobPeakBytes": 161198080,
+            "scratchReservationBytes": 19464860,
+            "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+          }
+        ],
+        "workerTerminal": {
+          "kind": "DIAGNOSTIC_VIDEO_WORKER_TERMINAL",
+          "role": "WHOLE_VIDEO_WORKER",
+          "elapsedMs": 13906,
+          "remainingOriginalBudgetMs": 92,
+          "originalDeadlineExpired": false,
+          "cancelled": false,
+          "resourceSampleRecords": 15,
+          "terminalStatus": "WORKER_CLOSED",
+          "terminalOk": false,
+          "rootCode": -1,
+          "rootSignal": 9,
+          "originalClosureObserved": false,
+          "scope": "VALIDATED_C_TERMINAL_NOT_ORIGINAL_JOIN"
+        },
+        "workerFailure": {
+          "kind": "DIAGNOSTIC_VIDEO_WORKER_FAILURE",
+          "stage": "WORKER_EXECUTION",
+          "reason": "WORKER_TERMINAL_REJECTED",
+          "spawnAttempted": true,
+          "uncertain": false,
+          "elapsedMs": 13907,
+          "remainingOriginalBudgetMs": 91,
+          "originalDeadlineExpired": false,
+          "cancelled": false,
+          "resourceSampleRecords": 15,
+          "terminalStatus": "WORKER_CLOSED",
+          "terminalOk": false,
+          "rootCode": -1,
+          "rootSignal": 9
+        },
+        "nativeSourceFailure": {
+          "kind": "DIAGNOSTIC_NATIVE_SOURCE_FAILURE",
+          "command": "SOURCE_DECODE",
+          "code": "PROCESSING_CANCELLED",
+          "state": "COMMAND_STARTED",
+          "elapsedMs": 2086,
+          "expired": true,
+          "brokerSpawnIntent": true,
+          "commandPermitIntent": true,
+          "nativeStarted": true
+        },
+        "jobFailure": {
+          "kind": "DIAGNOSTIC_VIDEO_JOB_FAILURE",
+          "stage": "NATIVE_COMMAND",
+          "sequence": 4,
+          "elapsedMs": 14197,
+          "remainingOriginalBudgetMs": -4
+        },
+        "interpretation": "FOUR_ORIGINAL_CLOSURES_THROUGH_SOURCE_PROBE_SEQUENCE3; SOURCE_DECODE_COMMAND_STARTED_CANCELLED_EXPIRED_TRUE; SEPARATE_C_TERMINAL_NOT_CAUSE_OR_ORIGINAL_JOIN; NO_CAUSAL_REGRESSION_SPEEDUP_GC_HEADROOM_OR_ACCEPTANCE"
+      },
+      "cleanupReceipt": {
+        "kind": "UAT_EXACT_OWNED_CLEANUP",
+        "runId": "0fe5a57d-40e6-4896-b9ac-08d973a249ae",
+        "scope": "LITERAL_OWNED_FIXTURES_ONLY",
+        "retained": [
+          {
+            "id": "3b03b558-7a9d-4335-868e-0c82c5520070",
+            "state": "DELETED",
+            "physically_clean": true
+          }
+        ],
+        "exactAbsent": 3,
+        "unresolvedJobs": 0,
+        "globalScan": false,
+        "productRetention": "UNCHANGED_NOT_PURGED",
+        "observedAt": "2026-12-08T08:57:34.485Z"
+      },
+      "healthSummary": {
+        "count": 60,
+        "all200": true,
+        "maxMs": 2188,
+        "scope": "TIMESTAMPED_SAMPLES_NOT_CONTAINER_HEADROOM_OR_CAUSE"
+      }
     }
   ],
   "authPrerequisiteSourceLifecycle": {
@@ -24029,15 +24604,15 @@
     "branchCleanup": "REMOTE_AND_LOCAL_TEMPORARY_BRANCH_REMOVED"
   },
   "currentOrdinaryTest": {
-    "source": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
-    "deployment": "dep-dcbrl9om7kps73d845vg",
-    "descriptorSha256": "17ab1c192b0ba42ac929f1b2d04fda535413290517e35a6145f29e17249e064b",
+    "source": "79800a68c509396e77b9b556db7acd24bb82919d",
+    "deployment": "dep-dcbsdrmk1f9s73epn0jg",
+    "descriptorSha256": "422e97976c81af6bee4d60e1a8af9778db02bc2454aa87601e8affd38f05aab9",
     "status": "LIVE_ORDINARY_START_RESTORED",
     "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
     "observedBuild": {
       "kind": "DIAGNOSTIC_BUILD",
-      "sourceSha": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
-      "descriptorSha256": "17ab1c192b0ba42ac929f1b2d04fda535413290517e35a6145f29e17249e064b",
+      "sourceSha": "79800a68c509396e77b9b556db7acd24bb82919d",
+      "descriptorSha256": "422e97976c81af6bee4d60e1a8af9778db02bc2454aa87601e8affd38f05aab9",
       "approval": "REQUIRES_INDEPENDENT_OPERATOR_APPROVAL"
     },
     "health": {
@@ -24048,7 +24623,7 @@
       "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
       "frame": "DENY",
       "nosniff": "nosniff",
-      "observedAt": "2026-12-08T08:10:47.141Z"
+      "observedAt": "2026-12-08T09:08:58.568Z"
     },
     "savedCommandExactObserved": true,
     "allFourFlagsFalse": true
@@ -24160,7 +24735,7 @@
     "sourcePublicationCorrelation": "BOUNDED_READONLY_SQL_AND_ACTUAL_FINALIZE_HTTP_FACTS_NOT_A_PERSISTED_SDK_GET_RECEIPT_SOURCE_REGET_CLASSIFICATION_UNCHANGED",
     "actualSqlPlan": "NEON_TEST_EXPLAIN_READONLY_PASS_ORIGINAL_PG_CLOSED_PROVIDER_REQUESTS0_SESSION_FALSE"
   },
-  "nextRuntimeAction": "Continue002 bounded evidence-driven remediation; no new fix candidate adopted. Stream single-write REJECTED: not material and incompatible with64KiB receiver. PG result retention LOCAL_EXPERIMENTAL_CANDIDATE_NOT_ADOPTED; failing regression test confirmed, implementation in progress; not merged/deployed, no Render root cause or15s acceptance claim. Preserve authority/source/hash validation and original budgets.001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED; observationDays0; no AUTH_PERSISTENCE gate; STOP before31.",
+  "nextRuntimeAction": "Continue002 bounded evidence-driven remediation after source186 default-mode run39 failure. Fulfilled PG result retention fix is merged/deployed with lifecycle complete, but is not a proven 15s remedy or causal runtime regression. Preserve authority/source/hash validation and original budgets; do not infer kill/GC cause, speedup or headroom.001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED; observationDays0; no AUTH_PERSISTENCE gate; STOP before31.",
   "nativePreflightCostMeasurement": {
     "pr": 171,
     "head": "438be6396ece3d07030e7e2f3f3e8e050d62cca8",
@@ -24396,7 +24971,7 @@
     }
   },
   "latestAuthAttempt": {
-    "runId": "8895f8df-c2f8-4ba2-a5f4-a4c4a7d36dcd",
+    "runId": "0fe5a57d-40e6-4896-b9ac-08d973a249ae",
     "mechanism": "EXISTING_APPROVED_TEST_NATIVE_SQL_IDENTITY",
     "sessionRevoked": true,
     "sessionExpired": true,
@@ -24920,11 +25495,11 @@
     "noSpeedupClaim": true
   },
   "nextWholeApiCpuCapture": {
-    "status": "RUN38_OPTIONAL_CAPTURE_COMPLETE_OBSERVATION_ONLY",
+    "status": "RUN39_DEFAULT_CPU_CAPTURE_OFF_PREVIOUS_RUN38_CAPTURE_REMAINS_OBSERVATION_ONLY",
     "implementation": "SOURCE183_REDUCER_RETAINED",
     "latestCompleteCaptureRunId": "8895f8df-c2f8-4ba2-a5f4-a4c4a7d36dcd",
-    "currentRuntimeRunId": "8895f8df-c2f8-4ba2-a5f4-a4c4a7d36dcd",
-    "currentRuntimeCaptureEnabled": true,
+    "currentRuntimeRunId": "0fe5a57d-40e6-4896-b9ac-08d973a249ae",
+    "currentRuntimeCaptureEnabled": false,
     "historicalRun32DropCause": "NOT_CAPTURED",
     "noNewFeatureAuthority": true
   },
@@ -26062,5 +26637,323 @@
     "mergedCommittedLfFunctionSha256": "4a7480398b4b8ee249cd155ca193a1fe05d4f1eead4ad79e1d2a02c55d9dff96",
     "workingTreeCrlfFormattedFunctionSha256": "7e7a864f3f2b9f28931492a44bc6ee3f35347e871bf520d7189e63b4c95d1909",
     "hashScope": "ACTUAL_FUNCTION_AST_TEXT; MERGED_COMMITTED_LF_AND_WORKTREE_CRLF_DIFFER_BY_EOL; RAW_PROTOTYPE_BENCHMARK_BYTES_UNCHANGED"
+  },
+  "previousSource185Backend": {
+    "pr": 185,
+    "head": "89ef317831537aa5cfedcd17955a6ddbef151592",
+    "merged": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
+    "tree": "ca6be0c46dfdc9fe47923c7eb6f9b157ad8d3645",
+    "reviewedTreeEqual": true,
+    "status": "COMPLETE",
+    "sourceLifecycle": {
+      "pr": 185,
+      "head": "89ef317831537aa5cfedcd17955a6ddbef151592",
+      "merge": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
+      "tree": "ca6be0c46dfdc9fe47923c7eb6f9b157ad8d3645",
+      "prCI": {
+        "run": 47998628358,
+        "status": "SUCCESS",
+        "qualityJob": 147248046316,
+        "qualitySteps": 47,
+        "smokeJob": 147248045851,
+        "smokeSteps": 7,
+        "productionJob": 147254967829,
+        "production": "SKIPPED"
+      },
+      "prReproduction": {
+        "run": 47998628446,
+        "status": "SUCCESS",
+        "jobs": [
+          147248046294,
+          147248046690
+        ]
+      },
+      "postMergeCI": {
+        "run": 48000833450,
+        "status": "SUCCESS",
+        "qualityJob": 147255240851,
+        "qualitySteps": 47,
+        "smokeJob": 147255240553,
+        "smokeSteps": 7,
+        "productionJob": 147262945079,
+        "production": "SKIPPED"
+      },
+      "postMergeReproduction": {
+        "run": 48000833417,
+        "status": "SUCCESS",
+        "jobs": [
+          147255240534,
+          147255240818
+        ],
+        "stepsEach": 12
+      },
+      "cleanup": {
+        "branch": "perf/phase30-rbsp-buffer",
+        "remoteBranchAbsent": true,
+        "localBranchAbsent": true,
+        "worktreeAbsent": true,
+        "remoteTrackingPruned": true,
+        "primaryDependenciesPreserved": true,
+        "deferredSqlPreserved": true
+      },
+      "runtimeAcceptance": false,
+      "observedAt": "2026-12-08T06:35:56.439Z"
+    },
+    "sourceLifecycleFile": "phase30-uat-media/runs/3d7b5994-a5a0-46d0-8663-a558920f72a3/source185-lifecycle.json",
+    "prCI": {
+      "run": 47998628358,
+      "status": "SUCCESS",
+      "qualityJob": 147248046316,
+      "qualitySteps": 47,
+      "smokeJob": 147248045851,
+      "smokeSteps": 7,
+      "productionJob": 147254967829,
+      "production": "SKIPPED"
+    },
+    "postMergeCI": {
+      "run": 48000833450,
+      "status": "SUCCESS",
+      "qualityJob": 147255240851,
+      "qualitySteps": 47,
+      "smokeJob": 147255240553,
+      "smokeSteps": 7,
+      "productionJob": 147262945079,
+      "production": "SKIPPED"
+    },
+    "temporaryBranch": "perf/phase30-rbsp-buffer",
+    "remoteAndLocalBranchRemoved": true,
+    "worktreeRemoved": true,
+    "remoteTrackingPruned": true,
+    "primaryDependenciesPreserved": true,
+    "deferredSqlUntouched": true,
+    "change": "RBSP_SINGLE_BUFFER_LOCAL_ALLOCATION_OPTIMIZATION_NOT_RENDER_CAUSAL_FIX_OR_ACCEPTANCE",
+    "noSpeedupClaim": true
+  },
+  "previousSource185Render": {
+    "classification": "EXISTING_TEST_ONLY",
+    "service": "srv-dahnerh594qs73fp3420",
+    "branch": "dev",
+    "source": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
+    "deployment": "dep-dcbrl9om7kps73d845vg",
+    "status": "LIVE_ORDINARY_START_RESTORED",
+    "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "buildSourcePin": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
+    "autoDeploy": false,
+    "restoreHealth": {
+      "status": 200,
+      "environment": "test",
+      "ok": true,
+      "cacheControl": null,
+      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+      "frame": "DENY",
+      "nosniff": "nosniff",
+      "observedAt": "2026-12-08T08:10:47.141Z"
+    },
+    "storageProvider": "r2",
+    "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
+    "activeDiagnosticRun": false,
+    "processorResourcesSha256": "17ab1c192b0ba42ac929f1b2d04fda535413290517e35a6145f29e17249e064b"
+  },
+  "previousSource185Readback": {
+    "kind": "UAT_EXACT_RUN_READBACK",
+    "runId": "8895f8df-c2f8-4ba2-a5f4-a4c4a7d36dcd",
+    "state": [
+      {
+        "run_state": "CLOSED",
+        "expired": true,
+        "control_state": "CONSUMED",
+        "consumed_at": "2026-12-08T07:57:58.215Z"
+      }
+    ],
+    "owned": {
+      "attachments": 1,
+      "objects": 1,
+      "cleanup_jobs": 1
+    },
+    "sessions": [
+      {
+        "id": "8a0e1721-bb0b-40a9-b747-048256107759",
+        "revoked": true,
+        "expired": true
+      }
+    ],
+    "attempts": [
+      {
+        "state": "AVAILABLE",
+        "count": 4
+      },
+      {
+        "state": "BOUND",
+        "count": 3
+      }
+    ],
+    "operations": [
+      {
+        "operation_key": "policy-i001",
+        "state": "BOUND"
+      },
+      {
+        "operation_key": "policy-i003",
+        "state": "BOUND"
+      },
+      {
+        "operation_key": "policy-i006",
+        "state": "BOUND"
+      }
+    ],
+    "attachmentStates": [
+      {
+        "id": "32634c49-e7a7-45b2-b0ee-ea645398e534",
+        "format": "VIDEO",
+        "state": "DELETED",
+        "rejection_code": "PROCESSING_FAILED",
+        "physically_clean": true,
+        "upload_slot_held": false,
+        "pending_slot_held": false,
+        "lease_owner": null
+      }
+    ],
+    "producerLeases": [],
+    "observedAt": "2026-12-08T08:04:56.783Z",
+    "pgState": "CLOSED"
+  },
+  "previousSource185CurrentOrdinaryTest": {
+    "source": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
+    "deployment": "dep-dcbrl9om7kps73d845vg",
+    "descriptorSha256": "17ab1c192b0ba42ac929f1b2d04fda535413290517e35a6145f29e17249e064b",
+    "status": "LIVE_ORDINARY_START_RESTORED",
+    "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "observedBuild": {
+      "kind": "DIAGNOSTIC_BUILD",
+      "sourceSha": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
+      "descriptorSha256": "17ab1c192b0ba42ac929f1b2d04fda535413290517e35a6145f29e17249e064b",
+      "approval": "REQUIRES_INDEPENDENT_OPERATOR_APPROVAL"
+    },
+    "health": {
+      "status": 200,
+      "environment": "test",
+      "ok": true,
+      "cacheControl": null,
+      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+      "frame": "DENY",
+      "nosniff": "nosniff",
+      "observedAt": "2026-12-08T08:10:47.141Z"
+    },
+    "savedCommandExactObserved": true,
+    "allFourFlagsFalse": true
+  },
+  "previousSource185LatestAuthAttempt": {
+    "runId": "8895f8df-c2f8-4ba2-a5f4-a4c4a7d36dcd",
+    "mechanism": "EXISTING_APPROVED_TEST_NATIVE_SQL_IDENTITY",
+    "sessionRevoked": true,
+    "sessionExpired": true,
+    "globalAuthConfigurationChange": false,
+    "accountBinding": "UNCHANGED_APPROVED_ACTOR_NO_AUTH_PERSISTENCE_PREREQUISITE"
+  },
+  "previousSource185NextWholeApiCpuCapture": {
+    "status": "RUN38_OPTIONAL_CAPTURE_COMPLETE_OBSERVATION_ONLY",
+    "implementation": "SOURCE183_REDUCER_RETAINED",
+    "latestCompleteCaptureRunId": "8895f8df-c2f8-4ba2-a5f4-a4c4a7d36dcd",
+    "currentRuntimeRunId": "8895f8df-c2f8-4ba2-a5f4-a4c4a7d36dcd",
+    "currentRuntimeCaptureEnabled": true,
+    "historicalRun32DropCause": "NOT_CAPTURED",
+    "noNewFeatureAuthority": true
+  },
+  "previousSource185NextRuntimeAction": "Continue002 bounded evidence-driven remediation; no new fix candidate adopted. Stream single-write REJECTED: not material and incompatible with64KiB receiver. PG result retention LOCAL_EXPERIMENTAL_CANDIDATE_NOT_ADOPTED; failing regression test confirmed, implementation in progress; not merged/deployed, no Render root cause or15s acceptance claim. Preserve authority/source/hash validation and original budgets.001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED; observationDays0; no AUTH_PERSISTENCE gate; STOP before31.",
+  "run38WorkspaceLifecycle": {
+    "pr": 281,
+    "head": "b52809823c90d301426221104a67a154c417aed2",
+    "merge": "7edadc0a4c60a1b623382922384e4767cd5ae0fe",
+    "tree": "c90301e6362c48dfa4ca4982f8ade5f41647fd2d",
+    "prCI": {
+      "run": 48019129566,
+      "status": "SUCCESS",
+      "qualityJob": 147315509710,
+      "qualitySteps": 12,
+      "acceptanceJob": 147315510088,
+      "acceptanceSteps": 7
+    },
+    "postMergeCI": {
+      "run": 48019364522,
+      "status": "SUCCESS",
+      "qualityJob": 147316304304,
+      "qualitySteps": 12,
+      "acceptanceJob": 147316303661,
+      "acceptanceSteps": 7
+    },
+    "cleanup": {
+      "temporaryBranch": "docs/phase30-run38-checkpoint",
+      "remoteAndLocalBranchAbsent": true,
+      "worktreeAbsent": true,
+      "remoteTrackingPruned": true,
+      "primaryDependenciesAndDeferredSQLPreserved": true
+    },
+    "phase30Acceptance": false,
+    "observedAt": "2026-12-08T08:28:26.024Z"
+  },
+  "pgResultRetention": {
+    "sourcePR": 186,
+    "status": "MERGED_TEST_SOURCE186_LOCAL_RETENTION_FIX_NOT_PROVEN_15S_REMEDY",
+    "sourceLifecycleFile": "phase30-uat-media/runs/0fe5a57d-40e6-4896-b9ac-08d973a249ae/source186-lifecycle.json",
+    "benchmarkFile": "phase30-uat-media/runs/0fe5a57d-40e6-4896-b9ac-08d973a249ae/pg-result-retention-local-benchmark.json",
+    "localBenchmark": {
+      "schema": 1,
+      "sourceCommit": "3789600e705d1d6cd31c5fb6fe66998e096b963e",
+      "sourceFile": "src/attachments/test-admission/diagnostic-pg-owner.ts",
+      "sourceFileSha256": "e80dd68b8078639f21f4f8db0dd6c03b1e698630157cb4112754f564695fc504",
+      "node": "v24.18.0",
+      "platform": "win32",
+      "arch": "x64",
+      "scope": "LOCAL_SYNTHETIC_PRIVATE_VM_RESULT_RETENTION_NOT_RENDER_LATENCY_OR_RESOURCE_ACCEPTANCE",
+      "method": {
+        "module": "Actual source transpiled with TypeScript transpileModule CommonJS ES2022 and evaluated in a private VM",
+        "instrumentation": "Capture only the private operations Set; fake pg and target validator; no production file edits",
+        "queries": 500,
+        "payloadStringBytesPerResult": 3900,
+        "resultShape": "{command:'SELECT',rowCount:1,oid:0,fields:[],rows:[{i,payload:3900-byte-latin1-string}]}",
+        "driverOwnership": "One raw client and one release closure reused; completed callbacks and results not retained by driver; observation keeps WeakRefs and numeric IDs only",
+        "gc": "node --expose-gc; three global.gc() calls with setImmediate turns before and after each scenario; no GC-dependent test assertions",
+        "experimentalChange": "At all three task.original assignments, actual.then fulfillment schedules queueMicrotask; clear original only if task.state is FULFILLED; rejection observer does not clear"
+      },
+      "original": {
+        "rawClients": 1,
+        "operationRecords": 2000,
+        "retainedOriginalPromises": 1500,
+        "queryResultPromisePaths": 1000,
+        "distinctResultsReachableThroughPromises": 500,
+        "resultWeakRefsAliveAfterGc": 500,
+        "heapUsedIncreaseBytes": 2839040,
+        "externalIncreaseBytes": 40,
+        "ownerState": "OPEN",
+        "pendingOriginalTasks": 0
+      },
+      "privateExperiment": {
+        "rawClients": 1,
+        "operationRecords": 2000,
+        "retainedOriginalPromises": 0,
+        "queryResultPromisePaths": 0,
+        "distinctResultsReachableThroughPromises": 0,
+        "resultWeakRefsAliveAfterGc": 0,
+        "heapUsedIncreaseBytes": 408256,
+        "externalIncreaseBytes": 0,
+        "ownerState": "OPEN",
+        "pendingOriginalTasks": 0
+      },
+      "observedHeapIncreaseDifferenceBytes": 2430784,
+      "ownershipChecksBothVersions": {
+        "pendingQueryOriginalsRetained": 2,
+        "rejectedQueryOriginalsRetained": 2,
+        "rejectionState": "DEBT",
+        "independentLateDuplicateCallback": "OPEN to DEBT; four fulfilled records unchanged"
+      },
+      "limitations": [
+        "Single local synthetic run; heap deltas depend on allocator and GC behavior and are not a production memory estimate",
+        "No database, network, native commands, browser, credentials, or runtime changes",
+        "Does not establish Render latency improvement, 15-second deadline remediation, or any immutable resource-gate compliance",
+        "Operation records and lease Sets remain retained; snapshot scan complexity is unchanged",
+        "QueryResult retention is proved independently by awaiting retained originals and observing 500 distinct result IDs"
+      ]
+    },
+    "interpretation": "LOCAL_SYNTHETIC_PRIVATE_VM_RETENTION_ONLY_NOT_RENDER_LATENCY_GC_HEADROOM_OR_ACCEPTANCE; RUN39_NOT_PROOF_OF_CAUSAL_REGRESSION"
   }
 }

@@ -1,3 +1,9 @@
+# Current Phase30 source186 / run39 checkpoint - 2026-12-08
+
+Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days remain 0; no AUTH_PERSISTENCE prerequisite. Stop before Phase31. Source186 fulfilled-PG-result retention fix has verified PR/postmerge CI, reproduction and branch cleanup. Default-mode run39: init201/1012ms, upload200 PENDING/12810ms, finalize500/16748ms; four original closures through SOURCE_PROBE sequence3, then SOURCE_DECODE COMMAND_STARTED/PROCESSING_CANCELLED/expiredtrue. Separate C terminal rootSignal9 is neither cause nor original join. Matching original CLOSED, exact cleanup08:57:34.485Z/readback08:57:35.708Z and ordinary TEST restoration health20009:08:58.568Z are verified. No READY, causal regression/speedup, GC/root-cause, headroom or full002 acceptance claim.
+
+Evidence, lifecycle and archive hashes: [runtime rollout](RUNTIME-ROLLOUT-20261204.md). Earlier checkpoints below remain historical.
+
 # Current Phase30 source185 / runs36-38 checkpoint - 2026-12-08
 
 Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days remain 0; no AUTH_PERSISTENCE prerequisite. Stop before Phase31. Source185 RBSP buffer change is merged with PR/postmerge CI and branch cleanup verified. Runs36 (CPU off) and38 (CPU on) close six original native commands, then fail normalized validation at the original deadline. Run37 was unactivated after automatic-review usage failure, with no HTTP/media rows. Exact cleanup/readback and ordinary TEST restoration are verified; current health200 at08:10:47.141Z. No causal speedup, GC/root-cause, headroom or full002 acceptance claim.
