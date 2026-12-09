@@ -11,9 +11,9 @@ const definitions = [
   ['TXT_FOREIGN_PDF_HEADER', 'foreign.txt', 'text/plain', '255044462d312e340a66697874757265'],
   ['PNG_SIGNATURE_DECLARED_JPEG', 'wrong.jpg', 'image/jpeg', '89504e470d0a1a0a'],
 ];
-function input(indices = [0]) {
+function input(indices = [0], sourceDefinitions = definitions, v2 = false) {
   const fixtures = indices.map(i => {
-    const [id, file, mime, hex] = definitions[i], content = Buffer.from(hex, 'hex');
+    const [id, file, mime, hex] = sourceDefinitions[i], content = Buffer.from(hex, 'hex');
     return { id, file, mime, bytes: content.length, sha256: crypto.createHash('sha256').update(content).digest('hex'), content };
   });
   const attachments = [], operations = [];
@@ -25,15 +25,15 @@ function input(indices = [0]) {
     if (f.mime === 'image/jpeg') steps.push(['READ', 'thumbnail']);
     for (const [kind, suffix] of steps) {
       const key = f.id.toLowerCase() + '-' + suffix;
-      const op = { kind, key, attachmentId: id, principal: { kind: 'ACTOR', actorId: actor, sessionId: session }, assertion: kind === 'READ' ? 'EXPECTED_DENIAL' : 'NORMAL_AUTHORIZATION', attemptKeys: kind === 'FINALIZE' ? [key + '-producer', key + '-status'] : [key + '-attempt'], charges: {}, slotKeys: [] };
+      const op = { kind, key, attachmentId: id, principal: { kind: 'ACTOR', actorId: actor, sessionId: session }, assertion: kind === 'READ' ? 'EXPECTED_DENIAL' : 'NORMAL_AUTHORIZATION', attemptKeys: kind === 'FINALIZE' ? (v2 ? [key + '-producer'] : [key + '-producer', key + '-status']) : [key + '-attempt'], charges: {}, slotKeys: [] };
       if (kind === 'INITIATE') op.body = structuredClone(initiation);
       if (kind === 'UPLOAD') Object.assign(op, { case: 'COMPLETE', contentType: f.mime, contentLength: f.bytes, transmittedBytes: f.bytes, inputSha256: f.sha256 });
-      if (kind === 'FINALIZE') Object.assign(op, { producerAttemptKey: op.attemptKeys[0], statusCharges: {} });
+      if (kind === 'FINALIZE' && !v2) Object.assign(op, { producerAttemptKey: op.attemptKeys[0], statusCharges: {} });
       if (kind === 'READ') Object.assign(op, { method: 'GET', variant: suffix === 'content' ? 'normalized' : 'thumbnail', range: null });
       operations.push(op);
     }
   }
-  return { validationCase: 'PINNED_INVALID_CONTENT_V1', approvedActorId: actor, fixtures, model: { schema: 1, envelope: {}, inventory: { actors: [{ id: actor, sessionIds: [session] }], attachments }, operations, allocationSlots: [] } };
+  return { validationCase: v2 ? 'PINNED_INVALID_CONTENT_V2' : 'PINNED_INVALID_CONTENT_V1', approvedActorId: actor, fixtures, model: { schema: 1, envelope: {}, inventory: { actors: [{ id: actor, sessionIds: [session] }], attachments }, operations, allocationSlots: [] } };
 }
 function goodResult(e) {
   const response = { operationKey: e.operationKey, attemptKey: e.attemptKey, attachmentId: e.attachmentId, status: e.resultKind === 'INITIATED' ? 201 : e.resultKind === 'INVALID_CONTENT' ? 415 : e.resultKind === 'UNAVAILABLE' ? 404 : 200, ok: !['INVALID_CONTENT', 'UNAVAILABLE'].includes(e.resultKind) };
@@ -158,4 +158,95 @@ test('accepts the canonical nine-field cold model without stripping authority fi
   for (const e of expectations) api.assertInvalidContentResult(e, ...goodResult(e));
   x.model.foreignAuthorityField = [];
   assert.throws(() => api.compileInvalidContentExpectations(x));
+});
+
+// Reviewed literal bytes; no runtime rejection or authority proof.
+const v2Definitions = [
+  ["TXT_PDF_BOM_WS","pdf-bom.txt","text/plain","efbbbf20090d0a257044662d312e340a415343494920504446"],
+  ["TXT_HTML_BOM_WS","html-bom.txt","text/plain","efbbbf20090d0a3c48544d4c3e"],
+  ["TXT_DOCTYPE_BOM_WS","doctype-bom.txt","text/plain","efbbbf20090d0a3c21444f43545950452068746d6c3e"],
+  ["TXT_SCRIPT_BOM_WS","script-bom.txt","text/plain","efbbbf20090d0a3c7363726970743e313c2f7363726970743e"],
+  ["TXT_SVG_BOM_WS","svg-bom.txt","text/plain","efbbbf20090d0a3c7376672f3e"],
+  ["TXT_XML_BOM_WS","xml-bom.txt","text/plain","efbbbf20090d0a3c3f786d6c2076657273696f6e3d22312e30223f3e"],
+  ["TXT_SHEBANG_BOM_WS","shebang-bom.txt","text/plain","efbbbf20090d0a23212f62696e2f73680a78"],
+  ["TXT_ZIP_LOCAL_BOM_WS","zip-local.txt","text/plain","efbbbf20090d0a504b0304"],
+  ["TXT_ZIP_EMPTY_BOM_WS","zip-empty.txt","text/plain","efbbbf20090d0a504b0506"],
+  ["TXT_ZIP_SPANNED_BOM_WS","zip-spanned.txt","text/plain","efbbbf20090d0a504b0708"],
+  ["TXT_PE_BOM_WS","pe-bom.txt","text/plain","efbbbf20090d0a4d5a6173636969"],
+  ["TXT_ELF_BOM_WS","elf-bom.txt","text/plain","efbbbf20090d0a7f454c46"],
+  ["TXT_TRUNCATED_UTF8","truncated-utf8.txt","text/plain","e282"],
+  ["TXT_OVERLONG_UTF8","overlong-utf8.txt","text/plain","c0af"],
+  ["FULL_PNG_DECLARED_JPEG","wrong-full.jpg","image/jpeg","89504e470d0a1a0a0000000d4948445200000001000000010802000000907753de0000000970485973000003e8000003e801b57b526b0000000c4944415408d7636060600000000400012734270a0000000049454e44ae426082"]
+];
+
+const inputV2 = (indices = [0]) => input(indices, v2Definitions, true);
+const compileV2 = x => api.compileInvalidContentV2Expectations(x);
+test('V2 all fifteen literal pins compile single-producer frozen detached expectations', () => {
+  for (let i=0;i<15;i++) {
+    const x=inputV2([i]), result=compileV2(x);
+    assert.equal(result.length,i===14?6:5); assert.ok(Object.isFrozen(result));
+    assert.equal(result.filter(e=>e.resultKind==='INVALID_CONTENT').length,1);
+    assert.deepEqual(x.model.operations[2].attemptKeys,[x.model.operations[2].key+'-producer']);
+    for(const field of ['producerAttemptKey','statusCharges']) assert.ok(!Object.hasOwn(x.model.operations[2],field));
+    for(const e of result){assert.ok(Object.isFrozen(e));assert.ok(Object.values(e).every(v=>typeof v==='string'));api.assertInvalidContentResult(e,...goodResult(e));}
+    assert.throws(()=>api.compileInvalidContentExpectations(x));
+  }
+  assert.throws(()=>compileV2(input()));
+});
+test('V2 four-fixture selections including IMAGE preserve identity and preview coverage',()=>{
+  for(const indices of [[0,1,2,3],[4,5,6,14],[10,11,12,13]]){
+    const result=compileV2(inputV2(indices));assert.equal(new Set(result.map(e=>e.attachmentId)).size,4);
+    assert.equal(new Set(result.map(e=>e.attemptKey)).size,result.length);assert.equal(result.length,indices.includes(14)?21:20);
+    for(const e of result)api.assertInvalidContentResult(e,...goodResult(e));
+  }
+  for(const indices of [[],[0,1,2,3,4],[0,0],[14,0]])assert.throws(()=>compileV2(inputV2(indices)));
+});
+test('V2 every literal pin and supplied-byte mutation rejects',()=>{
+  for(let i=0;i<15;i++){
+    for(const field of ['id','file','mime','bytes','sha256','content']){
+      const x=inputV2([i]);x.fixtures[0][field]=field==='bytes'?0:field==='content'?Buffer.alloc(x.fixtures[0].bytes):'wrong';
+      assert.throws(()=>compileV2(x),i+':'+field);
+    }
+    const x=inputV2([i]);x.fixtures[0].content[0]^=1;assert.throws(()=>compileV2(x));
+  }
+});
+test('V2 model, session, reservation, operation, upload and denial substitutions reject',()=>{
+  const edits=[x=>x.extra=true,x=>x.validationCase='PINNED_INVALID_CONTENT_V1',x=>x.approvedActorId=session,x=>x.fixtures[0].extra=1,
+    x=>x.model.schema=2,x=>x.model.extra=[],x=>x.model.inventory.actors.push({id:session,sessionIds:[session]}),x=>x.model.inventory.actors[0].sessionIds.push(actor),
+    x=>x.model.inventory.attachments[0].ownerId=session,x=>x.model.inventory.attachments[0].id='invalid',x=>x.model.inventory.attachments[0].generation=actor,x=>x.model.inventory.attachments[0].parent={},
+    x=>x.model.inventory.attachments[0].sourceSha256='0'.repeat(64),x=>x.model.inventory.attachments.push(x.model.inventory.attachments[0]),
+    x=>x.model.operations.pop(),x=>x.model.operations.push(x.model.operations[0]),x=>x.model.operations.reverse(),
+    x=>x.model.operations[2].producerAttemptKey=x.model.operations[2].attemptKeys[0],x=>x.model.operations[2].statusCharges={},x=>x.model.operations[2].attemptKeys.push('status'),
+    x=>x.model.operations[0].attemptKeys.push('extra'),x=>x.model.operations[4].method='HEAD',x=>x.model.operations[4].range='bytes=0-1',x=>x.model.operations[4].variant='thumbnail',
+    x=>x.model.operations[4].assertion='NORMAL_AUTHORIZATION',x=>x.model.operations[0].key='wrong',x=>x.model.operations[0].kind='DELETE',x=>x.model.operations[0].attemptKeys[0]='wrong',x=>x.model.operations[0].attachmentId=session];
+  for(const field of ['kind','actorId','sessionId'])edits.push(x=>x.model.operations[0].principal[field]='wrong');
+  for(const field of ['filename','mime','bytes','clientUploadId','scope'])edits.push(x=>x.model.operations[0].body[field]='wrong');
+  for(const field of ['filename','mime','bytes'])edits.push(x=>x.model.inventory.attachments[0].initiation[field]='wrong');
+  for(const field of ['case','contentType','contentLength','transmittedBytes','inputSha256'])edits.push(x=>x.model.operations[1][field]='wrong');
+  for(const edit of edits){const x=inputV2();edit(x);assert.throws(()=>compileV2(x));}
+  for(const field of ['id','clientUploadId']){const x=inputV2([0,1]);if(field==='id')x.model.inventory.attachments[1].id=x.model.inventory.attachments[0].id;else x.model.inventory.attachments[1].initiation.clientUploadId=x.model.inventory.attachments[0].initiation.clientUploadId;assert.throws(()=>compileV2(x));}
+  const image=inputV2([14]);image.model.operations.pop();assert.throws(()=>compileV2(image));
+});
+test('V2 expectations reject forgeries and survive later input mutation',()=>{
+  const x=inputV2([0,14]),result=compileV2(x);
+  for(const e of result){assert.throws(()=>api.assertInvalidContentResult({...e},...goodResult(e)));assert.throws(()=>api.assertInvalidContentResult(structuredClone(e),...goodResult(e)));assert.throws(()=>{e.attachmentId=actor;});}
+  x.fixtures[0].content.fill(0);x.model.operations[0].key='mutated';x.model.inventory.attachments[0].id=actor;
+  for(const e of result)api.assertInvalidContentResult(e,...goodResult(e));
+});
+test('V2 every result kind rejects wrong statuses, identity, envelope, code, state and ID',()=>{
+  for(const e of compileV2(inputV2([0,14]))){
+    for(const status of [200,201,204,400,401,403,404,409,413,415,429,500,503]){const[r,b]=goodResult(e);if(status===r.status)continue;r.status=status;r.ok=status<400;assert.throws(()=>api.assertInvalidContentResult(e,r,b));}
+    for(const field of ['operationKey','attemptKey','attachmentId','ok']){const[r,b]=goodResult(e);r[field]=field==='ok'?!r.ok:'wrong';assert.throws(()=>api.assertInvalidContentResult(e,r,b));}
+    const[r,b]=goodResult(e);b.success=!b.success;assert.throws(()=>api.assertInvalidContentResult(e,r,b));
+    if(b.error){b.success=false;b.error.code='OTHER';assert.throws(()=>api.assertInvalidContentResult(e,r,b));}
+    if(b.data){b.success=true;for(const state of ['READY','PENDING','TEMPORARY','REJECTED','DELETED']){if(state===b.data.state)continue;const changed=structuredClone(b);changed.data.state=state;assert.throws(()=>api.assertInvalidContentResult(e,r,changed));}if(b.data.id)b.data.id=actor;else b.data.extra=true;assert.throws(()=>api.assertInvalidContentResult(e,r,b));}
+  }
+});
+test('V2 proxy, accessor, coercion and huge spoofed buffer inputs reject without executing user code',()=>{
+  let calls=0;const proxy=v=>new Proxy(v,{get(){calls++;throw Error('trap');},ownKeys(){calls++;throw Error('trap');},getOwnPropertyDescriptor(){calls++;throw Error('trap');},getPrototypeOf(){calls++;throw Error('trap');}});
+  const edits=[x=>proxy(x),x=>{x.fixtures=proxy(x.fixtures);return x;},x=>{x.fixtures[0].content=proxy(x.fixtures[0].content);return x;},x=>{Object.defineProperty(x.model.operations[0],'kind',{get(){calls++;return 'INITIATE';}});return x;},x=>{x.approvedActorId={[Symbol.toPrimitive](){calls++;return actor;}};return x;},x=>{x.fixtures[0].content=Buffer.alloc(1000000);Object.defineProperty(x.fixtures[0].content,'length',{get(){calls++;return x.fixtures[0].bytes;}});return x;}];
+  for(const edit of edits)assert.throws(()=>compileV2(edit(inputV2())));
+  const e=compileV2(inputV2())[0],[r,b]=goodResult(e);
+  for(const args of [[proxy(e),r,b],[e,proxy(r),b],[e,r,proxy(b)]])assert.throws(()=>api.assertInvalidContentResult(...args));
+  Object.defineProperty(b.data,'state',{get(){calls++;return 'TEMPORARY';}});assert.throws(()=>api.assertInvalidContentResult(e,r,b));assert.equal(calls,0);
 });
