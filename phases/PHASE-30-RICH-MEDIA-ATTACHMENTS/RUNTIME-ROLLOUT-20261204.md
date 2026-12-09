@@ -1,3 +1,35 @@
+# Current Phase30 source186 / runs40-41 invalid-content checkpoint - 2026-12-09
+
+Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days remain 0; no AUTH_PERSISTENCE prerequisite. Stop before Phase31.
+
+## Selected negative HTTP evidence
+
+Source186 remains Backend merge 79800a68c509396e77b9b556db7acd24bb82919d with descriptor 422e97976c81af6bee4d60e1a8af9778db02bc2454aa87601e8affd38f05aab9. Both runs use PINNED_INVALID_CONTENT_V1 with CPU capture off. Run40 (4fc2b820-7de6-4273-939d-6a7e3753506f) tested TXT_NUL and TXT_EMBEDDED_BOM in 12 actual HTTP requests. Run41 (4ac1367c-1523-4d60-83d5-23c102121de0) tested TXT_FOREIGN_PDF_HEADER and PNG_SIGNATURE_DECLARED_JPEG in 13 actual requests. Each fixture produced init 201 TEMPORARY, upload 200 PENDING, producer 415 ATTACHMENT_INVALID_CONTENT, status/metadata 200 REJECTED and opaque 404 content; the image thumbnail was also 404. Both matrices passed, driver exit 0, SID revoked and PG CLOSED.
+
+These 25 requests prove the selected negative public HTTP contracts only. The image fixture is only the eight-byte PNG signature declared image/jpeg, not a valid full PNG or standalone MIME-mismatch proof. The broader CONTRACT-001 hard matrix, including HTML/SVG/XML/shebang/binary variants, remains outside these four cases. This is not the full 001 hard matrix, format enablement, all-formats or full 002 acceptance. Native non-execution is not inferred from missing logs.
+
+Run40's 60 timestamped health samples were all 200/max 242 ms. Run41's 60 samples were all 200/max 379 ms; its five baseline samples had max 441 ms. Discrete samples do not establish continuous availability, container headroom or cause.
+
+## Original closure, exact cleanup and ordinary TEST
+
+Both matching original CLOSED receipts are retained; exact closure timestamps are NOT_CAPTURED because neither receipt contains one. Run40 exact cleanup 02:02:20.444Z confirmed four absent, zero unresolved jobs and two retained DELETED/physically_clean records; independent readback 02:02:32.611Z confirmed CLOSED/expired, revoked+expired SID, no producer leases or upload/pending holds and PG CLOSED. Ordinary restoration dep-dccbebec6qcc73fhg0vg was Live with exact four false ordinary npm run start and health 200/security headers 02:09:52.810Z.
+
+Run41 exact cleanup 02:23:04.555Z confirmed five absent, zero unresolved jobs and two retained DELETED/physically_clean records; independent readback 02:23:22.358Z confirmed the same closed/session/lease/hold conditions. Current ordinary TEST restoration dep-dccbo6nf3r2c73f062o0 is Live on source186 and the exact descriptor above, saved exact four false ordinary npm run start, health 200/security headers 02:29:20.627Z. No active diagnostic run. Cleanup was literal owned fixtures only, with no global scan or retention purge.
+
+## Workspace and local operator evidence
+
+Workspace [PR282](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Workspace/pull/282) inert invalid-content contract head 8d8795396a792ecda69a7f7d95901e884c361e00 merge 44a135af5dbf4c55bdefbb07ab7b9a831cd7b028/tree 015398128058f98e8f3ad395cfa0ee642f148d18. PR CI 48026975097/jobs 147341973155,147341973564 and postmerge CI 48027103220/jobs 147342413277,147342413808 SUCCESS; exact temporary branch/worktree removed and refs pruned.
+
+Workspace [PR283](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Workspace/pull/283) source186/run39 checkpoint head fa00bd37e202bf28c56e0e8e226a9b46a4755ef7 merge 0cd9a77a3e10f576bea0a7a1c0962466b2d6cfe4/equal reviewed tree c4a642f417b40c6f9251a09d32ad5b23eb30d9fd. PR CI 48208150767 (quality 147977222154/12 steps; acceptance 147977221771/7 steps) and postmerge 48208290388 (quality 147977690253/12 steps; acceptance 147977689939/7 steps) SUCCESS; exact temporary branch/worktree removed and refs pruned. These Workspace lifecycles are distinct from runtime media acceptance.
+
+Run40 archives both lifecycle receipts and the fresh-reviewed local operator adoption/snapshot guards: 32 tests passed, selected-fixture contract/authority guards retained, CPU capture off, TTY mode, immutable run39 plan replacing the mutable current-plan regression fixture. Run41 retains its own snapshot. These are local file snapshots and test evidence, not remote runtime attestation.
+
+## Archives, limits and continuation
+
+Run40 index phase30-uat-media/runs/4fc2b820-7de6-4273-939d-6a7e3753506f/index.json: 41 files, SHA256 ae562bd3aeca68a1de89d2a7263cfafa3c203b72cc9689a1cb71bd05c07726d9. Run41 index phase30-uat-media/runs/4ac1367c-1523-4d60-83d5-23c102121de0/index.json: 39 files, SHA256 976b1b157240d08cf5a4a1eb8f3f03e7ab1f9ed38a45552a40bde797e7d69bcd. All 80 indexed file byte counts/hashes and both index hashes verified. Canonical JSON preserves all 39 prior attempt objects, historical fields, six raw benchmark files and earlier Markdown checkpoints; previousRun39 current pointers remain available. Root archives remain external evidence.
+
+Run39's default-mode video finalize 500 after SOURCE_DECODE cancellation at the original deadline remains unresolved. Source186's local retention fix is not a proven 15s remedy, causal regression/speedup, GC/kill cause or resource/headroom acceptance. Continue bounded evidence-driven 002 remediation with original authority and budgets; no READY/full 002 acceptance or 003-006 start. Exact receipts and references: [canonical JSON](evidence-002/uat-preflight-20261204.json). Earlier checkpoints below remain historical.
+
 # Current Phase30 source186 / run39 checkpoint - 2026-12-08
 
 Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days remain 0; no AUTH_PERSISTENCE prerequisite. Stop before Phase31.

@@ -1,3 +1,9 @@
+# Current Phase30 source186 / runs40-41 invalid-content checkpoint - 2026-12-09
+
+Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days remain 0; no AUTH_PERSISTENCE prerequisite. Stop before Phase31. Runs40-41 passed 25 actual HTTP requests across four selected pinned invalid-content fixtures: producer 415 ATTACHMENT_INVALID_CONTENT, status/metadata 200 REJECTED and content/image-thumbnail opaque 404 as applicable. Matching original CLOSED receipts, exact cleanup/readbacks and ordinary TEST restoration are verified. Run41 uses an eight-byte PNG signature declared JPEG; it is not a valid full PNG or standalone mismatch proof. Run39 video boundary failure remains unresolved. No full 001 hard-matrix, format enablement, all-formats, 15s remedy, headroom or full 002 acceptance claim.
+
+Evidence, lifecycle and archive hashes: [runtime rollout](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/RUNTIME-ROLLOUT-20261204.md). Earlier checkpoints below remain historical.
+
 # Current Phase30 source186 / run39 checkpoint - 2026-12-08
 
 Phase30-001 DONE; 002 IN_PROGRESS/REMEDIATE_AND_RETEST; 003-006/31 NOT_STARTED. Observation days remain 0; no AUTH_PERSISTENCE prerequisite. Stop before Phase31. Source186 fulfilled-PG-result retention fix has verified PR/postmerge CI, reproduction and branch cleanup. Default-mode run39: init201/1012ms, upload200 PENDING/12810ms, finalize500/16748ms; four original closures through SOURCE_PROBE sequence3, then SOURCE_DECODE COMMAND_STARTED/PROCESSING_CANCELLED/expiredtrue. Separate C terminal rootSignal9 is neither cause nor original join. Matching original CLOSED, exact cleanup08:57:34.485Z/readback08:57:35.708Z and ordinary TEST restoration health20009:08:58.568Z are verified. No READY, causal regression/speedup, GC/root-cause, headroom or full002 acceptance claim.
