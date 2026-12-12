@@ -3,272 +3,407 @@
   "phase": "LNG-30-002",
   "status": "IN_PROGRESS_REMEDIATE_AND_RETEST",
   "backend": {
-    "scope": "SOURCE193_COMPLETE_RUN63_FAILED_NO_PHASE_ACCEPTANCE",
-    "source": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-    "tree": "8df29dffa78635b6490f896b14a8129a51c0dd7c",
-    "status": "COMPLETE",
-    "source193Lifecycle": {
-      "file": "phase30-source193-lifecycle.json",
-      "bytes": 8489,
-      "sha256": "e7f47c0d0d4809e69b311603acd913706fa094ad9926bba532f648fc510251bf",
+    "scope": "SOURCE194_GIT_COMPLETE_RENDER66_INIT_BEFORE_READY_NOT_MEDIA_ACCEPTANCE",
+    "source": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+    "tree": "77c8cbf30a981490833f820a6038af6533b32724",
+    "status": "COMPLETE_GIT_ONLY",
+    "source194Lifecycle": {
+      "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/phase30-source194-lifecycle.json",
+      "bytes": 1974,
+      "sha256": "1380494e948ae3c5b78d9ec1851f6d1c7f66ab07848b4b44e79415d11803e623",
       "receipt": {
         "schema": 1,
         "status": "COMPLETE",
-        "observedAt": "2026-12-11T13:26:34.230Z",
+        "scope": "SOURCE194_TEST_DEV_GIT_LIFECYCLE_ONLY_NOT_PHASE30_ACCEPTANCE",
         "repository": "CongDongNgonNgu/CongDongNgonNgu-Back-End",
-        "repositoryDefaultBranch": "main",
-        "integrationBranch": "dev",
         "pullRequest": {
-          "number": 193,
-          "url": "https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/193",
-          "merged": true,
+          "number": 194,
+          "url": "https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/194",
           "base": "dev",
-          "headBranch": "fix/phase30-interrupted-source",
-          "reviewedHead": "573f962963e3a941b04b33e342b351172cec4a85",
-          "integratedBase": "fe445433cc9f366782786d4e28311a64e19aa44c",
-          "mergeCommit": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-          "reviewedAndMergedTree": "8df29dffa78635b6490f896b14a8129a51c0dd7c",
-          "files": 9,
-          "additions": 563,
-          "deletions": 56
+          "baseCommit": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+          "reviewedHead": "62e831985fee7c0956662af6e08a343764393174",
+          "merge": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+          "reviewedAndMergedTree": "77c8cbf30a981490833f820a6038af6533b32724",
+          "files": 11,
+          "additions": 402,
+          "deletions": 23
         },
-        "checks": {
-          "prCi": {
-            "runId": 48786195730,
-            "conclusion": "success",
-            "jobs": [
-              {
-                "id": 149987082762,
-                "name": "quality",
-                "status": "completed",
-                "conclusion": "success",
-                "successfulSteps": 49,
-                "completedSteps": 49,
-                "totalSteps": 49
-              },
-              {
-                "id": 149987083343,
-                "name": "api-cpu-capture-pinned-smoke",
-                "status": "completed",
-                "conclusion": "success",
-                "successfulSteps": 7,
-                "completedSteps": 7,
-                "totalSteps": 7
-              },
-              {
-                "id": 149995936405,
-                "name": "production",
-                "status": "completed",
-                "conclusion": "skipped"
-              }
-            ]
-          },
-          "prReproduction": {
-            "runId": 48786195717,
-            "conclusion": "success",
-            "jobs": [
-              {
-                "id": 149987082430,
-                "name": "Isolated Linux build (1)",
-                "status": "completed",
-                "conclusion": "success",
-                "successfulSteps": 12,
-                "completedSteps": 12,
-                "totalSteps": 12
-              },
-              {
-                "id": 149987082803,
-                "name": "Isolated Linux build (2)",
-                "status": "completed",
-                "conclusion": "success",
-                "successfulSteps": 12,
-                "completedSteps": 12,
-                "totalSteps": 12
-              }
-            ]
-          },
-          "postMergeCi": {
-            "runId": 48788882057,
-            "conclusion": "success",
-            "jobs": [
-              {
-                "id": 149996322614,
-                "name": "api-cpu-capture-pinned-smoke",
-                "status": "completed",
-                "conclusion": "success",
-                "successfulSteps": 7,
-                "completedSteps": 7,
-                "totalSteps": 7
-              },
-              {
-                "id": 149996323169,
-                "name": "quality",
-                "status": "completed",
-                "conclusion": "success",
-                "successfulSteps": 49,
-                "completedSteps": 49,
-                "totalSteps": 49
-              },
-              {
-                "id": 150005858520,
-                "name": "production",
-                "status": "completed",
-                "conclusion": "skipped"
-              }
-            ]
-          },
-          "postMergeReproduction": {
-            "runId": 48788881928,
-            "conclusion": "success",
-            "jobs": [
-              {
-                "id": 149996322023,
-                "name": "Isolated Linux build (2)",
-                "status": "completed",
-                "conclusion": "success",
-                "successfulSteps": 12,
-                "completedSteps": 12,
-                "totalSteps": 12
-              },
-              {
-                "id": 149996322650,
-                "name": "Isolated Linux build (1)",
-                "status": "completed",
-                "conclusion": "success",
-                "successfulSteps": 12,
-                "completedSteps": 12,
-                "totalSteps": 12
-              }
-            ]
-          }
-        },
-        "localValidation": {
-          "authorFocusedTests": 102,
-          "typecheck": "PASS",
-          "nativeHttpSqlTests": 20,
-          "nativeHttpSqlSkipped": 0,
-          "nativeHttpSqlDurationSeconds": 345.841,
-          "nativeFocusedCases": 2,
-          "genuineDiagnosticAuthority": true,
-          "publicCapabilitiesAllFalse": true,
-          "provider": "SUPERVISED_TEST_DOUBLE_NO_REAL_PROVIDER",
-          "independentReview": "APPROVED_NO_BLOCKING_FINDINGS",
-          "guardRemovalMutation": {
-            "testFailedAsExpected": true,
-            "substitutedFullBodyHttpStatus": 200,
-            "testExit": 1,
-            "exactServiceBytesRestored": true,
-            "serviceBeforeSha256": "256d59e86de073125fe12b1bc2311a53361fda558fdb642073ed0569fffc757b",
-            "serviceRestoredSha256": "256d59e86de073125fe12b1bc2311a53361fda558fdb642073ed0569fffc757b"
-          },
-          "artifacts": [
+        "prCIProof": "phase30-source194-pr-ci-proof.json",
+        "postMergeCI": {
+          "runId": 48945856466,
+          "conclusion": "success",
+          "jobs": [
             {
-              "path": "phase30-interrupted-native-green.log",
-              "sha256": "6aebc4af287d7fab11b78397ac0603ec8268c625ab62fe73332af6b6827f91d8"
+              "id": 150541402543,
+              "name": "api-cpu-capture-pinned-smoke",
+              "status": "completed",
+              "conclusion": "success",
+              "completedSteps": 7,
+              "totalSteps": 7
             },
             {
-              "path": "phase30-interrupted-native-mutation-red.log",
-              "sha256": "a11ed704c338d704e348b022fd4681d2d8346771469f69a35611dc0a409ac1fd"
+              "id": 150541402725,
+              "name": "quality",
+              "status": "completed",
+              "conclusion": "success",
+              "completedSteps": 49,
+              "totalSteps": 49
             },
             {
-              "path": "phase30-interrupted-native-mutation-restoration.json",
-              "sha256": "82c381bc6e6165e73554ec2173c96451d405e5c517b962d0b69df90778521dc3"
-            },
-            {
-              "path": "phase30-interrupted-native-full-suite.log",
-              "sha256": "73f8b395dc729c809a68795c6cbf426e7a39a08be7a55552721627567054909c"
+              "id": 150547014581,
+              "name": "production",
+              "status": "completed",
+              "conclusion": "skipped"
             }
           ]
         },
-        "cleanup": {
-          "observedAt": "2026-12-11T13:25:52.044Z",
-          "preDeletionWorktreeClean": true,
-          "reviewedHeadAncestorOfMerge": true,
-          "uniqueUnmergedCommits": 0,
-          "remoteDeletionExpectedHeadLease": "573f962963e3a941b04b33e342b351172cec4a85",
-          "remoteBranchDeleted": true,
-          "localBranchDeleted": true,
-          "worktreeRemoved": true,
-          "isolatedDependencyJunctionRemovedWithoutFollowing": true,
-          "primaryDependencySentinelUnchanged": true,
-          "primaryDependencySentinelSha256": "9332e97c30d3e53ed54910b89207ed657fb444066484df6e5b6965bf130865e9",
-          "staleTrackingRefsPruned": true,
-          "deferredSqlWorktreePreserved": true,
-          "deferredFilesByteEqual": true,
-          "resolvedWorktreeTarget": "D:\\Work\\CongDongNgonNgu\\phase30-interrupted-source",
-          "ignoredGeneratedOnly": [
-            "dist/",
-            "node_modules/",
-            "tsconfig.build.tsbuildinfo"
-          ]
-        },
-        "finalVerification": {
-          "primaryBranch": "dev",
-          "primaryHead": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-          "primaryTree": "8df29dffa78635b6490f896b14a8129a51c0dd7c",
-          "originDev": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-          "main": "feae4e2c186795f1b1a4034e84f3fccd86330906",
-          "originMain": "feae4e2c186795f1b1a4034e84f3fccd86330906",
-          "primaryStatus": "",
-          "deferredHead": "482d66536877b595946d6a7ca874d51576e5759d",
-          "deferredStatus": "M src/attachments/test-admission/controlled-text-finalize.spec.ts\n M src/attachments/test-admission/controlled-text-finalize.ts\n M test/phase30/attachment-controlled-text-finalize.sql-spec.ts\n?? docs/handoffs/phase30-transaction-setup-batch.md",
-          "worktreePathExists": false,
-          "primaryDependenciesPresent": true,
-          "repositoryDefaultBranch": "main",
-          "defaultMainUnchanged": true,
-          "deferredFileSha256": {
-            "src/attachments/test-admission/controlled-text-finalize.spec.ts": "410250c1fadcebad5aa5917bb29a2d59f8ee84bc2235ed6d02cd36e6e9051c71",
-            "src/attachments/test-admission/controlled-text-finalize.ts": "f98de6f6fe9db6d95406142bd6855fcc4a4e19a37d950fa34f37b0271ce46e77",
-            "test/phase30/attachment-controlled-text-finalize.sql-spec.ts": "3b52b56d0c307910c382a8d32d83fe6ed830be8bf140cf2a68b56016500478e6",
-            "docs/handoffs/phase30-transaction-setup-batch.md": "4f2dceabd00df828b239583920b31a6c7bf76bbee675c31ae235cf582180bd28"
-          }
-        },
-        "ordinaryTestObservation": {
-          "scope": "ROOT_OWNED_ORDINARY_FOUR_FALSE_ONLY_NO_DIAGNOSTIC_ACTIVATION_OR_PHASE_ACCEPTANCE",
-          "artifacts": [
+        "postMergeReproduction": {
+          "runId": 48945856332,
+          "conclusion": "success",
+          "jobs": [
             {
-              "path": "phase30-source193-ordinary-build.json",
-              "sha256": "177fbaa2fb590044cf3b9e990baf9f32976e7051763bb80efba8a0ed5fa061d2"
+              "id": 150541402047,
+              "steps": 12
             },
             {
-              "path": "phase30-source193-ordinary-live.json",
-              "sha256": "5046c8e961ea1e4a654ca4b68ceeac4a543b88b9a0c66f57b116fe013026fa44"
+              "id": 150541402277,
+              "steps": 12
             }
           ]
         },
-        "scope": "Narrow original-authority diagnostic interrupted TEXT single-attempt intake admission, conservative full-byte charges and prelisted cleanup. Full-body substitution is denied after original spool/hash and before source claim or provider publication. Local native HTTP/SQL proof only; original request/socket and eventual intake closure are verified, not deferred-close ordering. No resource caps, 15-second VIDEO deadline, Free tier, ordinary production behavior or Phase30 lifecycle acceptance changed. Git lifecycle and exact temporary cleanup complete; production main unchanged. Separate root-owned ordinary TEST observations do not grant UAT acceptance."
+        "localVerification": "phase30-controlled-delete-source-verification.json",
+        "cleanupReceipt": "phase30-source194-cleanup.json",
+        "primaryDev": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+        "productionMainUnchanged": "feae4e2c186795f1b1a4034e84f3fccd86330906",
+        "renderNewSourceDeployed": false,
+        "actualRenderRetest": "NOT_RUN",
+        "phase30Acceptance": false,
+        "observedAt": "2026-12-12T07:36:25.355Z"
       }
     },
-    "previousSource192BackendReference": "previousSource192Backend",
-    "productionMainUnchanged": "feae4e2c186795f1b1a4034e84f3fccd86330906"
+    "source194PrCi": {
+      "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/phase30-source194-pr-ci-proof.json",
+      "bytes": 1203,
+      "sha256": "35ce8997664226528a6485c81e4d9896369a247b2bfec5aea8d524050804b66a",
+      "receipt": {
+        "kind": "SOURCE194_PR_CI_VERIFIED",
+        "pr": 194,
+        "head": "62e831985fee7c0956662af6e08a343764393174",
+        "tree": "77c8cbf30a981490833f820a6038af6533b32724",
+        "ciRun": 48943994184,
+        "quality": {
+          "job": 150535384519,
+          "conclusion": "success",
+          "steps": 49
+        },
+        "smoke": {
+          "job": 150535384740,
+          "conclusion": "success",
+          "steps": 7
+        },
+        "production": {
+          "job": 150541006484,
+          "conclusion": "skipped"
+        },
+        "reproduction": {
+          "run": 48943994216,
+          "jobs": [
+            150535384389,
+            150535384678
+          ],
+          "stepsEach": 12,
+          "conclusion": "success"
+        },
+        "attachmentSql": {
+          "suites": 47,
+          "tests": 607,
+          "passed": 607,
+          "sourceUploadSuiteEvidence": {
+            "jobId": 150535384519,
+            "workflow": 48943994184,
+            "sourceHead": "62e831985fee7c0956662af6e08a343764393174",
+            "matches": [
+              "2026-12-12T07:05:34.8827716Z PASS test/phase30/attachment-controlled-source-upload-http.sql-spec.ts (74.889 s)"
+            ],
+            "logBytes": 566884
+          }
+        },
+        "merge": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+        "postMergeCI": "PENDING",
+        "renderDeployment": "NOT_RUN",
+        "phase30Acceptance": false,
+        "observedAt": "2026-12-12T07:30:23Z"
+      }
+    },
+    "source194LocalVerification": {
+      "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/phase30-controlled-delete-source-verification.json",
+      "bytes": 8519,
+      "sha256": "00842dee2c4ac79ef8afd7dd8dc20dbe78f40e84cee2449579b668b6259feb20",
+      "receipt": {
+        "kind": "CONTROLLED_DELETE_SOURCE_LOCAL_VERIFICATION",
+        "sourceHead": "62e831985fee7c0956662af6e08a343764393174",
+        "sourceTree": "77c8cbf30a981490833f820a6038af6533b32724",
+        "sourceBase": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+        "pullRequest": 194,
+        "pullRequestStatus": "OPEN_REQUIRED_CI_PENDING",
+        "unit": {
+          "suites": 9,
+          "tests": 140,
+          "passed": 140,
+          "status": "PASS",
+          "seconds": 13.603
+        },
+        "typecheck": "PASS",
+        "nestBuild": "PASS",
+        "nativeSql": {
+          "target": "EXACT_APPROVED_TEST_OWNED_RANDOM_SCHEMAS",
+          "provider": "DOUBLE_NO_REAL_R2",
+          "initialFullSuite": {
+            "passedLegacy": 20,
+            "failedNew": 7,
+            "total": 27,
+            "status": "FAILED_NEW_FIXTURE_DECLARED_PARENT_NOT_RELAXED"
+          },
+          "focusedNewCases": {
+            "passed": 7,
+            "total": 27,
+            "skippedUnrelated": 20,
+            "status": "PASS"
+          },
+          "inflightPutDelete": {
+            "passed": 1,
+            "total": 28,
+            "skippedUnrelated": 27,
+            "status": "PASS_ORIGINAL_PUT_SETTLEMENT_BEFORE_CLEANUP"
+          },
+          "postMutationRestored": {
+            "passed": 1,
+            "total": 28,
+            "skippedUnrelated": 27,
+            "status": "PASS_REAL_CANONICAL_SESSION_REVOKE_WHILE_ATTACHMENT_LOCK_HELD"
+          },
+          "completeCurrent28CaseSuite": "NOT_REPEATED_LOCALLY_REQUIRED_CI_PENDING"
+        },
+        "proofScopes": {
+          "native": "ORIGINAL_BOOT_AUTHORITY_NATIVE_HTTP_AND_REAL_POSTGRES_WITH_TEST_NEST_APPLICATION",
+          "fixedBuilder": "ORIGINAL_PRIVATE_APPLICATION_BUILDER_NATIVE_HTTP_WITH_MODELED_SQL_IDENTITY_AND_CONTEXT",
+          "actualRenderRetest": "NOT_RUN"
+        },
+        "precommitMutation": {
+          "kind": "DELETE_PRECOMMIT_GUARD_ONLY_MUTATION",
+          "test": "canonical session revoked while waiting on attachment lock",
+          "actualMutantExitCode": 1,
+          "expectedRed": true,
+          "originalSha256": "7c238e6c819bbc83a32a70bd2fc413436b6b46cf7c79c05664a042d4a1d308e9",
+          "mutantSha256": "2f0d55e068af516dcb5fbee6c119648e218dac4b88d03e56e6612486a4094fdd",
+          "restoredSha256": "7c238e6c819bbc83a32a70bd2fc413436b6b46cf7c79c05664a042d4a1d308e9",
+          "exactOriginalBytesRestored": true,
+          "primaryBackendTouched": false,
+          "observedAt": "2026-12-12T06:49:05.219Z"
+        },
+        "builderMutation": {
+          "kind": "DIAGNOSTIC_DELETE_STUB_ONLY_MUTATION",
+          "exitCode": 1,
+          "expectedRed": true,
+          "exactOriginalBytesRestored": true,
+          "originalSha256": "caca3094ef10230173acf64794287eefe28106f803f3efa2127881ea14ba8bdc",
+          "restoredSha256": "caca3094ef10230173acf64794287eefe28106f803f3efa2127881ea14ba8bdc",
+          "observedAt": "2026-12-12T06:52:03.558Z"
+        },
+        "sourceFiles": [
+          {
+            "file": "src/attachments/http/attachment-request-policy.port.ts",
+            "gitBlobSha256": "d946ae5b35852b2967338301fc3e499cfaa8f0828b0fcd3c888579d8aca3142d",
+            "worktreeRawSha256": "c03f5be068a71d7cd93639f7cb779662fa3b52b9b4650d4f73591b9634eedde4"
+          },
+          {
+            "file": "src/attachments/http/attachment.controller.ts",
+            "gitBlobSha256": "2302272fabe1a42598c6f67753017404b1f26f5ccd5494e227101ed44c1d71ec",
+            "worktreeRawSha256": "397f52a7b7deaeda126847f25f9ed7974d3b01495fc21e648ee2b9328f549638"
+          },
+          {
+            "file": "src/attachments/lifecycle/attachment-lifecycle-ledger.ts",
+            "gitBlobSha256": "abb38949b2df84b8c88c8b04b9609d35c0f2f35b971985bdea4d7e9a5264771a",
+            "worktreeRawSha256": "abb38949b2df84b8c88c8b04b9609d35c0f2f35b971985bdea4d7e9a5264771a"
+          },
+          {
+            "file": "src/attachments/lifecycle/controlled-delete-lifecycle.spec.ts",
+            "gitBlobSha256": "e377386203ff3326863d5a970d7adf238245620360dba5726ffc75d765ebce1d",
+            "worktreeRawSha256": "e377386203ff3326863d5a970d7adf238245620360dba5726ffc75d765ebce1d"
+          },
+          {
+            "file": "src/attachments/service/attachment-read-service.ts",
+            "gitBlobSha256": "f2e79edca0b096ec3831c2c587424d0fad7ddbaff5354302d6adef732f3c4ef2",
+            "worktreeRawSha256": "f2e79edca0b096ec3831c2c587424d0fad7ddbaff5354302d6adef732f3c4ef2"
+          },
+          {
+            "file": "src/attachments/test-admission/controlled-attachment-reads.ts",
+            "gitBlobSha256": "7c238e6c819bbc83a32a70bd2fc413436b6b46cf7c79c05664a042d4a1d308e9",
+            "worktreeRawSha256": "7c238e6c819bbc83a32a70bd2fc413436b6b46cf7c79c05664a042d4a1d308e9"
+          },
+          {
+            "file": "src/attachments/test-admission/controlled-delete.spec.ts",
+            "gitBlobSha256": "ce46c10c2681452feec621d79d5ba2a7b08a8f0045fe3612366af360146a0867",
+            "worktreeRawSha256": "ce46c10c2681452feec621d79d5ba2a7b08a8f0045fe3612366af360146a0867"
+          },
+          {
+            "file": "src/attachments/test-admission/diagnostic-http-promotion.spec.ts",
+            "gitBlobSha256": "bf40477adef20d8841b30174e1fc136be55c368573e624cac71e49f3cc36269b",
+            "worktreeRawSha256": "bf40477adef20d8841b30174e1fc136be55c368573e624cac71e49f3cc36269b"
+          },
+          {
+            "file": "src/attachments/test-admission/diagnostic-http-runtime.ts",
+            "gitBlobSha256": "caca3094ef10230173acf64794287eefe28106f803f3efa2127881ea14ba8bdc",
+            "worktreeRawSha256": "caca3094ef10230173acf64794287eefe28106f803f3efa2127881ea14ba8bdc"
+          },
+          {
+            "file": "src/attachments/test-admission/read-policy-binding.ts",
+            "gitBlobSha256": "ab051eeb913e6ea24fdf8d1244354c78304cd41588e9aa95642f292c18371f1f",
+            "worktreeRawSha256": "893eddbc3d4ebffe09645e329b771d559288c9ab20ae1333462413051be381b1"
+          },
+          {
+            "file": "test/phase30/attachment-controlled-source-upload-http.sql-spec.ts",
+            "gitBlobSha256": "fbfc9d2ed5a2dfdfadc56283c969154935d2d709c1ae4707fe5278b1f394be88",
+            "worktreeRawSha256": "fbfc9d2ed5a2dfdfadc56283c969154935d2d709c1ae4707fe5278b1f394be88"
+          }
+        ],
+        "artifacts": [
+          {
+            "file": "phase30-controlled-delete-native-green.log",
+            "bytes": 11097,
+            "sha256": "8bf2df79ef3b9c6a58a2e7827810439a3b4f7a40ec7e7864dab3de87c4f775b4"
+          },
+          {
+            "file": "phase30-controlled-delete-diagnostic-debug.log",
+            "bytes": 3022,
+            "sha256": "b0871d1409f838b36391792452e891869b5599c27008b9ff3271c8162796c22c"
+          },
+          {
+            "file": "phase30-controlled-delete-delete-cases-green.log",
+            "bytes": 896,
+            "sha256": "f552b61e14a7431643d63a3b4fb9e739e67300e035a5bff557e35e9b699e7752"
+          },
+          {
+            "file": "phase30-controlled-delete-missing-draft-green.log",
+            "bytes": 893,
+            "sha256": "5013e7e618deee1478ff6ef5e6051973032eeda70c263d2a6a532718638dc4f9"
+          },
+          {
+            "file": "phase30-controlled-delete-delete-cases-final.log",
+            "bytes": 392,
+            "sha256": "277cf56c1c060e1cf29a77b8f9903c1f41e10a74cc608444d7fd0a63a65f0e9e"
+          },
+          {
+            "file": "phase30-controlled-delete-provider-race-green.log",
+            "bytes": 919,
+            "sha256": "290b46697726b4c9c670151bfa5f8c8cad398652a47fc3246f248ed1868ba0d4"
+          },
+          {
+            "file": "phase30-controlled-delete-provider-race-debug.log",
+            "bytes": 1068,
+            "sha256": "a642ab6b194e667b94fc1051cd10cc64fb06ee0a18d4537312702ae8caf0e753"
+          },
+          {
+            "file": "phase30-controlled-delete-provider-race-final.log",
+            "bytes": 408,
+            "sha256": "da24894b5a89f7007747feee856c8d39fcca6ce5203f045bd3660dfb016cb5e8"
+          },
+          {
+            "file": "phase30-controlled-delete-mutation-red.log",
+            "bytes": 2272,
+            "sha256": "3a22c694258f8fa0342c0d17fa98d70d25cfdd3742d1a1f01160b4c111fe58f3"
+          },
+          {
+            "file": "phase30-controlled-delete-mutation-restoration.json",
+            "bytes": 555,
+            "sha256": "ceba4804b61d03812e62c5073b0db442801b43e34a3c53c4b39ace6051cdc21a"
+          },
+          {
+            "file": "phase30-controlled-delete-restored-green.log",
+            "bytes": 393,
+            "sha256": "299b8c3135cdbe70945a269456f7342f81957e6b5f109a0d75a27e30538d5185"
+          },
+          {
+            "file": "phase30-controlled-delete-builder-mutation-red.log",
+            "bytes": 792,
+            "sha256": "19dd961843ea3264960f8d71866c7c727df358d6c94a3cb66f2513aa5f9c9c94"
+          },
+          {
+            "file": "phase30-controlled-delete-builder-mutation-restoration.json",
+            "bytes": 351,
+            "sha256": "bfc92750681c72a77659ec6f4285624326efe5f2d0a68554668958639ea45022"
+          },
+          {
+            "file": "phase30-controlled-delete-typecheck.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "file": "phase30-controlled-delete-build.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "productionMain": "feae4e2c186795f1b1a4034e84f3fccd86330906",
+        "runtimeChanges": false,
+        "publicCapabilitiesEnabled": false,
+        "phase30Acceptance": false,
+        "observedAt": "2026-12-12T06:56:01.932Z"
+      }
+    },
+    "source194Cleanup": {
+      "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/phase30-source194-cleanup.json",
+      "bytes": 766,
+      "sha256": "d4ee9804c32199a561cf49d37fe48531133491ffda439a8a7a673ad7a2fb7812",
+      "receipt": {
+        "kind": "SOURCE194_TEMPORARY_BRANCH_CLEANUP",
+        "remoteBranchDeleted": true,
+        "localBranchDeleted": true,
+        "worktreeRemoved": true,
+        "dependencyJunctionRemovedWithoutFollowing": true,
+        "generatedOnlyRemoved": [
+          "dist",
+          "tsconfig.build.tsbuildinfo"
+        ],
+        "expectedRemoteHeadLease": "62e831985fee7c0956662af6e08a343764393174",
+        "mergedInto": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+        "reviewedTree": "77c8cbf30a981490833f820a6038af6533b32724",
+        "uniqueUnmergedCommits": 0,
+        "verifiedAbsoluteWorktree": "D:\\Work\\CongDongNgonNgu\\CongDongNgonNgu-Back-End-delete-fix",
+        "preRemovalNoUntrackedOrIgnoredFiles": true,
+        "primaryDevClean": true,
+        "productionMainUnchanged": true,
+        "refsPruned": true,
+        "observedAt": "2026-12-12T07:35:54.297Z"
+      }
+    },
+    "previousBackendReference": "previousRun66Backend",
+    "productionMainUnchanged": "feae4e2c186795f1b1a4034e84f3fccd86330906",
+    "phase30Acceptance": false
   },
   "render": {
     "classification": "EXISTING_TEST_ONLY",
     "service": "srv-dahnerh594qs73fp3420",
     "branch": "dev",
-    "source": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-    "deployment": "dep-dcecpg2fngtc73cldcbg",
-    "status": "LIVE_ORDINARY_SOURCE193_AFTER_FAILED_RUN65",
+    "source": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+    "deployment": "dep-dcefs659el5s73ajqqrg",
+    "status": "LIVE_ORDINARY_SOURCE194_AFTER_FAILED_RUN66",
     "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
-    "buildSourcePin": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+    "buildSourcePin": "7b30b96c73bb9aba3363592216af7ddb933ee150",
     "autoDeploy": false,
     "restoreHealth": {
       "status": 200,
       "environment": "test",
       "ok": true,
-      "cacheControl": null,
-      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
-      "frame": "DENY",
-      "nosniff": "nosniff",
-      "observedAt": "2026-12-12T04:28:12.401Z"
+      "observedAt": "2026-12-12T07:57:41.440Z"
     },
     "storageProvider": "r2",
     "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
     "activeDiagnosticRun": false,
-    "processorResourcesSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+    "processorResourcesSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
     "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs \"$RENDER_GIT_COMMIT\"",
-    "observedAt": "2026-12-12T04:28:12.402Z",
-    "observationScope": "AS_OF_RUN65_RESTORATION_NO_LATER_SOURCE_OR_RUNTIME_ASSERTION"
+    "observedAt": "2026-12-12T07:58:07.109Z",
+    "observationScope": "AS_OF_RUN66_RESTORATION_NOT_MEDIA_ACCEPTANCE"
   },
   "browser": {
     "health": "EARLIER_REAL_BROWSER_TEST_JSON_PASS_LATEST_RESTORE_HTTP_ONLY",
@@ -51191,6 +51326,1717 @@
           "failure": null
         }
       }
+    },
+    {
+      "ordinal": 66,
+      "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+      "source": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+      "deployment": "dep-dceflud9el5s73aj739g",
+      "processorResourcesSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
+      "manifestSha256": "45ded245d3d0519351a7fa71f590bea63ce639bb63a2af74560c3793298ea520",
+      "sessionId": "b64d5489-cf45-4d96-adfb-4286b2db9df2",
+      "notBefore": "2026-12-12T07:41:05.477Z",
+      "expiresAt": "2026-12-12T07:50:55.000Z",
+      "status": "FAIL_REMEDIATE_AND_RETEST",
+      "inputs": {
+        "label": "UAT Media",
+        "validationCase": "NATIVE_PREFIX_CANCEL_DELETE_RECOVERY_V2",
+        "approvedActorId": "a2addeae-8e0c-4880-828f-0978e3476ba3",
+        "diagnosticApiCpuCapture": false,
+        "fixtures": [
+          {
+            "id": "NATIVE_PREFIX_CANCEL_DELETE_RECOVERY_V2",
+            "kind": "TEXT",
+            "file": "replay-64k.txt",
+            "mime": "text/plain",
+            "bytes": 65536,
+            "sha256": "bf718b6f653bebc184e1479f1935b8da974d701b893afcf49e701f3e2f9f9c5a"
+          }
+        ]
+      },
+      "http": [
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "cancel66-a-init",
+          "attempt": "cancel66-a-init-attempt",
+          "status": 503,
+          "state": null,
+          "errorCode": "ATTACHMENTS_UNAVAILABLE",
+          "durationMs": 377,
+          "observedAt": "2026-12-12T07:45:30.527Z"
+        }
+      ],
+      "driverFailure": {
+        "kind": "UAT_DRIVER_FAILED",
+        "code": "UAT_INTERRUPTED_SCOPE",
+        "observedAt": "2026-12-12T07:45:30.940Z"
+      },
+      "waiting": {
+        "schema": 1,
+        "waitingNonce": "c81331ff-99b3-4485-aab8-b706aee853fc",
+        "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+        "activationId": "2f80e8bd-c2e0-4f2b-8a36-1fb2d047c2a6",
+        "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+        "manifestSha256": "45ded245d3d0519351a7fa71f590bea63ce639bb63a2af74560c3793298ea520",
+        "service": "srv-dahnerh594qs73fp3420",
+        "branch": "dev",
+        "notBefore": "2026-12-12T07:41:05.477Z",
+        "expiresAt": "2026-12-12T07:50:55.000Z"
+      },
+      "boot": {
+        "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+        "activationId": "2f80e8bd-c2e0-4f2b-8a36-1fb2d047c2a6",
+        "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+        "manifestSha256": "45ded245d3d0519351a7fa71f590bea63ce639bb63a2af74560c3793298ea520",
+        "service": "srv-dahnerh594qs73fp3420",
+        "branch": "dev",
+        "deploymentId": "dep-dceflud9el5s73aj739g",
+        "bootId": "838d00a0-7c5e-4293-9eb8-b48fb98af3ce",
+        "notBefore": "2026-12-12T07:41:05.477Z",
+        "expiresAt": "2026-12-12T07:50:55.000Z"
+      },
+      "diagnosticBuild": {
+        "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/observed-build-log.json",
+        "bytes": 238,
+        "sha256": "894832aedb35f6d07b81bcd22b4c48d6cee7707f9bb8cb8565289c52789851c4",
+        "receipt": {
+          "kind": "DIAGNOSTIC_BUILD",
+          "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+          "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
+          "approval": "REQUIRES_INDEPENDENT_OPERATOR_APPROVAL"
+        }
+      },
+      "promotionObservation": {
+        "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/promotion-observation.json",
+        "bytes": 2994,
+        "sha256": "719dd2dc2db79bca83e68a8430d66f2db72476020d56094c9dc59217a832019a",
+        "receipt": {
+          "kind": "ACTUAL_RENDER_PROMOTION_OBSERVED_AFTER_FAILED_MATRIX",
+          "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+          "rawBrowserObservation": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Script ran on page and returned:\n```json\n[{\"preceding\":[\"{\\\"kind\\\":\\\"DIAGNOSTIC_BOOT_WAITING\\\",\\\"identity\\\":{\\\"runId\\\":\\\"10bb9749-3e10-4962-81c4-355e0e880147\\\",\\\"activationId\\\":\\\"2f80e8bd-c2e0-4f2b-8a36-1fb2d047c2a6\\\",\\\"sourceSha\\\":\\\"7b30b96c73bb9aba3363592216af7ddb933ee150\\\",\\\"manifestSha256\\\":\\\"45ded245d3d0519351a7fa71f590bea63ce639bb63a2af74560c3793298ea520\\\",\\\"service\\\":\\\"srv-dahnerh594qs73fp3420\\\",\\\"branch\\\":\\\"dev\\\",\\\"deploymentId\\\":\\\"dep-dceflud9el5s73aj739g\\\",\\\"bootId\\\":\\\"838d00a0-7c5e-4293-9eb8-b48fb98af3ce\\\",\\\"notBefore\\\":\\\"2026-12-12T07:41:05.477Z\\\",\\\"expiresAt\\\":\\\"2026-12-12T07:50:55.000Z\\\"}}\",\"02:45:27 PM\",\"[tv8dz]\"],\"line\":\"{\\\"kind\\\":\\\"DIAGNOSTIC_PROMOTION\\\",\\\"runId\\\":\\\"10bb9749-3e10-4962-81c4-355e0e880147\\\",\\\"stage\\\":\\\"CONFIGURED\\\",\\\"elapsedMs\\\":73}\"},{\"preceding\":[\"{\\\"kind\\\":\\\"DIAGNOSTIC_PROMOTION\\\",\\\"runId\\\":\\\"10bb9749-3e10-4962-81c4-355e0e880147\\\",\\\"stage\\\":\\\"CONFIGURED\\\",\\\"elapsedMs\\\":73}\",\"02:45:30 PM\",\"[tv8dz]\"],\"line\":\"{\\\"kind\\\":\\\"DIAGNOSTIC_PROMOTION\\\",\\\"runId\\\":\\\"10bb9749-3e10-4962-81c4-355e0e880147\\\",\\\"stage\\\":\\\"RESOURCES_READY\\\",\\\"elapsedMs\\\":2927}\"},{\"preceding\":[\"{\\\"kind\\\":\\\"DIAGNOSTIC_PROMOTION\\\",\\\"runId\\\":\\\"10bb9749-3e10-4962-81c4-355e0e880147\\\",\\\"stage\\\":\\\"RESOURCES_READY\\\",\\\"elapsedMs\\\":2927}\",\"02:45:31 PM\",\"[tv8dz]\"],\"line\":\"{\\\"kind\\\":\\\"DIAGNOSTIC_PROMOTION\\\",\\\"runId\\\":\\\"10bb9749-3e10-4962-81c4-355e0e880147\\\",\\\"stage\\\":\\\"APPLICATION_CREATED\\\",\\\"elapsedMs\\\":3222}\"},{\"preceding\":[\"{\\\"kind\\\":\\\"DIAGNOSTIC_PROMOTION\\\",\\\"runId\\\":\\\"10bb9749-3e10-4962-81c4-355e0e880147\\\",\\\"stage\\\":\\\"APPLICATION_CREATED\\\",\\\"elapsedMs\\\":3222}\",\"02:45:33 PM\",\"[tv8dz]\"],\"line\":\"{\\\"kind\\\":\\\"DIAGNOSTIC_PROMOTION\\\",\\\"runId\\\":\\\"10bb9749-3e10-4962-81c4-355e0e880147\\\",\\\"stage\\\":\\\"APPLICATION_INITIALIZED\\\",\\\"elapsedMs\\\":5432}\"},{\"preceding\":[\"{\\\"kind\\\":\\\"DIAGNOSTIC_PROMOTION\\\",\\\"runId\\\":\\\"10bb9749-3e10-4962-81c4-355e0e880147\\\",\\\"stage\\\":\\\"APPLICATION_INITIALIZED\\\",\\\"elapsedMs\\\":5432}\",\"02:45:33 PM\",\"[tv8dz]\"],\"line\":\"{\\\"kind\\\":\\\"DIAGNOSTIC_PROMOTION\\\",\\\"runId\\\":\\\"10bb9749-3e10-4962-81c4-355e0e880147\\\",\\\"stage\\\":\\\"HTTP_PUBLISHED\\\",\\\"elapsedMs\\\":5432}\"}]\n```"
+              }
+            ]
+          },
+          "clientResultObservedAt": "2026-12-12T07:45:30.527Z",
+          "httpPublishedUiTime": "02:45:33 PM GMT+7",
+          "preMatrixHttpPublishedObservation": false,
+          "allNineAttemptsStillAvailable": true,
+          "phase30Acceptance": false,
+          "observedAt": "2026-12-12T07:50:16.544Z"
+        }
+      },
+      "originalRuntimeClosed": {
+        "kind": "DIAGNOSTIC_RUNTIME_CLOSED",
+        "scope": "OWNED_DIAGNOSTIC_WAITING_CLOSED",
+        "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+        "waitingNonce": "c81331ff-99b3-4485-aab8-b706aee853fc",
+        "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+        "manifestSha256": "45ded245d3d0519351a7fa71f590bea63ce639bb63a2af74560c3793298ea520"
+      },
+      "preCloseReadback": {
+        "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/pre-close-readback.json",
+        "bytes": 682,
+        "sha256": "3ab19661931729400b6f2efae4d16d6f79f120612f0a0ecb4e3769ced0fb2e6f",
+        "receipt": {
+          "kind": "UAT_EXACT_RUN_READBACK",
+          "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+          "state": [
+            {
+              "run_state": "ACTIVE",
+              "expired": false,
+              "control_state": "CONSUMED",
+              "consumed_at": "2026-12-12T07:45:19.251Z"
+            }
+          ],
+          "owned": {
+            "attachments": 0,
+            "objects": 0,
+            "cleanup_jobs": 0
+          },
+          "sessions": [
+            {
+              "id": "b64d5489-cf45-4d96-adfb-4286b2db9df2",
+              "revoked": true,
+              "expired": false
+            }
+          ],
+          "attempts": [
+            {
+              "state": "AVAILABLE",
+              "count": 9
+            }
+          ],
+          "operations": [],
+          "attachmentStates": [],
+          "producerLeases": [],
+          "observedAt": "2026-12-12T07:46:37.235Z",
+          "pgState": "CLOSED"
+        }
+      },
+      "preRetirementReadback": {
+        "kind": "UAT_EXACT_RUN_READBACK",
+        "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+        "state": [
+          {
+            "run_state": "CLOSED",
+            "expired": true,
+            "control_state": "CONSUMED",
+            "consumed_at": "2026-12-12T07:45:19.251Z"
+          }
+        ],
+        "owned": {
+          "attachments": 0,
+          "objects": 0,
+          "cleanup_jobs": 0
+        },
+        "sessions": [
+          {
+            "id": "b64d5489-cf45-4d96-adfb-4286b2db9df2",
+            "revoked": true,
+            "expired": true
+          }
+        ],
+        "attempts": [
+          {
+            "state": "AVAILABLE",
+            "count": 9
+          }
+        ],
+        "operations": [],
+        "attachmentStates": [],
+        "producerLeases": [],
+        "observedAt": "2026-12-12T07:51:44.005Z",
+        "pgState": "CLOSED"
+      },
+      "finalRunReadback": {
+        "kind": "UAT_EXACT_RUN_READBACK",
+        "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+        "state": [
+          {
+            "run_state": "CLOSED",
+            "expired": true,
+            "control_state": "CONSUMED",
+            "consumed_at": "2026-12-12T07:45:19.251Z"
+          }
+        ],
+        "owned": {
+          "attachments": 0,
+          "objects": 0,
+          "cleanup_jobs": 0
+        },
+        "sessions": [
+          {
+            "id": "b64d5489-cf45-4d96-adfb-4286b2db9df2",
+            "revoked": true,
+            "expired": true
+          }
+        ],
+        "attempts": [
+          {
+            "state": "AVAILABLE",
+            "count": 9
+          }
+        ],
+        "operations": [],
+        "attachmentStates": [],
+        "producerLeases": [],
+        "observedAt": "2026-12-12T07:55:21.830Z",
+        "pgState": "CLOSED"
+      },
+      "nativeExitReceipt": {
+        "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/native-exit-observation.json",
+        "bytes": 337,
+        "sha256": "d24fb8161c68d9f7200a293071e06a6fadd1f1e575b8469b21438091613b0ae9",
+        "receipt": {
+          "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+          "originalHandle": 79091,
+          "actualExitCode": 1,
+          "driverFailure": "UAT_INTERRUPTED_SCOPE",
+          "matrixSentCount": 1,
+          "successRevokeAndPgClosedMarker": false,
+          "postExitReadbackSessionRevoked": true,
+          "postExitReadbackPgClosed": true,
+          "observedAt": "2026-12-12T07:50:16.545Z"
+        }
+      },
+      "healthObservation": {
+        "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/overlap-health-observation.json",
+        "bytes": 21183,
+        "sha256": "0acd33b504bcde32d6275e556d354bd2678fc62823f513ea1debcdae36acfc21",
+        "receipt": {
+          "kind": "SERIAL_HEALTH_DURING_CANCEL_DELETE_RECOVERY",
+          "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+          "beganAt": "2026-12-12T07:45:34.780Z",
+          "finishedAt": "2026-12-12T07:46:15.601Z",
+          "samples": [
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:35.108Z",
+              "durationMs": 326
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:35.738Z",
+              "durationMs": 125
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:36.364Z",
+              "durationMs": 124
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:36.985Z",
+              "durationMs": 114
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:37.688Z",
+              "durationMs": 191
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:38.322Z",
+              "durationMs": 120
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:38.957Z",
+              "durationMs": 128
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:39.596Z",
+              "durationMs": 125
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:40.210Z",
+              "durationMs": 113
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:40.821Z",
+              "durationMs": 109
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:41.438Z",
+              "durationMs": 117
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:42.070Z",
+              "durationMs": 127
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:42.960Z",
+              "durationMs": 375
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:43.579Z",
+              "durationMs": 115
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:44.203Z",
+              "durationMs": 113
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:44.817Z",
+              "durationMs": 104
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:45.438Z",
+              "durationMs": 114
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:46.091Z",
+              "durationMs": 140
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:46.709Z",
+              "durationMs": 113
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:47.341Z",
+              "durationMs": 118
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:47.974Z",
+              "durationMs": 122
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:48.606Z",
+              "durationMs": 130
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:49.228Z",
+              "durationMs": 109
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:49.852Z",
+              "durationMs": 120
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:50.466Z",
+              "durationMs": 109
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:51.670Z",
+              "durationMs": 696
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:52.274Z",
+              "durationMs": 96
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:52.880Z",
+              "durationMs": 106
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:53.750Z",
+              "durationMs": 364
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:54.362Z",
+              "durationMs": 112
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:54.973Z",
+              "durationMs": 111
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:55.587Z",
+              "durationMs": 113
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:56.211Z",
+              "durationMs": 111
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:56.832Z",
+              "durationMs": 115
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:57.726Z",
+              "durationMs": 383
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:58.344Z",
+              "durationMs": 109
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:58.954Z",
+              "durationMs": 95
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:45:59.570Z",
+              "durationMs": 113
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:00.201Z",
+              "durationMs": 118
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:01.073Z",
+              "durationMs": 362
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:01.697Z",
+              "durationMs": 119
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:02.311Z",
+              "durationMs": 107
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:02.936Z",
+              "durationMs": 121
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:03.834Z",
+              "durationMs": 390
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:04.721Z",
+              "durationMs": 385
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:05.322Z",
+              "durationMs": 94
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:06.209Z",
+              "durationMs": 373
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:06.824Z",
+              "durationMs": 112
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:07.715Z",
+              "durationMs": 378
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:08.334Z",
+              "durationMs": 106
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:08.956Z",
+              "durationMs": 120
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:09.575Z",
+              "durationMs": 114
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:10.198Z",
+              "durationMs": 112
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:10.808Z",
+              "durationMs": 109
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:11.681Z",
+              "durationMs": 370
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:12.297Z",
+              "durationMs": 104
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:13.489Z",
+              "durationMs": 682
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:14.108Z",
+              "durationMs": 109
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:14.728Z",
+              "durationMs": 113
+            },
+            {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "cacheControl": null,
+              "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+              "frame": "DENY",
+              "nosniff": "nosniff",
+              "observedAt": "2026-12-12T07:46:15.600Z",
+              "durationMs": 372
+            }
+          ],
+          "maxDurationMs": 696,
+          "all200": true,
+          "betweenSamplesMs": 500,
+          "scope": "HTTP_HEALTH_ONLY_NO_RSS_HEADROOM_OR_CAUSAL_PROOF",
+          "failure": null
+        }
+      },
+      "nativeExitObservation": {
+        "driverOriginalSession": 79091,
+        "driverActualExitCode": 1,
+        "healthOriginalSession": 5035,
+        "healthActualExitCode": 0,
+        "source": "ROOT_ACTUAL_ORIGINAL_NATIVE_TOOL_RESULTS"
+      },
+      "matrix": {
+        "plannedOperations": 9,
+        "httpResults": 1,
+        "initiate": "FAILED_HTTP503_ATTACHMENTS_UNAVAILABLE_BEFORE_HTTP_PUBLISHED",
+        "partialUpload": "NOT_RUN",
+        "ownerDelete": "NOT_RUN",
+        "laterBRecovery": "NOT_RUN",
+        "providerCompanion": "NOT_RUN",
+        "allNineAttemptsAvailable": true,
+        "completed": false
+      },
+      "scope": "OPERATOR_DISPATCH_BEFORE_APPLICATION_PUBLICATION_NO_MEDIA_ADMISSION_OR_RECOVERY_ACCEPTANCE",
+      "cleanup": {
+        "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/cleanup-receipt.json",
+        "bytes": 307,
+        "sha256": "3185ec4d6a97a90c1a9705c2cf83e53acb091a20eeed87e031816c23f10129af",
+        "receipt": {
+          "kind": "UAT_EXACT_OWNED_CLEANUP",
+          "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+          "scope": "LITERAL_OWNED_FIXTURES_ONLY",
+          "retained": [],
+          "exactAbsent": 4,
+          "unresolvedJobs": 0,
+          "globalScan": false,
+          "productRetention": "UNCHANGED_NOT_PURGED",
+          "observedAt": "2026-12-12T07:55:11.270Z"
+        }
+      },
+      "summary": {
+        "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/attempt-summary.json",
+        "bytes": 1769,
+        "sha256": "238ddb241305a1cdb7995ea9fc173c647c29d48df2215c61d3caf5c8fbe70dad",
+        "receipt": {
+          "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+          "status": "FAIL_REMEDIATE_AND_RETEST",
+          "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+          "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
+          "matrixSentCount": 1,
+          "httpResults": 1,
+          "firstOperation": "cancel66-a-init",
+          "firstStatus": 503,
+          "errorCode": "ATTACHMENTS_UNAVAILABLE",
+          "cause": "OPERATOR_DISPATCH_BEFORE_HTTP_PUBLISHED",
+          "preMatrixHttpPublishedObservation": false,
+          "firstHttpResultAt": "2026-12-12T07:45:30.527Z",
+          "httpPublishedUiTime": "02:45:33 PM GMT+7",
+          "partialUpload": "NOT_RUN",
+          "ownerDelete": "NOT_RUN",
+          "recoveryB": "NOT_RUN",
+          "providerCompanion": "NOT_RUN",
+          "attemptsAvailable": 9,
+          "allOwnedCountsZero": true,
+          "sessionRevokedAndExpired": true,
+          "pgClosed": true,
+          "exactPlannedObjectsAbsent": 4,
+          "unresolvedCleanupJobs": 0,
+          "ordinaryRestoration": {
+            "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+            "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+            "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
+            "deploymentId": "dep-dcefs659el5s73ajqqrg",
+            "status": "Deploy succeeded|Live",
+            "duration": "1m 12s",
+            "ordinaryCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+            "allFourFlagsFalse": true,
+            "plan": "Free",
+            "health": {
+              "status": 200,
+              "environment": "test",
+              "ok": true,
+              "observedAt": "2026-12-12T07:57:41.440Z"
+            },
+            "phase30Acceptance": false,
+            "observedAt": "2026-12-12T07:58:07.109Z"
+          },
+          "phase30Acceptance": false,
+          "nextPrerequisite": "FRESH_RUN_REQUIRE_ACTUAL_HTTP_PUBLISHED_BEFORE_MATRIX"
+        }
+      },
+      "restoration": {
+        "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/restoration-observation.json",
+        "bytes": 716,
+        "sha256": "0ed3a108eaa2505777d939f5ee634447979bb9d9b28d05f9374f0d63e7d10cd1",
+        "receipt": {
+          "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+          "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+          "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
+          "deploymentId": "dep-dcefs659el5s73ajqqrg",
+          "status": "Deploy succeeded|Live",
+          "duration": "1m 12s",
+          "ordinaryCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+          "allFourFlagsFalse": true,
+          "plan": "Free",
+          "health": {
+            "status": 200,
+            "environment": "test",
+            "ok": true,
+            "observedAt": "2026-12-12T07:57:41.440Z"
+          },
+          "phase30Acceptance": false,
+          "observedAt": "2026-12-12T07:58:07.109Z"
+        }
+      },
+      "restorationBuild": {
+        "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/restoration-build-observation.json",
+        "bytes": 552,
+        "sha256": "9334529bec976f5cdd87fb8e73b1a21be0523496f890ef7ac95f3688196d4491",
+        "receipt": {
+          "deploymentId": "dep-dcefs659el5s73ajqqrg",
+          "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+          "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
+          "live": true,
+          "actualBuildLog": {
+            "kind": "DIAGNOSTIC_BUILD",
+            "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+            "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
+            "approval": "REQUIRES_INDEPENDENT_OPERATOR_APPROVAL"
+          },
+          "actualOrdinaryStartObserved": true,
+          "phase30Acceptance": false
+        }
+      },
+      "health": {
+        "samples": 60,
+        "all200": true,
+        "maxDurationMs": 696,
+        "scope": "HTTP_HEALTH_ONLY_NOT_APPLICATION_READINESS_OR_RSS_HEADROOM"
+      },
+      "archive": {
+        "directory": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147",
+        "indexSha256": "7656980219ca47a173a844e208ef3b34bb92a2ce54db8c27081cd902a7b27ad1",
+        "files": [
+          {
+            "name": "archive-scope.json",
+            "bytes": 436,
+            "sha256": "c758a81358bf5e19e8cb97609ae00eca7c65e4c9d34c68bb3eafaed3fbeff508",
+            "scope": "ARCHIVAL_SCOPE_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "attempt-summary.json",
+            "bytes": 1769,
+            "sha256": "238ddb241305a1cdb7995ea9fc173c647c29d48df2215c61d3caf5c8fbe70dad",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "boot.json",
+            "bytes": 503,
+            "sha256": "db7c93397ca74f58d7b37a41d60825f1dd2256fe43c2a84af1989e61361e7bd3",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "cleanup-receipt.json",
+            "bytes": 307,
+            "sha256": "3185ec4d6a97a90c1a9705c2cf83e53acb091a20eeed87e031816c23f10129af",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "closed.json",
+            "bytes": 344,
+            "sha256": "8d44de065744377078b7fbf522d424be11c261ba6f2dfb59e8d66310640a948f",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "http-results.jsonl",
+            "bytes": 314,
+            "sha256": "740f49f6e3680f449c5c5861be393e5efce556afc864e33894741e834eaac5a5",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "inert-read-plan.json",
+            "bytes": 20473,
+            "sha256": "60a8ab0ce4cd1e4282a795ed9b073d5c163a740579d1d8bfaef103dd407ceaf7",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "inputs.json",
+            "bytes": 462,
+            "sha256": "e11a9b4f1654bcd255d73d7dac689e046a9d6b7cf07ca3efafba883433c97e77",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "live-manifest.json",
+            "bytes": 15675,
+            "sha256": "45ded245d3d0519351a7fa71f590bea63ce639bb63a2af74560c3793298ea520",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "native-exit-observation.json",
+            "bytes": 337,
+            "sha256": "d24fb8161c68d9f7200a293071e06a6fadd1f1e575b8469b21438091613b0ae9",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "observed-build-log.json",
+            "bytes": 238,
+            "sha256": "894832aedb35f6d07b81bcd22b4c48d6cee7707f9bb8cb8565289c52789851c4",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "observed-start-command.txt",
+            "bytes": 3857,
+            "sha256": "2556f2de330f6f6d2243ac60a662803b7c258b6388454cb9119c90ce37f80628",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "overlap-health-observation.json",
+            "bytes": 21183,
+            "sha256": "0acd33b504bcde32d6275e556d354bd2678fc62823f513ea1debcdae36acfc21",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "phase30-cancel66-adoption-backups/phase30-uat-driver.cjs",
+            "bytes": 21503,
+            "sha256": "e70d0185a1bbcbb05193547659d512b727b8875c3db789110c35c277a8514567",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-adoption-backups/phase30-uat-session.cjs",
+            "bytes": 13122,
+            "sha256": "72bfc7bf5f467db8c9595894c6c81c782cc928942f66f14fe7f1c1371315130f",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-adoption.json",
+            "bytes": 1055,
+            "sha256": "b18ffcb33eb303aa1a524f91f4dfb098bfc6daa91bd8a30ecb92271b91b0613d",
+            "scope": "SUPPORT_HISTORY_OR_ENGINE_SNAPSHOT_NOT_NEW_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-cancel66-driver.candidate.cjs",
+            "bytes": 21503,
+            "sha256": "c8a50c050cff489b331ce4d9e400381f42ffa2533b3c2ee112386ea2d746c7e7",
+            "scope": "CANDIDATE_OR_SIMULATED_TEST_NOT_ADDITIONAL_RUNTIME_PROOF"
+          },
+          {
+            "name": "phase30-cancel66-driver.node-spec.cjs",
+            "bytes": 9356,
+            "sha256": "ed9d339acf5426d7b46deb747c30b73dc99f46c2c17773acd7f1d60a34fe3142",
+            "scope": "CANDIDATE_OR_SIMULATED_TEST_NOT_ADDITIONAL_RUNTIME_PROOF"
+          },
+          {
+            "name": "phase30-cancel66-native-session.candidate.cjs",
+            "bytes": 13122,
+            "sha256": "7d753038bc6c7cd6e2e7b10faeef622526964cb708db734aaa106699ac6c92bb",
+            "scope": "CANDIDATE_OR_SIMULATED_TEST_NOT_ADDITIONAL_RUNTIME_PROOF"
+          },
+          {
+            "name": "phase30-cancel66-native-session.node-spec.cjs",
+            "bytes": 22958,
+            "sha256": "629dddeef9a355a6d3ccad42eec5e28b74e964cfb3222721f3c2ec09d4defb46",
+            "scope": "CANDIDATE_OR_SIMULATED_TEST_NOT_ADDITIONAL_RUNTIME_PROOF"
+          },
+          {
+            "name": "phase30-cancel66-overlap-health.cjs",
+            "bytes": 1329,
+            "sha256": "5b7d61f105a90924ac2d76c69fc632c3bcb097c988fda86a321a395f578f571f",
+            "scope": "SUPPORT_HISTORY_OR_ENGINE_SNAPSHOT_NOT_NEW_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-cancel66-provider-read.candidate.cjs",
+            "bytes": 13364,
+            "sha256": "aa89408442b59680061ac897253ced0396fae143f839a1743a6fea22c087ce4c",
+            "scope": "PROVIDER_CANDIDATE_OR_SIMULATED_TEST_ONLY_NOT_RUN_NO_PROVIDER_PROOF"
+          },
+          {
+            "name": "phase30-cancel66-provider-read.node-spec.cjs",
+            "bytes": 6590,
+            "sha256": "c043046f9f72cfc8dd792696b0bb2c5cf8303486fc8bb5ebecda4eccb29a7088",
+            "scope": "PROVIDER_CANDIDATE_OR_SIMULATED_TEST_ONLY_NOT_RUN_NO_PROVIDER_PROOF"
+          },
+          {
+            "name": "phase30-cancel66-provider-selector.candidate.cjs",
+            "bytes": 5347,
+            "sha256": "6ff3303d68daa18b49684b7c863f7f6d3df7c652747e624ec4fe72c28cab4eb7",
+            "scope": "PROVIDER_CANDIDATE_OR_SIMULATED_TEST_ONLY_NOT_RUN_NO_PROVIDER_PROOF"
+          },
+          {
+            "name": "phase30-cancel66-provider-selector.node-spec.cjs",
+            "bytes": 8189,
+            "sha256": "5e8462a6362eac045629bdef5564100876f707ded0e1e3ead480063a95c1a4ad",
+            "scope": "PROVIDER_CANDIDATE_OR_SIMULATED_TEST_ONLY_NOT_RUN_NO_PROVIDER_PROOF"
+          },
+          {
+            "name": "phase30-cancel66-source194-execution/cancel-operator.cjs",
+            "bytes": 12637,
+            "sha256": "e6a8eabb2bcb9fcd5c79d2037b5da0aa6287f97566b953e885af4c6a0bd027fb",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-source194-execution/operator.node-spec.cjs",
+            "bytes": 20371,
+            "sha256": "ee8dd9c04907823cedcd2c72fe71862b2864251343d8a0125b1dd613b0683981",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-source194-execution/plan.json",
+            "bytes": 23358,
+            "sha256": "8e2bbd95afcf0821269312d012f34d1bf93e110009d63764d5f1b45a239e5b65",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-source194-execution/replay-64k.txt",
+            "bytes": 65536,
+            "sha256": "bf718b6f653bebc184e1479f1935b8da974d701b893afcf49e701f3e2f9f9c5a",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-source194-inert/cancel-operator.cjs",
+            "bytes": 12383,
+            "sha256": "7e6ca561430272e342160796d668de469860b69a4007e1f94c2c65fdfec0cb89",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-source194-inert/composition-proof.json",
+            "bytes": 584,
+            "sha256": "95d024c91935b6ddccccd00915e03048afc07d40ef00c20dc53c42f959dbd758",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-source194-inert/fresh-mapping-proof.json",
+            "bytes": 2913,
+            "sha256": "2ca166b2ba5b53a75328d772b7ec0e322747d7cac49300a7cb9c31f8c93b941e",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-source194-inert/operator.node-spec.cjs",
+            "bytes": 20056,
+            "sha256": "fb52f0c9e570ac8d168f075c0132ccb12c0cbcd950aa99567b558af6afa1222a",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-source194-inert/plan.json",
+            "bytes": 23256,
+            "sha256": "b97f9e58d97d52257d0b30e9c7c275f10e74b7858b4dc8c7fad38bb8c7743c3e",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-source194-inert/replay-64k.txt",
+            "bytes": 65536,
+            "sha256": "bf718b6f653bebc184e1479f1935b8da974d701b893afcf49e701f3e2f9f9c5a",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-cancel66-source194-inert/verify-cold.cjs",
+            "bytes": 3293,
+            "sha256": "6ee9e3bbb7d796ace0a115d73b2865f1f479ff37340734bf4ffcdbad5f2e5d4a",
+            "scope": "PREPARATION_OR_EXECUTION_ARTIFACT_NO_NEW_RUNTIME_CLAIM"
+          },
+          {
+            "name": "phase30-controlled-delete-build.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-builder-mutation-red.log",
+            "bytes": 792,
+            "sha256": "19dd961843ea3264960f8d71866c7c727df358d6c94a3cb66f2513aa5f9c9c94",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-builder-mutation-restoration.json",
+            "bytes": 351,
+            "sha256": "bfc92750681c72a77659ec6f4285624326efe5f2d0a68554668958639ea45022",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-ci-checkpoint.json",
+            "bytes": 1911,
+            "sha256": "32962709fe7fff75f0f8000a58421ec7c271f81f13753b5eebea39b918be0a38",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-delete-cases-final.log",
+            "bytes": 392,
+            "sha256": "277cf56c1c060e1cf29a77b8f9903c1f41e10a74cc608444d7fd0a63a65f0e9e",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-delete-cases-green.log",
+            "bytes": 896,
+            "sha256": "f552b61e14a7431643d63a3b4fb9e739e67300e035a5bff557e35e9b699e7752",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-diagnostic-debug.log",
+            "bytes": 3022,
+            "sha256": "b0871d1409f838b36391792452e891869b5599c27008b9ff3271c8162796c22c",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-focused-sql.cjs",
+            "bytes": 2066,
+            "sha256": "e53f463ebf76673f2be2cbefb04deb461b927c2dcba15987477af9007c5f36f7",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-missing-draft-green.log",
+            "bytes": 893,
+            "sha256": "5013e7e618deee1478ff6ef5e6051973032eeda70c263d2a6a532718638dc4f9",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-mutation-red.log",
+            "bytes": 2272,
+            "sha256": "3a22c694258f8fa0342c0d17fa98d70d25cfdd3742d1a1f01160b4c111fe58f3",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-mutation-restoration.json",
+            "bytes": 555,
+            "sha256": "ceba4804b61d03812e62c5073b0db442801b43e34a3c53c4b39ace6051cdc21a",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-native-green.log",
+            "bytes": 11097,
+            "sha256": "8bf2df79ef3b9c6a58a2e7827810439a3b4f7a40ec7e7864dab3de87c4f775b4",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-provider-race-debug.log",
+            "bytes": 1068,
+            "sha256": "a642ab6b194e667b94fc1051cd10cc64fb06ee0a18d4537312702ae8caf0e753",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-provider-race-final.log",
+            "bytes": 408,
+            "sha256": "da24894b5a89f7007747feee856c8d39fcca6ce5203f045bd3660dfb016cb5e8",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-provider-race-green.log",
+            "bytes": 919,
+            "sha256": "290b46697726b4c9c670151bfa5f8c8cad398652a47fc3246f248ed1868ba0d4",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-restored-green.log",
+            "bytes": 393,
+            "sha256": "299b8c3135cdbe70945a269456f7342f81957e6b5f109a0d75a27e30538d5185",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-source-verification.json",
+            "bytes": 8519,
+            "sha256": "00842dee2c4ac79ef8afd7dd8dc20dbe78f40e84cee2449579b668b6259feb20",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-staged-review.diff",
+            "bytes": 52897,
+            "sha256": "6652944bddd34b58dd3a85a82abf01288c71218d62c3c3ec37d156835df1c506",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-controlled-delete-typecheck.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-interrupted-transport.cjs",
+            "bytes": 8808,
+            "sha256": "39fb793c09846ed873a1881628cee74f1bc46026ac6535b8abb509175fd40663",
+            "scope": "SUPPORT_HISTORY_OR_ENGINE_SNAPSHOT_NOT_NEW_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-interrupted-transport.node-spec.cjs",
+            "bytes": 9931,
+            "sha256": "82103e36e42cd9c92372f70f4dc9b00d8657ece169f8cfc898f39a9d82b08a1a",
+            "scope": "SUPPORT_HISTORY_OR_ENGINE_SNAPSHOT_NOT_NEW_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-native-https-health-path.json",
+            "bytes": 839,
+            "sha256": "87063f08b0489b2809214a023a6dc2651570d7b405aa68b2255777ea9ad5ec2a",
+            "scope": "SUPPORT_HISTORY_OR_ENGINE_SNAPSHOT_NOT_NEW_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-operator-clock.cjs",
+            "bytes": 2960,
+            "sha256": "2d983b4ad09e47285014cb9a030626798e57a531fc5e9a77da1f7c4dc3d24a87",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-operator-clock.node-spec.cjs",
+            "bytes": 2702,
+            "sha256": "908aae2cd1574afe5f0ffbdd44cef0a24266c8b9901406347a48611b0002f611",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-operator-readonly.cjs",
+            "bytes": 1988,
+            "sha256": "45bbd121824c2784b333825bc310d0b4a92f82f8cadcd5a3356ca6b01f055813",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-run65-workspace-lifecycle.json",
+            "bytes": 4545,
+            "sha256": "7188f3fb1f5e769c7b2113520b567b71c58318cffb9e2d22480ad581be540184",
+            "scope": "SUPPORT_HISTORY_OR_ENGINE_SNAPSHOT_NOT_NEW_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-source194-cleanup.json",
+            "bytes": 766,
+            "sha256": "d4ee9804c32199a561cf49d37fe48531133491ffda439a8a7a673ad7a2fb7812",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-source194-lifecycle.json",
+            "bytes": 1974,
+            "sha256": "1380494e948ae3c5b78d9ec1851f6d1c7f66ab07848b4b44e79415d11803e623",
+            "scope": "SUPPORT_HISTORY_OR_ENGINE_SNAPSHOT_NOT_NEW_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-source194-merge-checkpoint.json",
+            "bytes": 2240,
+            "sha256": "9c8307eaec48ea151f54ca467ccd1b7028a83a2dba861e58a1d917b161a5da35",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-source194-ordinary-build.json",
+            "bytes": 238,
+            "sha256": "894832aedb35f6d07b81bcd22b4c48d6cee7707f9bb8cb8565289c52789851c4",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-source194-ordinary-live.json",
+            "bytes": 851,
+            "sha256": "b1dc3befa442138f36d99933dead187904b0c6a301893283289bac636943ff6f",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-source194-pr-ci-proof.json",
+            "bytes": 1203,
+            "sha256": "35ce8997664226528a6485c81e4d9896369a247b2bfec5aea8d524050804b66a",
+            "scope": "SOURCE194_REMEDIATION_TEST_AND_GIT_EVIDENCE_NOT_RUNTIME_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-uat-body-limit.cjs",
+            "bytes": 5996,
+            "sha256": "8a5567679713b091e44225a37ee2429675b7f3974ea819261b175bf4bd5088e3",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-body-limit.test.cjs",
+            "bytes": 11082,
+            "sha256": "3f7f618ef733b121b2552df4f2466d2c01f0c82af5d27d538267708e4f2ca4fa",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-body-source190.test.cjs",
+            "bytes": 6902,
+            "sha256": "10a833836ec74d93dedeb8a07726d5e6d30f4c94ba1dcedcf2f5fd74a053e78d",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-cleanup.cjs",
+            "bytes": 3265,
+            "sha256": "00017bc40a1aa68f0f54540818c49752eb181152ee81dfeab6f75202dadd0d37",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-cleanup.test.cjs",
+            "bytes": 1681,
+            "sha256": "e82ff2c70908255319414fccedd9d9e5e6258e577b4cde309cc6a4cf25191f0a",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-command-verify.cjs",
+            "bytes": 6614,
+            "sha256": "11fdf89948c3086bb561a8694365602551419e8c9342750a994bb013988323e6",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-command-verify.test.cjs",
+            "bytes": 4290,
+            "sha256": "ab436bde5875addf378be6c2dd14e3926fa54df6f34c2473e05787f555ba96b8",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-control.cjs",
+            "bytes": 5973,
+            "sha256": "780268b3d9dc4a565bb68a07512b8094720dad37ea311432a19246cc1c507207",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-cpu-mode.test.cjs",
+            "bytes": 4406,
+            "sha256": "43bfbd60a2e6192d2406716d2e49220ce7c741e627350c8eb832e1877782e176",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-driver.cjs",
+            "bytes": 21503,
+            "sha256": "c8a50c050cff489b331ce4d9e400381f42ffa2533b3c2ee112386ea2d746c7e7",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-driver.test.cjs",
+            "bytes": 2406,
+            "sha256": "f3ccc1be225cd4bf884f47f84859736565d814c876aa59a63d328e20af82b415",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-header-limit.cjs",
+            "bytes": 4780,
+            "sha256": "4e87317a784613ce14ec4b3ead70473856a73a7e0c7b1bae3738c99cdf64fbfd",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-header-limit.test.cjs",
+            "bytes": 4580,
+            "sha256": "781e16c35e943d667c9778ecfa91ec742696ce6419c208e84d30c68b5a4cbfe1",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-header-transport.test.cjs",
+            "bytes": 5561,
+            "sha256": "83d18f72e9d48908b7cec6f15c103120ec1f8b34bf7a4309eea813ef78b07a65",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-health.cjs",
+            "bytes": 858,
+            "sha256": "88407ab6bdfff61074cf0a94e62f4504a007b2cfd4935802b4003187bc315c94",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-invalid-content-v2.test.cjs",
+            "bytes": 6108,
+            "sha256": "58b50db8c80cc209eb6a30857c08c7ecf59db04aaf7fa558f6b25452d90a6fb3",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-invalid-content.test.cjs",
+            "bytes": 7995,
+            "sha256": "15098b70afcb53ef39a265b15ddc9596f27657d0a65171160d451dd3407a657f",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-negative.test.cjs",
+            "bytes": 4247,
+            "sha256": "c448f40d5faa86501c514713d9b8dbd76cdeed333d8e4e81bb6a3a12ade713e5",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-plan.cjs",
+            "bytes": 881,
+            "sha256": "69f4f78a7613e80f03d1f627d24b959d080fb9bcc1e69c7389b70d89e00b76b4",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-plan.test.cjs",
+            "bytes": 1811,
+            "sha256": "b7c2fca7dd2917c5bfcf325765acda1fa6b75918bb5913d3f0ace55455eb89d3",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-provider-read.cjs",
+            "bytes": 17039,
+            "sha256": "436ddcc714f51381d826ab3c404b9a902c6f2d759fdfaf6039337095fce29c04",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-provider-read.test.cjs",
+            "bytes": 19033,
+            "sha256": "02ed4c843f1463e9d340448fec18022f6ffea3a6360e22d3ee1c37658c1f68fc",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-readback.cjs",
+            "bytes": 3741,
+            "sha256": "2b480ea4537599aedd1f14622bd2d91be542a437718ee64ea876cb19fab4c569",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-retire.cjs",
+            "bytes": 6068,
+            "sha256": "764f424486451d4c7ab5144de2a12df43862983ec5c2e8f413f85a51e652be71",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-seal.cjs",
+            "bytes": 2223,
+            "sha256": "5dfa2cdb13f9e7c261a374ab07c0de3c9137ffbe4db9bc896f73865bcdba614d",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-seal.test.cjs",
+            "bytes": 1567,
+            "sha256": "345ef99c8d44cd84ea1520197de8d205104c1312e5bcee26d682173ba46e4fbd",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-session.cjs",
+            "bytes": 13122,
+            "sha256": "7d753038bc6c7cd6e2e7b10faeef622526964cb708db734aaa106699ac6c92bb",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "phase30-uat-source-preflight.test.cjs",
+            "bytes": 2138,
+            "sha256": "833ec999d60f02eb220f4e3529d257a362135b917b3264562a1f19d88ffa3d5a",
+            "scope": "OPERATOR_SUPPORT_SNAPSHOT_NOT_ALL_EXECUTED"
+          },
+          {
+            "name": "pre-close-readback.json",
+            "bytes": 682,
+            "sha256": "3ab19661931729400b6f2efae4d16d6f79f120612f0a0ecb4e3769ced0fb2e6f",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "pre-retirement-readback.json",
+            "bytes": 680,
+            "sha256": "938f3299de79852cdfc675e28edf521daba7f2b3f2c4d5438b85ec15a1c1f256",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "promotion-observation.json",
+            "bytes": 2994,
+            "sha256": "719dd2dc2db79bca83e68a8430d66f2db72476020d56094c9dc59217a832019a",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "replay-64k.txt",
+            "bytes": 65536,
+            "sha256": "bf718b6f653bebc184e1479f1935b8da974d701b893afcf49e701f3e2f9f9c5a",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "restoration-build-observation.json",
+            "bytes": 552,
+            "sha256": "9334529bec976f5cdd87fb8e73b1a21be0523496f890ef7ac95f3688196d4491",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "restoration-observation.json",
+            "bytes": 716,
+            "sha256": "0ed3a108eaa2505777d939f5ee634447979bb9d9b28d05f9374f0d63e7d10cd1",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "run-readback.json",
+            "bytes": 680,
+            "sha256": "792f5e1c6219c7952a09dcde66c32678c1895b5ec0a9d6658ce6417fe9ec360b",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "runtime-approval.json",
+            "bytes": 510,
+            "sha256": "4245db1ba35debd3dfa9507d5994f744d1082771e6877c37cc2cb616cb52c607",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "source194/src/attachments/http/attachment.controller.ts",
+            "bytes": 28254,
+            "sha256": "2302272fabe1a42598c6f67753017404b1f26f5ccd5494e227101ed44c1d71ec",
+            "scope": "FIXED_SOURCE194_READ_ONLY_GIT_BLOB_NOT_NEWER_SOURCE"
+          },
+          {
+            "name": "source194/src/attachments/service/attachment-read-service.ts",
+            "bytes": 11240,
+            "sha256": "f2e79edca0b096ec3831c2c587424d0fad7ddbaff5354302d6adef732f3c4ef2",
+            "scope": "FIXED_SOURCE194_READ_ONLY_GIT_BLOB_NOT_NEWER_SOURCE"
+          },
+          {
+            "name": "source194/src/attachments/test-admission/diagnostic-http-runtime.ts",
+            "bytes": 35251,
+            "sha256": "caca3094ef10230173acf64794287eefe28106f803f3efa2127881ea14ba8bdc",
+            "scope": "FIXED_SOURCE194_READ_ONLY_GIT_BLOB_NOT_NEWER_SOURCE"
+          },
+          {
+            "name": "start-command.txt",
+            "bytes": 3858,
+            "sha256": "e0ee2cfaa6c9d545db376a2b1de029661a2bd09da0f7439a2109e392343a5951",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          },
+          {
+            "name": "waiting.json",
+            "bytes": 478,
+            "sha256": "8dd869f1c930a5aec0ab49f0f5d3cfa5b7de01b1c3c2efbc2d861f58186784e0",
+            "scope": "ACTUAL_RUN66_EVIDENCE_OR_INPUT"
+          }
+        ]
+      },
+      "phase30Acceptance": false
     }
   ],
   "authPrerequisiteSourceLifecycle": {
@@ -51434,84 +53280,77 @@
     "branchCleanup": "REMOTE_AND_LOCAL_TEMPORARY_BRANCH_REMOVED"
   },
   "currentOrdinaryTest": {
-    "source": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-    "deployment": "dep-dcecpg2fngtc73cldcbg",
-    "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
-    "status": "LIVE_ORDINARY_SOURCE193_AFTER_FAILED_RUN65",
+    "source": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+    "deployment": "dep-dcefs659el5s73ajqqrg",
+    "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
+    "status": "LIVE_ORDINARY_SOURCE194_AFTER_FAILED_RUN66",
     "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
     "observedBuild": {
-      "deploymentId": "dep-dcecpg2fngtc73cldcbg",
-      "sourceSha": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-      "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+      "deploymentId": "dep-dcefs659el5s73ajqqrg",
+      "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+      "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
       "live": true,
-      "status": "Deploy succeeded|Live",
-      "duration": "1m 37s",
       "actualBuildLog": {
         "kind": "DIAGNOSTIC_BUILD",
-        "sourceSha": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-        "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+        "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+        "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
         "approval": "REQUIRES_INDEPENDENT_OPERATOR_APPROVAL"
       },
-      "observedAt": "2026-12-12T04:28:12.402Z"
+      "actualOrdinaryStartObserved": true,
+      "phase30Acceptance": false
     },
     "health": {
       "status": 200,
       "environment": "test",
       "ok": true,
-      "cacheControl": null,
-      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
-      "frame": "DENY",
-      "nosniff": "nosniff",
-      "observedAt": "2026-12-12T04:28:12.401Z"
+      "observedAt": "2026-12-12T07:57:41.440Z"
     },
     "savedStartReloadedExactReadonly": true,
     "allFourFlagsFalse": true,
     "freeObserved": true,
     "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs \"$RENDER_GIT_COMMIT\"",
-    "observedAt": "2026-12-12T04:28:12.402Z",
+    "observedAt": "2026-12-12T07:58:07.109Z",
     "ordinaryObservation": {
-      "file": "phase30-uat-media/runs/7db981a7-22e5-4049-ab29-b1714cb61759/restoration-observation.json",
-      "bytes": 792,
-      "sha256": "fb7f3f13579f9e8e60c9621ae131a435f8aa809acf99b8a101e7f14c347d60b6",
+      "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/restoration-observation.json",
+      "bytes": 716,
+      "sha256": "0ed3a108eaa2505777d939f5ee634447979bb9d9b28d05f9374f0d63e7d10cd1",
       "receipt": {
-        "deploymentId": "dep-dcecpg2fngtc73cldcbg",
-        "sourceSha": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-        "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
-        "allFourFlagsFalse": true,
-        "planFree": true,
+        "runId": "10bb9749-3e10-4962-81c4-355e0e880147",
+        "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+        "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
+        "deploymentId": "dep-dcefs659el5s73ajqqrg",
+        "status": "Deploy succeeded|Live",
+        "duration": "1m 12s",
         "ordinaryCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+        "allFourFlagsFalse": true,
+        "plan": "Free",
         "health": {
           "status": 200,
           "environment": "test",
           "ok": true,
-          "cacheControl": null,
-          "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
-          "frame": "DENY",
-          "nosniff": "nosniff",
-          "observedAt": "2026-12-12T04:28:12.401Z"
+          "observedAt": "2026-12-12T07:57:41.440Z"
         },
         "phase30Acceptance": false,
-        "observedAt": "2026-12-12T04:28:12.402Z"
+        "observedAt": "2026-12-12T07:58:07.109Z"
       }
     },
     "buildObservation": {
-      "file": "phase30-uat-media/runs/7db981a7-22e5-4049-ab29-b1714cb61759/restoration-build-observation.json",
-      "bytes": 588,
-      "sha256": "e1a32e03df05fbe70799ee8f7afc2057b8e7a88773ef909cfaf9781c07678203",
+      "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/restoration-build-observation.json",
+      "bytes": 552,
+      "sha256": "9334529bec976f5cdd87fb8e73b1a21be0523496f890ef7ac95f3688196d4491",
       "receipt": {
-        "deploymentId": "dep-dcecpg2fngtc73cldcbg",
-        "sourceSha": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-        "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+        "deploymentId": "dep-dcefs659el5s73ajqqrg",
+        "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+        "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
         "live": true,
-        "status": "Deploy succeeded|Live",
-        "duration": "1m 37s",
         "actualBuildLog": {
           "kind": "DIAGNOSTIC_BUILD",
-          "sourceSha": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
-          "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+          "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+          "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
           "approval": "REQUIRES_INDEPENDENT_OPERATOR_APPROVAL"
         },
-        "observedAt": "2026-12-12T04:28:12.402Z"
+        "actualOrdinaryStartObserved": true,
+        "phase30Acceptance": false
       }
     }
   },
@@ -51624,10 +53463,10 @@
   },
   "nextRuntimeAction": {
     "status": "REMEDIATE_AND_RETEST",
-    "run65": "FAILED_OWNER_DELETE503_AFTER_GENUINE_NATIVE_CLIENT_PARTIAL_CLOSE",
-    "required": "Remediate the explicit diagnostic DELETE fail stub, verify bounded TEST authorization/ownership behavior, then use a fresh literal run to retest owner DELETE and fresh-draft recovery.",
-    "serverPartialReceipt": "NOT_PROVEN",
-    "newerSourceAcceptance": "NOT_ASSERTED",
+    "run66": "INIT503_BEFORE_HTTP_PUBLISHED_OPERATOR_ORCHESTRATION_RACE",
+    "required": "Require original HTTP_PUBLISHED observation for the exact run, source, descriptor, deployment and boot before sending a fresh literal matrix. ACTIVE/CONSUMED or health200 does not prove the media application is published. Retest DELETE and fresh-draft recovery without reusing Run66 IDs.",
+    "actualRenderDiagnosticDelete": "NOT_RUN",
+    "videoWhole15000ms": "UNRESOLVED_RUN53",
     "phase30Acceptance": false
   },
   "nativePreflightCostMeasurement": {
@@ -60739,6 +62578,412 @@
     "allPrior64AttemptsUnchanged": true,
     "restorationVerified": true,
     "newerSourceDeployedOrAccepted": false,
+    "phase30Acceptance": false
+  },
+  "previousRun66Backend": {
+    "scope": "SOURCE193_COMPLETE_RUN63_FAILED_NO_PHASE_ACCEPTANCE",
+    "source": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+    "tree": "8df29dffa78635b6490f896b14a8129a51c0dd7c",
+    "status": "COMPLETE",
+    "source193Lifecycle": {
+      "file": "phase30-source193-lifecycle.json",
+      "bytes": 8489,
+      "sha256": "e7f47c0d0d4809e69b311603acd913706fa094ad9926bba532f648fc510251bf",
+      "receipt": {
+        "schema": 1,
+        "status": "COMPLETE",
+        "observedAt": "2026-12-11T13:26:34.230Z",
+        "repository": "CongDongNgonNgu/CongDongNgonNgu-Back-End",
+        "repositoryDefaultBranch": "main",
+        "integrationBranch": "dev",
+        "pullRequest": {
+          "number": 193,
+          "url": "https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/193",
+          "merged": true,
+          "base": "dev",
+          "headBranch": "fix/phase30-interrupted-source",
+          "reviewedHead": "573f962963e3a941b04b33e342b351172cec4a85",
+          "integratedBase": "fe445433cc9f366782786d4e28311a64e19aa44c",
+          "mergeCommit": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+          "reviewedAndMergedTree": "8df29dffa78635b6490f896b14a8129a51c0dd7c",
+          "files": 9,
+          "additions": 563,
+          "deletions": 56
+        },
+        "checks": {
+          "prCi": {
+            "runId": 48786195730,
+            "conclusion": "success",
+            "jobs": [
+              {
+                "id": 149987082762,
+                "name": "quality",
+                "status": "completed",
+                "conclusion": "success",
+                "successfulSteps": 49,
+                "completedSteps": 49,
+                "totalSteps": 49
+              },
+              {
+                "id": 149987083343,
+                "name": "api-cpu-capture-pinned-smoke",
+                "status": "completed",
+                "conclusion": "success",
+                "successfulSteps": 7,
+                "completedSteps": 7,
+                "totalSteps": 7
+              },
+              {
+                "id": 149995936405,
+                "name": "production",
+                "status": "completed",
+                "conclusion": "skipped"
+              }
+            ]
+          },
+          "prReproduction": {
+            "runId": 48786195717,
+            "conclusion": "success",
+            "jobs": [
+              {
+                "id": 149987082430,
+                "name": "Isolated Linux build (1)",
+                "status": "completed",
+                "conclusion": "success",
+                "successfulSteps": 12,
+                "completedSteps": 12,
+                "totalSteps": 12
+              },
+              {
+                "id": 149987082803,
+                "name": "Isolated Linux build (2)",
+                "status": "completed",
+                "conclusion": "success",
+                "successfulSteps": 12,
+                "completedSteps": 12,
+                "totalSteps": 12
+              }
+            ]
+          },
+          "postMergeCi": {
+            "runId": 48788882057,
+            "conclusion": "success",
+            "jobs": [
+              {
+                "id": 149996322614,
+                "name": "api-cpu-capture-pinned-smoke",
+                "status": "completed",
+                "conclusion": "success",
+                "successfulSteps": 7,
+                "completedSteps": 7,
+                "totalSteps": 7
+              },
+              {
+                "id": 149996323169,
+                "name": "quality",
+                "status": "completed",
+                "conclusion": "success",
+                "successfulSteps": 49,
+                "completedSteps": 49,
+                "totalSteps": 49
+              },
+              {
+                "id": 150005858520,
+                "name": "production",
+                "status": "completed",
+                "conclusion": "skipped"
+              }
+            ]
+          },
+          "postMergeReproduction": {
+            "runId": 48788881928,
+            "conclusion": "success",
+            "jobs": [
+              {
+                "id": 149996322023,
+                "name": "Isolated Linux build (2)",
+                "status": "completed",
+                "conclusion": "success",
+                "successfulSteps": 12,
+                "completedSteps": 12,
+                "totalSteps": 12
+              },
+              {
+                "id": 149996322650,
+                "name": "Isolated Linux build (1)",
+                "status": "completed",
+                "conclusion": "success",
+                "successfulSteps": 12,
+                "completedSteps": 12,
+                "totalSteps": 12
+              }
+            ]
+          }
+        },
+        "localValidation": {
+          "authorFocusedTests": 102,
+          "typecheck": "PASS",
+          "nativeHttpSqlTests": 20,
+          "nativeHttpSqlSkipped": 0,
+          "nativeHttpSqlDurationSeconds": 345.841,
+          "nativeFocusedCases": 2,
+          "genuineDiagnosticAuthority": true,
+          "publicCapabilitiesAllFalse": true,
+          "provider": "SUPERVISED_TEST_DOUBLE_NO_REAL_PROVIDER",
+          "independentReview": "APPROVED_NO_BLOCKING_FINDINGS",
+          "guardRemovalMutation": {
+            "testFailedAsExpected": true,
+            "substitutedFullBodyHttpStatus": 200,
+            "testExit": 1,
+            "exactServiceBytesRestored": true,
+            "serviceBeforeSha256": "256d59e86de073125fe12b1bc2311a53361fda558fdb642073ed0569fffc757b",
+            "serviceRestoredSha256": "256d59e86de073125fe12b1bc2311a53361fda558fdb642073ed0569fffc757b"
+          },
+          "artifacts": [
+            {
+              "path": "phase30-interrupted-native-green.log",
+              "sha256": "6aebc4af287d7fab11b78397ac0603ec8268c625ab62fe73332af6b6827f91d8"
+            },
+            {
+              "path": "phase30-interrupted-native-mutation-red.log",
+              "sha256": "a11ed704c338d704e348b022fd4681d2d8346771469f69a35611dc0a409ac1fd"
+            },
+            {
+              "path": "phase30-interrupted-native-mutation-restoration.json",
+              "sha256": "82c381bc6e6165e73554ec2173c96451d405e5c517b962d0b69df90778521dc3"
+            },
+            {
+              "path": "phase30-interrupted-native-full-suite.log",
+              "sha256": "73f8b395dc729c809a68795c6cbf426e7a39a08be7a55552721627567054909c"
+            }
+          ]
+        },
+        "cleanup": {
+          "observedAt": "2026-12-11T13:25:52.044Z",
+          "preDeletionWorktreeClean": true,
+          "reviewedHeadAncestorOfMerge": true,
+          "uniqueUnmergedCommits": 0,
+          "remoteDeletionExpectedHeadLease": "573f962963e3a941b04b33e342b351172cec4a85",
+          "remoteBranchDeleted": true,
+          "localBranchDeleted": true,
+          "worktreeRemoved": true,
+          "isolatedDependencyJunctionRemovedWithoutFollowing": true,
+          "primaryDependencySentinelUnchanged": true,
+          "primaryDependencySentinelSha256": "9332e97c30d3e53ed54910b89207ed657fb444066484df6e5b6965bf130865e9",
+          "staleTrackingRefsPruned": true,
+          "deferredSqlWorktreePreserved": true,
+          "deferredFilesByteEqual": true,
+          "resolvedWorktreeTarget": "D:\\Work\\CongDongNgonNgu\\phase30-interrupted-source",
+          "ignoredGeneratedOnly": [
+            "dist/",
+            "node_modules/",
+            "tsconfig.build.tsbuildinfo"
+          ]
+        },
+        "finalVerification": {
+          "primaryBranch": "dev",
+          "primaryHead": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+          "primaryTree": "8df29dffa78635b6490f896b14a8129a51c0dd7c",
+          "originDev": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+          "main": "feae4e2c186795f1b1a4034e84f3fccd86330906",
+          "originMain": "feae4e2c186795f1b1a4034e84f3fccd86330906",
+          "primaryStatus": "",
+          "deferredHead": "482d66536877b595946d6a7ca874d51576e5759d",
+          "deferredStatus": "M src/attachments/test-admission/controlled-text-finalize.spec.ts\n M src/attachments/test-admission/controlled-text-finalize.ts\n M test/phase30/attachment-controlled-text-finalize.sql-spec.ts\n?? docs/handoffs/phase30-transaction-setup-batch.md",
+          "worktreePathExists": false,
+          "primaryDependenciesPresent": true,
+          "repositoryDefaultBranch": "main",
+          "defaultMainUnchanged": true,
+          "deferredFileSha256": {
+            "src/attachments/test-admission/controlled-text-finalize.spec.ts": "410250c1fadcebad5aa5917bb29a2d59f8ee84bc2235ed6d02cd36e6e9051c71",
+            "src/attachments/test-admission/controlled-text-finalize.ts": "f98de6f6fe9db6d95406142bd6855fcc4a4e19a37d950fa34f37b0271ce46e77",
+            "test/phase30/attachment-controlled-text-finalize.sql-spec.ts": "3b52b56d0c307910c382a8d32d83fe6ed830be8bf140cf2a68b56016500478e6",
+            "docs/handoffs/phase30-transaction-setup-batch.md": "4f2dceabd00df828b239583920b31a6c7bf76bbee675c31ae235cf582180bd28"
+          }
+        },
+        "ordinaryTestObservation": {
+          "scope": "ROOT_OWNED_ORDINARY_FOUR_FALSE_ONLY_NO_DIAGNOSTIC_ACTIVATION_OR_PHASE_ACCEPTANCE",
+          "artifacts": [
+            {
+              "path": "phase30-source193-ordinary-build.json",
+              "sha256": "177fbaa2fb590044cf3b9e990baf9f32976e7051763bb80efba8a0ed5fa061d2"
+            },
+            {
+              "path": "phase30-source193-ordinary-live.json",
+              "sha256": "5046c8e961ea1e4a654ca4b68ceeac4a543b88b9a0c66f57b116fe013026fa44"
+            }
+          ]
+        },
+        "scope": "Narrow original-authority diagnostic interrupted TEXT single-attempt intake admission, conservative full-byte charges and prelisted cleanup. Full-body substitution is denied after original spool/hash and before source claim or provider publication. Local native HTTP/SQL proof only; original request/socket and eventual intake closure are verified, not deferred-close ordering. No resource caps, 15-second VIDEO deadline, Free tier, ordinary production behavior or Phase30 lifecycle acceptance changed. Git lifecycle and exact temporary cleanup complete; production main unchanged. Separate root-owned ordinary TEST observations do not grant UAT acceptance."
+      }
+    },
+    "previousSource192BackendReference": "previousSource192Backend",
+    "productionMainUnchanged": "feae4e2c186795f1b1a4034e84f3fccd86330906"
+  },
+  "previousRun66Render": {
+    "classification": "EXISTING_TEST_ONLY",
+    "service": "srv-dahnerh594qs73fp3420",
+    "branch": "dev",
+    "source": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+    "deployment": "dep-dcecpg2fngtc73cldcbg",
+    "status": "LIVE_ORDINARY_SOURCE193_AFTER_FAILED_RUN65",
+    "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "buildSourcePin": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+    "autoDeploy": false,
+    "restoreHealth": {
+      "status": 200,
+      "environment": "test",
+      "ok": true,
+      "cacheControl": null,
+      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+      "frame": "DENY",
+      "nosniff": "nosniff",
+      "observedAt": "2026-12-12T04:28:12.401Z"
+    },
+    "storageProvider": "r2",
+    "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
+    "activeDiagnosticRun": false,
+    "processorResourcesSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+    "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs \"$RENDER_GIT_COMMIT\"",
+    "observedAt": "2026-12-12T04:28:12.402Z",
+    "observationScope": "AS_OF_RUN65_RESTORATION_NO_LATER_SOURCE_OR_RUNTIME_ASSERTION"
+  },
+  "previousRun66CurrentOrdinaryTest": {
+    "source": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+    "deployment": "dep-dcecpg2fngtc73cldcbg",
+    "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+    "status": "LIVE_ORDINARY_SOURCE193_AFTER_FAILED_RUN65",
+    "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "observedBuild": {
+      "deploymentId": "dep-dcecpg2fngtc73cldcbg",
+      "sourceSha": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+      "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+      "live": true,
+      "status": "Deploy succeeded|Live",
+      "duration": "1m 37s",
+      "actualBuildLog": {
+        "kind": "DIAGNOSTIC_BUILD",
+        "sourceSha": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+        "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+        "approval": "REQUIRES_INDEPENDENT_OPERATOR_APPROVAL"
+      },
+      "observedAt": "2026-12-12T04:28:12.402Z"
+    },
+    "health": {
+      "status": 200,
+      "environment": "test",
+      "ok": true,
+      "cacheControl": null,
+      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+      "frame": "DENY",
+      "nosniff": "nosniff",
+      "observedAt": "2026-12-12T04:28:12.401Z"
+    },
+    "savedStartReloadedExactReadonly": true,
+    "allFourFlagsFalse": true,
+    "freeObserved": true,
+    "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs \"$RENDER_GIT_COMMIT\"",
+    "observedAt": "2026-12-12T04:28:12.402Z",
+    "ordinaryObservation": {
+      "file": "phase30-uat-media/runs/7db981a7-22e5-4049-ab29-b1714cb61759/restoration-observation.json",
+      "bytes": 792,
+      "sha256": "fb7f3f13579f9e8e60c9621ae131a435f8aa809acf99b8a101e7f14c347d60b6",
+      "receipt": {
+        "deploymentId": "dep-dcecpg2fngtc73cldcbg",
+        "sourceSha": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+        "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+        "allFourFlagsFalse": true,
+        "planFree": true,
+        "ordinaryCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+        "health": {
+          "status": 200,
+          "environment": "test",
+          "ok": true,
+          "cacheControl": null,
+          "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+          "frame": "DENY",
+          "nosniff": "nosniff",
+          "observedAt": "2026-12-12T04:28:12.401Z"
+        },
+        "phase30Acceptance": false,
+        "observedAt": "2026-12-12T04:28:12.402Z"
+      }
+    },
+    "buildObservation": {
+      "file": "phase30-uat-media/runs/7db981a7-22e5-4049-ab29-b1714cb61759/restoration-build-observation.json",
+      "bytes": 588,
+      "sha256": "e1a32e03df05fbe70799ee8f7afc2057b8e7a88773ef909cfaf9781c07678203",
+      "receipt": {
+        "deploymentId": "dep-dcecpg2fngtc73cldcbg",
+        "sourceSha": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+        "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+        "live": true,
+        "status": "Deploy succeeded|Live",
+        "duration": "1m 37s",
+        "actualBuildLog": {
+          "kind": "DIAGNOSTIC_BUILD",
+          "sourceSha": "72e5ceb82b8aac421e4c6d318faebaf2f18803c0",
+          "descriptorSha256": "321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354",
+          "approval": "REQUIRES_INDEPENDENT_OPERATOR_APPROVAL"
+        },
+        "observedAt": "2026-12-12T04:28:12.402Z"
+      }
+    }
+  },
+  "previousRun66NextRuntimeAction": {
+    "status": "REMEDIATE_AND_RETEST",
+    "run65": "FAILED_OWNER_DELETE503_AFTER_GENUINE_NATIVE_CLIENT_PARTIAL_CLOSE",
+    "required": "Remediate the explicit diagnostic DELETE fail stub, verify bounded TEST authorization/ownership behavior, then use a fresh literal run to retest owner DELETE and fresh-draft recovery.",
+    "serverPartialReceipt": "NOT_PROVEN",
+    "newerSourceAcceptance": "NOT_ASSERTED",
+    "phase30Acceptance": false
+  },
+  "latestBackendDev194": {
+    "source": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+    "tree": "77c8cbf30a981490833f820a6038af6533b32724",
+    "status": "COMPLETE_GIT_ONLY",
+    "repositoryDefaultBranch": "main",
+    "integrationBranch": "dev",
+    "lifecycleReference": "backend.source194Lifecycle",
+    "actualRenderDiagnosticDelete": "NOT_RUN_RUN66_INIT_BEFORE_HTTP_PUBLISHED",
+    "phase30Acceptance": false
+  },
+  "source194FirstOrdinaryTest": {
+    "file": "phase30-uat-media/runs/10bb9749-3e10-4962-81c4-355e0e880147/phase30-source194-ordinary-live.json",
+    "bytes": 851,
+    "sha256": "b1dc3befa442138f36d99933dead187904b0c6a301893283289bac636943ff6f",
+    "receipt": {
+      "sourceSha": "7b30b96c73bb9aba3363592216af7ddb933ee150",
+      "descriptorSha256": "18f898b461b2e66f2fb06ec67589766c3d087242f553c3bff64bd1a2cf835fc8",
+      "deploymentId": "dep-dcefj5ek1f9s73a506q0",
+      "status": "Deploy succeeded|Live",
+      "duration": "1m 13s",
+      "ordinaryCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+      "allFourFlagsFalse": true,
+      "plan": "Free",
+      "health": {
+        "status": 200,
+        "environment": "test",
+        "ok": true,
+        "cacheControl": null,
+        "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+        "frame": "DENY",
+        "nosniff": "nosniff",
+        "observedAt": "2026-12-12T07:38:52.573Z"
+      },
+      "phase30Acceptance": false,
+      "observedAt": "2026-12-12T07:38:52.574Z"
+    }
+  },
+  "run66Checkpoint": {
+    "status": "FAIL_REMEDIATE_AND_RETEST",
+    "baseWorkspaceCommit": "f3e899b4121d4a722fb1022cdc18d0006832a0a9",
+    "archiveIndexSha256": "7656980219ca47a173a844e208ef3b34bb92a2ce54db8c27081cd902a7b27ad1",
+    "allPrior65AttemptsUnchanged": true,
+    "source194GitLifecycleComplete": true,
+    "source194OrdinaryDeploymentVerified": true,
+    "restorationVerified": true,
+    "actualRenderDiagnosticDelete": "NOT_RUN",
     "phase30Acceptance": false
   }
 }
