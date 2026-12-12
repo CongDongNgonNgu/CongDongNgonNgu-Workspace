@@ -1,3 +1,13 @@
+# Phase30 run64 closed before activation - 2026-12-12
+
+Run64 `af7189bd-fbd5-40d6-af1e-caf7f1b21fd8`, source `72e5ceb82b8aac421e4c6d318faebaf2f18803c0` / descriptor `321296e14448916190a55fa00c68500176de167c018a392f3b2e66069a241354`, manifest `96aefd4000eb75c9e19a334276ff03da3892cbfbcea5b1718b9bb7ce9b9c329c`, window2026-12-12T03:28:41.662Z through03:38:31Z. Diagnostic `dep-dcec0e59el5s73a7cjgg` was actually observed Live with matching BUILD and WAITING nonce `eed12c89-110d-4d13-9ef3-78587f01043c`. Insufficient time remained after observation; original native session1923 received stop and exited0 with UAT_SESSION_REVOKED_AND_PG_CLOSED. No activation, BOOT or matrix occurred. CLOSED_BEFORE_ACTIVATION_NOT_RUN; no cancellation/recovery acceptance.
+
+Original WAITING runtime CLOSED and exact PostgreSQL readback confirm no run/control rows,zero attachments/objects/jobs/attempts/operations/leases; session revoked/expired and PG CLOSED. No provider cleanup was needed or executed. Run63 timeout failure remains preserved unchanged. Immutable archive73 files,index SHA256 `02745fdb142f8cfc9d7cfd8dfbc6470b5cd790284a6af7628a4a5c0cd154d260`; all archive hashes verified.
+
+Ordinary restoration subsequently verified: `dep-dcecf249v7es73ajke2g` Live with actual BUILD same source/descriptor; exact ordinary Start/four flags false/Free and health200/test/ok at2026-12-12T04:06:19.020Z. The earlier temporary approval-review quota delay is historical and no longer a restoration blocker. This is a timestamped restoration observation, with no later runtime outcome asserted.
+
+Backend193 source lifecycle and all63 earlier attempts remain preserved. Whole VIDEO15s failure53 unresolved;001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-006 NOT_STARTED;Phase30 NOT_COMPLETE. Original caps/KEEP_FREE retained,no paid change,minimumObservationDays=0,no AUTH_PERSISTENCE prerequisite;STOP before31. Earlier published checkpoints below remain historical.
+
 # Phase30 source193 rollout and failed run63 - 2026-12-12
 
 Backend PR193 source lifecycle COMPLETE: dev `72e5ceb82b8aac421e4c6d318faebaf2f18803c0`, tree `8df29dffa78635b6490f896b14a8129a51c0dd7c`; PR CI48786195730/reproduction48786195717 and post-merge CI48788882057/reproduction48788881928 passed, exact temporary cleanup verified. Default/production main remains `feae4e2c186795f1b1a4034e84f3fccd86330906`. Lifecycle SHA256 `e7f47c0d0d4809e69b311603acd913706fa094ad9926bba532f648fc510251bf`. Narrow interrupted TEXT intake and COMPLETE-publication guard passed102 unit/typecheck and20 genuine boot/native HTTP/owned-PostgreSQL tests. Removing the guard returned200 and made the substitution regression fail; exact bytes restored. This local proof does not establish deployed cancellation.
