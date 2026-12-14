@@ -388,8 +388,8 @@
     "service": "srv-dahnerh594qs73fp3420",
     "branch": "dev",
     "source": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
-    "deployment": "dep-dcfmbrff3r2c739c5ut0",
-    "status": "LIVE_ORDINARY_SOURCE198_AFTER_RUN75_FOUR_FIXED_NEGATIVE_CASES_PASS",
+    "deployment": "dep-dcfnf05g1s2s73b81hm0",
+    "status": "LIVE_ORDINARY_SOURCE198_AFTER_RUN76_FOUR_FIXED_NEGATIVE_CASES_PASS",
     "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
     "buildSourcePin": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
     "autoDeploy": false,
@@ -401,15 +401,15 @@
       "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
       "frame": "DENY",
       "nosniff": "nosniff",
-      "observedAt": "2026-12-14T03:45:24.199Z"
+      "observedAt": "2026-12-14T05:00:24.332Z"
     },
     "storageProvider": "r2",
     "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
     "activeDiagnosticRun": false,
     "processorResourcesSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
     "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs \"$RENDER_GIT_COMMIT\"",
-    "observedAt": "2026-12-14T03:46:02.831Z",
-    "observationScope": "FOUR_FIXED_CASES_ONLY_NOT_VIDEO_OR_FULL_PHASE_ACCEPTANCE",
+    "observedAt": "2026-12-14T05:01:09.712Z",
+    "observationScope": "FOUR_FIXED_CASES_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_VIDEO_OR_FULL_PHASE_ACCEPTANCE",
     "actualOrdinaryStartLogObserved": false
   },
   "browser": {
@@ -71859,6 +71859,2055 @@
           }
         ]
       }
+    },
+    {
+      "ordinal": 76,
+      "run": 76,
+      "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+      "status": "FOUR_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_HTTP_SQL_PROVIDER_AND_EXACT_ABSENCE_PASS",
+      "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+      "descriptorSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
+      "manifestSha256": "434e8a7452d8e97cf3d8849903f0b8d483d969f058be2898989cfc523090bdf8",
+      "diagnosticDeploymentId": "dep-dcfna9ff3r2c739fhtng",
+      "scope": "FOUR_FIXED_NEGATIVE_REQUESTS_PLUS_ONE_COARSE_EXHAUSTION_AND_TWO_LITERAL_KEYS_NOT_FULL_PHASE_ACCEPTANCE",
+      "httpCases": [
+        {
+          "kind": "UAT_NEGATIVE_HTTP_OBSERVED",
+          "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+          "index": 0,
+          "status": 400,
+          "bodyBytes": 85,
+          "errorCode": "INVALID_REQUEST",
+          "originalTransportClosed": true,
+          "cachePrivateNoStore": true,
+          "nosniff": true,
+          "json": true,
+          "observedAt": "2026-12-14T04:52:28.308Z"
+        },
+        {
+          "kind": "UAT_NEGATIVE_HTTP_OBSERVED",
+          "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+          "index": 1,
+          "status": 401,
+          "bodyBytes": 111,
+          "errorCode": "AUTH_UNAUTHORIZED",
+          "originalTransportClosed": true,
+          "cachePrivateNoStore": true,
+          "nosniff": true,
+          "json": true,
+          "observedAt": "2026-12-14T04:52:30.656Z"
+        },
+        {
+          "kind": "UAT_NEGATIVE_HTTP_OBSERVED",
+          "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+          "index": 2,
+          "status": 401,
+          "bodyBytes": 90,
+          "errorCode": "AUTH_SESSION_EXPIRED",
+          "originalTransportClosed": true,
+          "cachePrivateNoStore": true,
+          "nosniff": true,
+          "json": true,
+          "observedAt": "2026-12-14T04:52:32.194Z"
+        },
+        {
+          "kind": "UAT_NEGATIVE_HTTP_OBSERVED",
+          "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+          "index": 3,
+          "status": 400,
+          "bodyBytes": 105,
+          "errorCode": "ATTACHMENT_INVALID_REQUEST",
+          "originalTransportClosed": true,
+          "cachePrivateNoStore": true,
+          "nosniff": true,
+          "json": true,
+          "observedAt": "2026-12-14T04:52:33.835Z"
+        }
+      ],
+      "terminalAccounting": {
+        "index": 3,
+        "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+        "counters": {
+          "authenticatedRequests": 4,
+          "anonymousRequests": 0,
+          "ingressBytes": 409600,
+          "authenticatedEgressBytes": 0,
+          "anonymousEgressBytes": 0,
+          "processingAttempts": 0
+        },
+        "coarseReserved": 4,
+        "allPoliciesAvailable": 8,
+        "allSlotsAvailable": 13,
+        "allCleanupEntriesAvailable": 2,
+        "productRows": 0,
+        "providerZero": "NOT_PROVEN_BY_SQL"
+      },
+      "actualHttpRequests": 5,
+      "coarseReservations": 4,
+      "coarsePostExhaustion": {
+        "kind": "UAT_COARSE_POST_EXHAUSTION_SQL_UNCHANGED",
+        "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+        "index": 4,
+        "counters": {
+          "authenticatedRequests": 4,
+          "anonymousRequests": 0,
+          "ingressBytes": 409600,
+          "authenticatedEgressBytes": 0,
+          "anonymousEgressBytes": 0,
+          "processingAttempts": 0
+        },
+        "coarseReserved": 4,
+        "additionalCharges": 0,
+        "productRows": 0,
+        "scope": "FIFTH_REQUEST_REJECTED_AFTER_FOUR_COARSE_POST_RESERVATIONS_ONLY"
+      },
+      "exhaustedPost": {
+        "kind": "UAT_COARSE_POST_EXHAUSTION_HTTP",
+        "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+        "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "bootId": "091f63e0-48b3-410d-a09e-0d826bee159f",
+        "manifestSha256": "434e8a7452d8e97cf3d8849903f0b8d483d969f058be2898989cfc523090bdf8",
+        "index": 4,
+        "status": 503,
+        "errorCode": "ATTACHMENTS_UNAVAILABLE",
+        "request": {
+          "method": "POST",
+          "route": "/api/v1/attachments",
+          "authorization": "ABSENT",
+          "bodyBytes": 2
+        },
+        "originalTransport": {
+          "requestClosed": true,
+          "responseClosed": true,
+          "socketClosed": true,
+          "bodyBytes": 2,
+          "responseBytes": 112
+        },
+        "originalTransportProvenance": "CAPTURED_ORIGINAL_NODE_HTTPS",
+        "responseBytes": 112,
+        "headers": {
+          "cache-control": "private, no-store",
+          "content-type": "application/json; charset=utf-8",
+          "x-content-type-options": "nosniff",
+          "vary": "Origin, Authorization, Cookie, Accept-Encoding"
+        },
+        "previousCharges": {
+          "authenticatedRequests": 4,
+          "anonymousRequests": 0,
+          "ingressBytes": 409600,
+          "authenticatedEgressBytes": 0,
+          "anonymousEgressBytes": 0,
+          "processingAttempts": 0
+        },
+        "sqlPostProof": "NOT_YET_PROVEN",
+        "scope": "FIFTH_REQUEST_REJECTED_AFTER_FOUR_COARSE_POST_RESERVATIONS_ONLY",
+        "observedAt": "2026-12-14T04:52:35.577Z"
+      },
+      "runtimeSdk": {
+        "total": 0,
+        "put": 0,
+        "head": 0,
+        "get": 0,
+        "delete": 0,
+        "other": 0,
+        "overflow": false,
+        "unknown": false
+      },
+      "runtimeOriginalProviderClosed": true,
+      "operatorAbsenceSdk": {
+        "total": 2,
+        "put": 0,
+        "head": 2,
+        "get": 0,
+        "delete": 0,
+        "other": 0,
+        "overflow": false,
+        "unknown": false
+      },
+      "operatorExactKeysAbsent": 2,
+      "operatorOriginalProviderClosed": true,
+      "sqlRunState": "CLOSED",
+      "session": "REVOKED_EXPIRED_INDEPENDENT_READBACK",
+      "finalSqlOwnedRows": {
+        "attachments": 0,
+        "objects": 0,
+        "cleanup_jobs": 0
+      },
+      "pgOwnerState": "CLOSED",
+      "nativeExit": {
+        "sessionId": 73063,
+        "exitCode": 0,
+        "completionMarker": "UAT_SESSION_REVOKED_AND_PG_CLOSED",
+        "actuallyCollected": true
+      },
+      "globalScan": false,
+      "globalProviderZero": false,
+      "providerWrites": false,
+      "sqlEvidenceWrites": false,
+      "productRetentionUnchanged": true,
+      "ordinaryRestore": {
+        "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+        "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "descriptorSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
+        "deploymentId": "dep-dcfnf05g1s2s73b81hm0",
+        "status": "Deploy succeeded|Live",
+        "duration": "1m 15s",
+        "savedAndReloadedExact": true,
+        "ordinaryCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+        "allFourFlagsFalse": true,
+        "planFree": true,
+        "planObservation": {
+          "monthlyUsd": 0,
+          "cpu": 0.1,
+          "memoryMiB": 512,
+          "actualCheckedFree": true
+        },
+        "health": {
+          "status": 200,
+          "environment": "test",
+          "ok": true,
+          "cacheControl": null,
+          "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+          "frame": "DENY",
+          "nosniff": "nosniff",
+          "observedAt": "2026-12-14T05:00:24.332Z"
+        },
+        "actualOrdinaryStartLogObserved": false,
+        "observedAt": "2026-12-14T05:01:09.712Z"
+      },
+      "ordinaryStartLog": "NOT_CAPTURED",
+      "videoPerformance": "NOT_RUN_FOR_SOURCE198_PREVIOUS_SOURCE197_RUN74_FAIL_UNRESOLVED",
+      "remaining002Groups": [
+        "VIDEO_WHOLE_15S_AND_COMPLETE_RESOURCE_INTERFERENCE",
+        "OTHER_ACCOUNTING_HEADER_CANCELLATION_EXPIRY_PRODUCT_RATE_COUNT_QUOTA_GAPS_COARSE_POST_EXHAUSTION_PASSED",
+        "RESTART_PROVIDER_FAILURE_RECOVERY_GAPS"
+      ],
+      "downstream": "003-006_NOT_STARTED_RETAINED_DEPENDENCIES",
+      "phase30Acceptance": false,
+      "phase30Complete": false,
+      "stopBefore31": true,
+      "closedProof": {
+        "kind": "UAT_FINITE_NEGATIVE_ACCOUNTING_CLOSED_PROOF",
+        "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+        "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "manifestSha256": "434e8a7452d8e97cf3d8849903f0b8d483d969f058be2898989cfc523090bdf8",
+        "deploymentId": "dep-dcfna9ff3r2c739fhtng",
+        "terminal": {
+          "index": 3,
+          "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+          "counters": {
+            "authenticatedRequests": 4,
+            "anonymousRequests": 0,
+            "ingressBytes": 409600,
+            "authenticatedEgressBytes": 0,
+            "anonymousEgressBytes": 0,
+            "processingAttempts": 0
+          },
+          "coarseReserved": 4,
+          "allPoliciesAvailable": 8,
+          "allSlotsAvailable": 13,
+          "allCleanupEntriesAvailable": 2,
+          "productRows": 0,
+          "providerZero": "NOT_PROVEN_BY_SQL"
+        },
+        "runtimeSdk": {
+          "total": 0,
+          "put": 0,
+          "head": 0,
+          "get": 0,
+          "delete": 0,
+          "other": 0,
+          "overflow": false,
+          "unknown": false
+        },
+        "runtimeOriginalProviderClosed": true,
+        "operatorAbsenceSdk": {
+          "total": 2,
+          "put": 0,
+          "head": 2,
+          "get": 0,
+          "delete": 0,
+          "other": 0,
+          "overflow": false,
+          "unknown": false
+        },
+        "operatorExactKeysAbsent": 2,
+        "operatorOriginalProviderClosed": true,
+        "globalProviderZero": false,
+        "globalScan": false,
+        "providerWrites": false,
+        "sqlWrites": false,
+        "retentionChanged": false,
+        "pgState": "CLOSED",
+        "scope": "FOUR_FIXED_NEGATIVE_REQUESTS_PLUS_ONE_COARSE_EXHAUSTION_AND_TWO_LITERAL_KEYS_NOT_FULL_PHASE_ACCEPTANCE",
+        "runtimeAcceptance": "FOUR_FIXED_CASES_PLUS_ONE_COARSE_POST_EXHAUSTION_ONLY",
+        "actualHttpRequests": 5,
+        "coarseReservations": 4,
+        "coarsePostExhaustion": {
+          "kind": "UAT_COARSE_POST_EXHAUSTION_SQL_UNCHANGED",
+          "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+          "index": 4,
+          "counters": {
+            "authenticatedRequests": 4,
+            "anonymousRequests": 0,
+            "ingressBytes": 409600,
+            "authenticatedEgressBytes": 0,
+            "anonymousEgressBytes": 0,
+            "processingAttempts": 0
+          },
+          "coarseReserved": 4,
+          "additionalCharges": 0,
+          "productRows": 0,
+          "scope": "FIFTH_REQUEST_REJECTED_AFTER_FOUR_COARSE_POST_RESERVATIONS_ONLY"
+        },
+        "phase30Acceptance": false,
+        "observedAt": "2026-12-14T04:58:04.036Z"
+      },
+      "finalRunReadback": {
+        "kind": "UAT_EXACT_RUN_READBACK",
+        "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+        "state": [
+          {
+            "run_state": "CLOSED",
+            "expired": true,
+            "control_state": "CONSUMED",
+            "consumed_at": "2026-12-14T04:50:54.843Z"
+          }
+        ],
+        "owned": {
+          "attachments": 0,
+          "objects": 0,
+          "cleanup_jobs": 0
+        },
+        "sessions": [
+          {
+            "id": "69ef54fb-9e9b-4716-be53-9fac7a79956d",
+            "revoked": true,
+            "expired": true
+          }
+        ],
+        "attempts": [
+          {
+            "state": "AVAILABLE",
+            "count": 4
+          },
+          {
+            "state": "RESERVED",
+            "count": 4
+          }
+        ],
+        "operations": [],
+        "attachmentStates": [],
+        "producerLeases": [],
+        "observedAt": "2026-12-14T04:58:05.228Z",
+        "pgState": "CLOSED"
+      },
+      "originalRuntimeClosed": {
+        "kind": "DIAGNOSTIC_RUNTIME_CLOSED",
+        "scope": "OWNED_DIAGNOSTIC_WAITING_CLOSED",
+        "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+        "waitingNonce": "cd15244b-b0c4-4b85-894e-46b903e70a2d",
+        "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "manifestSha256": "434e8a7452d8e97cf3d8849903f0b8d483d969f058be2898989cfc523090bdf8"
+      },
+      "providerClosed": {
+        "kind": "DIAGNOSTIC_PROVIDER_CLOSED",
+        "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+        "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "manifestSha256": "434e8a7452d8e97cf3d8849903f0b8d483d969f058be2898989cfc523090bdf8",
+        "scope": "PROVIDER_ONLY_NOT_APPLICATION_SQL_OR_REMOTE_ABSENCE",
+        "originalClosureInspected": true,
+        "state": "CLOSED",
+        "sdk": {
+          "total": 0,
+          "put": 0,
+          "head": 0,
+          "get": 0,
+          "delete": 0,
+          "other": 0,
+          "overflow": false,
+          "unknown": false
+        },
+        "operations": {
+          "state": "KNOWN_OPERATION_TASKS_SETTLED",
+          "pendingTasks": 0,
+          "pendingBodies": 0
+        },
+        "transport": {
+          "state": "CLOSED",
+          "pendingOriginalTasks": 0,
+          "requestsCreated": 0,
+          "socketsCreated": 0,
+          "liveRequests": 0,
+          "liveSockets": 0
+        }
+      },
+      "sourceLifecycle": {
+        "status": "COMPLETE_GIT_SOURCE_ONLY",
+        "pr": 198,
+        "head": "28ec59a28242f32cd5c22550e1276d109673dcce",
+        "merge": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "tree": "3fcf06f2a2514cc3d91f8af6518ad0a43b1eff3b",
+        "reviewedAndMergedTreesEqual": true,
+        "prCi": {
+          "pr": 198,
+          "head": "28ec59a28242f32cd5c22550e1276d109673dcce",
+          "base": "e84304f081f1d6b128812aa0463d1d454763113d",
+          "qualityRun": 49198880745,
+          "qualityJob": 151351408509,
+          "ci": {
+            "jobs": [
+              {
+                "id": 151351408509,
+                "name": "quality",
+                "status": "completed",
+                "conclusion": "success",
+                "run_id": 49198880745,
+                "logs_url": null,
+                "steps": [
+                  {
+                    "name": "Set up job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 1
+                  },
+                  {
+                    "name": "Initialize containers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 2
+                  },
+                  {
+                    "name": "Check out source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 3
+                  },
+                  {
+                    "name": "Set up Node.js",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 4
+                  },
+                  {
+                    "name": "Install dependencies",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 5
+                  },
+                  {
+                    "name": "Deployment shell validation",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 6
+                  },
+                  {
+                    "name": "Deployment safety tests",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 7
+                  },
+                  {
+                    "name": "Isolated Linux accepted-connection ownership tests",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 8
+                  },
+                  {
+                    "name": "Isolated Linux original-process feasibility proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 9
+                  },
+                  {
+                    "name": "Isolated Linux fixed-command observation experiment",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 10
+                  },
+                  {
+                    "name": "Lint",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 11
+                  },
+                  {
+                    "name": "Type check",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 12
+                  },
+                  {
+                    "name": "Native packaging and TEST target guards",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 13
+                  },
+                  {
+                    "name": "Package checksum-pinned TEST native processors",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 14
+                  },
+                  {
+                    "name": "Isolated preflight cost measurement - no native execution",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 15
+                  },
+                  {
+                    "name": "Isolated audit-only write-first experiment and complete fault proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 16
+                  },
+                  {
+                    "name": "Preserve isolated audit-write-first evidence",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 17
+                  },
+                  {
+                    "name": "Explicit source-pinned broker package and ABI inspection",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 18
+                  },
+                  {
+                    "name": "Isolated original pinned GNU Time observation",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 19
+                  },
+                  {
+                    "name": "Original parent source port and native child proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 20
+                  },
+                  {
+                    "name": "Original GNUtime source and normalized output custody",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 21
+                  },
+                  {
+                    "name": "Pinned native proc FD seek and reopen compatibility",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 22
+                  },
+                  {
+                    "name": "Package original Node worker custodian as runner",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 23
+                  },
+                  {
+                    "name": "Original controlled Node worker custody",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 24
+                  },
+                  {
+                    "name": "Connected original whole-video worker and ten native commands",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 25
+                  },
+                  {
+                    "name": "Unit tests",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 26
+                  },
+                  {
+                    "name": "Bounded native video repeatability",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 27
+                  },
+                  {
+                    "name": "End-to-end tests",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 28
+                  },
+                  {
+                    "name": "Prepare ephemeral PostgreSQL18 baseline extensions",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 29
+                  },
+                  {
+                    "name": "Owned PostgreSQL18 with actual pinned VIDEO native originals",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 30
+                  },
+                  {
+                    "name": "Export diagnostic processor resource descriptor (consistency only)",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 31
+                  },
+                  {
+                    "name": "Preserve diagnostic resource descriptor for independent operator review",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 32
+                  },
+                  {
+                    "name": "Build",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 33
+                  },
+                  {
+                    "name": "Actual clean-Node diagnostic COLD import",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 34
+                  },
+                  {
+                    "name": "Stage already-reviewed pinned application for PM2 rehearsal",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 35
+                  },
+                  {
+                    "name": "Representative isolated PM2 launch, resurrection and recovery",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 36
+                  },
+                  {
+                    "name": "Preserve sanitized PM2 rehearsal and public test-tool lock",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 37
+                  },
+                  {
+                    "name": "PostgreSQL18 study-group transaction proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 38
+                  },
+                  {
+                    "name": "PostgreSQL18 reviewed Library relation proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 39
+                  },
+                  {
+                    "name": "PostgreSQL18 connection transactions and notification privacy",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 40
+                  },
+                  {
+                    "name": "PostgreSQL18 Community acceptance and notification privacy",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 41
+                  },
+                  {
+                    "name": "Attachment TEST connection guards",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 42
+                  },
+                  {
+                    "name": "PostgreSQL18 attachment ownership and lifecycle proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 43
+                  },
+                  {
+                    "name": "Security audit",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 44
+                  },
+                  {
+                    "name": "Production dependency audit",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 45
+                  },
+                  {
+                    "name": "Post Set up Node.js",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 88
+                  },
+                  {
+                    "name": "Post Check out source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 89
+                  },
+                  {
+                    "name": "Stop containers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 90
+                  },
+                  {
+                    "name": "Complete job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 91
+                  }
+                ]
+              },
+              {
+                "id": 151351408839,
+                "name": "api-cpu-capture-pinned-smoke",
+                "status": "completed",
+                "conclusion": "success",
+                "run_id": 49198880745,
+                "logs_url": null,
+                "steps": [
+                  {
+                    "name": "Set up job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 1
+                  },
+                  {
+                    "name": "Check out source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 2
+                  },
+                  {
+                    "name": "Set up actual TEST runtime Node.js",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 3
+                  },
+                  {
+                    "name": "Verify same-isolate inspector coexistence without database or dependencies",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 4
+                  },
+                  {
+                    "name": "Post Set up actual TEST runtime Node.js",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 7
+                  },
+                  {
+                    "name": "Post Check out source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 8
+                  },
+                  {
+                    "name": "Complete job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 9
+                  }
+                ]
+              },
+              {
+                "id": 151357882711,
+                "name": "production",
+                "status": "completed",
+                "conclusion": "skipped",
+                "run_id": 49198880745,
+                "logs_url": null,
+                "steps": null
+              }
+            ]
+          },
+          "reproductionRun": 49198880806,
+          "reproductionJobs": {
+            "jobs": [
+              {
+                "id": 151351408357,
+                "name": "Isolated Linux build (1)",
+                "status": "completed",
+                "conclusion": "success",
+                "run_id": 49198880806,
+                "logs_url": null,
+                "steps": [
+                  {
+                    "name": "Set up job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 1
+                  },
+                  {
+                    "name": "Check out report helpers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 2
+                  },
+                  {
+                    "name": "Check out exact Production source into isolated directory",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 3
+                  },
+                  {
+                    "name": "Set up observed Production runtime Node version",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 4
+                  },
+                  {
+                    "name": "Pin observed npm version and verify source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 5
+                  },
+                  {
+                    "name": "Build without Production secrets or database access",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 6
+                  },
+                  {
+                    "name": "Compare complete artifact hashes without approving provenance",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 7
+                  },
+                  {
+                    "name": "Preserve comparison report and exact fresh build",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 8
+                  },
+                  {
+                    "name": "Post Set up observed Production runtime Node version",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 14
+                  },
+                  {
+                    "name": "Post Check out exact Production source into isolated directory",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 15
+                  },
+                  {
+                    "name": "Post Check out report helpers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 16
+                  },
+                  {
+                    "name": "Complete job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 17
+                  }
+                ]
+              },
+              {
+                "id": 151351408645,
+                "name": "Isolated Linux build (2)",
+                "status": "completed",
+                "conclusion": "success",
+                "run_id": 49198880806,
+                "logs_url": null,
+                "steps": [
+                  {
+                    "name": "Set up job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 1
+                  },
+                  {
+                    "name": "Check out report helpers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 2
+                  },
+                  {
+                    "name": "Check out exact Production source into isolated directory",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 3
+                  },
+                  {
+                    "name": "Set up observed Production runtime Node version",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 4
+                  },
+                  {
+                    "name": "Pin observed npm version and verify source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 5
+                  },
+                  {
+                    "name": "Build without Production secrets or database access",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 6
+                  },
+                  {
+                    "name": "Compare complete artifact hashes without approving provenance",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 7
+                  },
+                  {
+                    "name": "Preserve comparison report and exact fresh build",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 8
+                  },
+                  {
+                    "name": "Post Set up observed Production runtime Node version",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 14
+                  },
+                  {
+                    "name": "Post Check out exact Production source into isolated directory",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 15
+                  },
+                  {
+                    "name": "Post Check out report helpers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 16
+                  },
+                  {
+                    "name": "Complete job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 17
+                  }
+                ]
+              }
+            ]
+          },
+          "reproductionScope": "FIXED_HISTORICAL_SOURCE_9f1d6b50dd5d33d312feba0fa23fa4d1e2d46682_NOT_CURRENT_TEST_ARTIFACT_REPRODUCTION",
+          "logSummary": [
+            "2026-12-14T02:33:43.2893352Z ? actual connected original whole video whole-profile (1288.369544ms)",
+            "2026-12-14T02:33:43.2897566Z ? actual connected original whole video whole-profile-denied (487.680791ms)",
+            "2026-12-14T02:33:43.2900868Z ? actual connected original whole video whole-profile-late (515.815458ms)",
+            "2026-12-14T02:36:08.0669004Z Test Suites: 367 passed, 367 total",
+            "2026-12-14T02:36:08.0669433Z Tests:       3785 passed, 3785 total",
+            "2026-12-14T02:36:22.5321632Z Test Suites: 1 passed, 1 total",
+            "2026-12-14T02:36:22.5322024Z Tests:       28 passed, 28 total",
+            "2026-12-14T02:36:36.3580607Z Test Suites: 1 passed, 1 total",
+            "2026-12-14T02:36:36.3580991Z Tests:       28 passed, 28 total",
+            "2026-12-14T02:36:50.2190371Z Test Suites: 1 passed, 1 total",
+            "2026-12-14T02:36:50.2190710Z Tests:       28 passed, 28 total",
+            "2026-12-14T02:37:23.3047694Z Test Suites: 28 passed, 28 total",
+            "2026-12-14T02:37:23.3048096Z Tests:       226 passed, 226 total",
+            "2026-12-14T02:38:36.9487797Z Test Suites: 2 passed, 2 total",
+            "2026-12-14T02:38:36.9488306Z Tests:       26 passed, 26 total",
+            "2026-12-14T02:38:44.5206532Z Test Suites: 1 passed, 1 total",
+            "2026-12-14T02:38:44.5206998Z Tests:       6 passed, 6 total",
+            "2026-12-14T02:39:19.8261859Z Test Suites: 10 passed, 10 total",
+            "2026-12-14T02:39:19.8262325Z Tests:       162 passed, 162 total",
+            "2026-12-14T02:39:37.2563203Z Test Suites: 3 passed, 3 total",
+            "2026-12-14T02:39:37.2563558Z Tests:       44 passed, 44 total",
+            "2026-12-14T02:47:48.0425343Z Test Suites: 47 passed, 47 total",
+            "2026-12-14T02:47:48.0426816Z Tests:       607 passed, 607 total",
+            "2026-12-14T02:47:50.0367049Z found 0 vulnerabilities"
+          ],
+          "merge": "HELD_UNTIL_SOURCE197_RUN74_CLOSED_CLEANED_AND_ORDINARY_RESTORED",
+          "phase30Acceptance": false
+        },
+        "postCi": {
+          "pr": 198,
+          "commit": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+          "qualityRun": 49203685314,
+          "qualityJob": 151366854932,
+          "ci": {
+            "jobs": [
+              {
+                "id": 151366854693,
+                "name": "api-cpu-capture-pinned-smoke",
+                "status": "completed",
+                "conclusion": "success",
+                "run_id": 49203685314,
+                "logs_url": null,
+                "steps": [
+                  {
+                    "name": "Set up job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 1
+                  },
+                  {
+                    "name": "Check out source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 2
+                  },
+                  {
+                    "name": "Set up actual TEST runtime Node.js",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 3
+                  },
+                  {
+                    "name": "Verify same-isolate inspector coexistence without database or dependencies",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 4
+                  },
+                  {
+                    "name": "Post Set up actual TEST runtime Node.js",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 7
+                  },
+                  {
+                    "name": "Post Check out source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 8
+                  },
+                  {
+                    "name": "Complete job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 9
+                  }
+                ]
+              },
+              {
+                "id": 151366854932,
+                "name": "quality",
+                "status": "completed",
+                "conclusion": "success",
+                "run_id": 49203685314,
+                "logs_url": null,
+                "steps": [
+                  {
+                    "name": "Set up job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 1
+                  },
+                  {
+                    "name": "Initialize containers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 2
+                  },
+                  {
+                    "name": "Check out source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 3
+                  },
+                  {
+                    "name": "Set up Node.js",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 4
+                  },
+                  {
+                    "name": "Install dependencies",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 5
+                  },
+                  {
+                    "name": "Deployment shell validation",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 6
+                  },
+                  {
+                    "name": "Deployment safety tests",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 7
+                  },
+                  {
+                    "name": "Isolated Linux accepted-connection ownership tests",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 8
+                  },
+                  {
+                    "name": "Isolated Linux original-process feasibility proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 9
+                  },
+                  {
+                    "name": "Isolated Linux fixed-command observation experiment",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 10
+                  },
+                  {
+                    "name": "Lint",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 11
+                  },
+                  {
+                    "name": "Type check",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 12
+                  },
+                  {
+                    "name": "Native packaging and TEST target guards",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 13
+                  },
+                  {
+                    "name": "Package checksum-pinned TEST native processors",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 14
+                  },
+                  {
+                    "name": "Isolated preflight cost measurement - no native execution",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 15
+                  },
+                  {
+                    "name": "Isolated audit-only write-first experiment and complete fault proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 16
+                  },
+                  {
+                    "name": "Preserve isolated audit-write-first evidence",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 17
+                  },
+                  {
+                    "name": "Explicit source-pinned broker package and ABI inspection",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 18
+                  },
+                  {
+                    "name": "Isolated original pinned GNU Time observation",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 19
+                  },
+                  {
+                    "name": "Original parent source port and native child proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 20
+                  },
+                  {
+                    "name": "Original GNUtime source and normalized output custody",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 21
+                  },
+                  {
+                    "name": "Pinned native proc FD seek and reopen compatibility",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 22
+                  },
+                  {
+                    "name": "Package original Node worker custodian as runner",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 23
+                  },
+                  {
+                    "name": "Original controlled Node worker custody",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 24
+                  },
+                  {
+                    "name": "Connected original whole-video worker and ten native commands",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 25
+                  },
+                  {
+                    "name": "Unit tests",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 26
+                  },
+                  {
+                    "name": "Bounded native video repeatability",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 27
+                  },
+                  {
+                    "name": "End-to-end tests",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 28
+                  },
+                  {
+                    "name": "Prepare ephemeral PostgreSQL18 baseline extensions",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 29
+                  },
+                  {
+                    "name": "Owned PostgreSQL18 with actual pinned VIDEO native originals",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 30
+                  },
+                  {
+                    "name": "Export diagnostic processor resource descriptor (consistency only)",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 31
+                  },
+                  {
+                    "name": "Preserve diagnostic resource descriptor for independent operator review",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 32
+                  },
+                  {
+                    "name": "Build",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 33
+                  },
+                  {
+                    "name": "Actual clean-Node diagnostic COLD import",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 34
+                  },
+                  {
+                    "name": "Stage already-reviewed pinned application for PM2 rehearsal",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 35
+                  },
+                  {
+                    "name": "Representative isolated PM2 launch, resurrection and recovery",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 36
+                  },
+                  {
+                    "name": "Preserve sanitized PM2 rehearsal and public test-tool lock",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 37
+                  },
+                  {
+                    "name": "PostgreSQL18 study-group transaction proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 38
+                  },
+                  {
+                    "name": "PostgreSQL18 reviewed Library relation proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 39
+                  },
+                  {
+                    "name": "PostgreSQL18 connection transactions and notification privacy",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 40
+                  },
+                  {
+                    "name": "PostgreSQL18 Community acceptance and notification privacy",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 41
+                  },
+                  {
+                    "name": "Attachment TEST connection guards",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 42
+                  },
+                  {
+                    "name": "PostgreSQL18 attachment ownership and lifecycle proof",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 43
+                  },
+                  {
+                    "name": "Security audit",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 44
+                  },
+                  {
+                    "name": "Production dependency audit",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 45
+                  },
+                  {
+                    "name": "Post Set up Node.js",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 88
+                  },
+                  {
+                    "name": "Post Check out source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 89
+                  },
+                  {
+                    "name": "Stop containers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 90
+                  },
+                  {
+                    "name": "Complete job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 91
+                  }
+                ]
+              },
+              {
+                "id": 151373512464,
+                "name": "production",
+                "status": "completed",
+                "conclusion": "skipped",
+                "run_id": 49203685314,
+                "logs_url": null,
+                "steps": null
+              }
+            ]
+          },
+          "reproductionRun": 49203685239,
+          "reproductionJobs": {
+            "jobs": [
+              {
+                "id": 151366854434,
+                "name": "Isolated Linux build (2)",
+                "status": "completed",
+                "conclusion": "success",
+                "run_id": 49203685239,
+                "logs_url": null,
+                "steps": [
+                  {
+                    "name": "Set up job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 1
+                  },
+                  {
+                    "name": "Check out report helpers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 2
+                  },
+                  {
+                    "name": "Check out exact Production source into isolated directory",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 3
+                  },
+                  {
+                    "name": "Set up observed Production runtime Node version",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 4
+                  },
+                  {
+                    "name": "Pin observed npm version and verify source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 5
+                  },
+                  {
+                    "name": "Build without Production secrets or database access",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 6
+                  },
+                  {
+                    "name": "Compare complete artifact hashes without approving provenance",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 7
+                  },
+                  {
+                    "name": "Preserve comparison report and exact fresh build",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 8
+                  },
+                  {
+                    "name": "Post Set up observed Production runtime Node version",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 14
+                  },
+                  {
+                    "name": "Post Check out exact Production source into isolated directory",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 15
+                  },
+                  {
+                    "name": "Post Check out report helpers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 16
+                  },
+                  {
+                    "name": "Complete job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 17
+                  }
+                ]
+              },
+              {
+                "id": 151366854742,
+                "name": "Isolated Linux build (1)",
+                "status": "completed",
+                "conclusion": "success",
+                "run_id": 49203685239,
+                "logs_url": null,
+                "steps": [
+                  {
+                    "name": "Set up job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 1
+                  },
+                  {
+                    "name": "Check out report helpers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 2
+                  },
+                  {
+                    "name": "Check out exact Production source into isolated directory",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 3
+                  },
+                  {
+                    "name": "Set up observed Production runtime Node version",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 4
+                  },
+                  {
+                    "name": "Pin observed npm version and verify source",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 5
+                  },
+                  {
+                    "name": "Build without Production secrets or database access",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 6
+                  },
+                  {
+                    "name": "Compare complete artifact hashes without approving provenance",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 7
+                  },
+                  {
+                    "name": "Preserve comparison report and exact fresh build",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 8
+                  },
+                  {
+                    "name": "Post Set up observed Production runtime Node version",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 14
+                  },
+                  {
+                    "name": "Post Check out exact Production source into isolated directory",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 15
+                  },
+                  {
+                    "name": "Post Check out report helpers",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 16
+                  },
+                  {
+                    "name": "Complete job",
+                    "status": "completed",
+                    "conclusion": "success",
+                    "number": 17
+                  }
+                ]
+              }
+            ]
+          },
+          "reproductionScope": "FIXED_HISTORICAL_SOURCE_9f1d6b50dd5d33d312feba0fa23fa4d1e2d46682_NOT_CURRENT_TEST_ARTIFACT_REPRODUCTION",
+          "logSummary": [
+            "2026-12-14T03:13:01.1723895Z 20 moderate severity vulnerabilities",
+            "2026-12-14T03:18:08.1820596Z Test Suites: 367 passed, 367 total",
+            "2026-12-14T03:18:08.1821005Z Tests:       3785 passed, 3785 total",
+            "2026-12-14T03:18:22.5063580Z Test Suites: 1 passed, 1 total",
+            "2026-12-14T03:18:22.5063954Z Tests:       28 passed, 28 total",
+            "2026-12-14T03:18:36.1463683Z Test Suites: 1 passed, 1 total",
+            "2026-12-14T03:18:36.1463967Z Tests:       28 passed, 28 total",
+            "2026-12-14T03:18:49.8478875Z Test Suites: 1 passed, 1 total",
+            "2026-12-14T03:18:49.8479131Z Tests:       28 passed, 28 total",
+            "2026-12-14T03:19:22.8858999Z Test Suites: 28 passed, 28 total",
+            "2026-12-14T03:19:22.8859438Z Tests:       226 passed, 226 total",
+            "2026-12-14T03:20:36.9111867Z Test Suites: 2 passed, 2 total",
+            "2026-12-14T03:20:36.9112305Z Tests:       26 passed, 26 total",
+            "2026-12-14T03:20:44.4166719Z Test Suites: 1 passed, 1 total",
+            "2026-12-14T03:20:44.4167405Z Tests:       6 passed, 6 total",
+            "2026-12-14T03:21:18.1009012Z Test Suites: 10 passed, 10 total",
+            "2026-12-14T03:21:18.1009431Z Tests:       162 passed, 162 total",
+            "2026-12-14T03:21:35.1087528Z Test Suites: 3 passed, 3 total",
+            "2026-12-14T03:21:35.1087978Z Tests:       44 passed, 44 total",
+            "2026-12-14T03:29:44.5520656Z Test Suites: 47 passed, 47 total",
+            "2026-12-14T03:29:44.5521154Z Tests:       607 passed, 607 total",
+            "2026-12-14T03:29:45.7370741Z 20 moderate severity vulnerabilities",
+            "2026-12-14T03:29:46.1010730Z found 0 vulnerabilities"
+          ],
+          "phase30Acceptance": false
+        },
+        "primaryHead": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "primaryClean": true,
+        "productionMain": "feae4e2c186795f1b1a4034e84f3fccd86330906",
+        "cleanup": {
+          "remoteBranchDeleted": true,
+          "localBranchDeleted": true,
+          "worktreeRemoved": true,
+          "refsPruned": true,
+          "uniqueUnmergedCommits": 0,
+          "nodeModulesJunctionRemovedWithoutFollowing": true
+        },
+        "runtime": "NOT_RUN_FOR_SOURCE198",
+        "latencyRemedy": false,
+        "phase30Acceptance": false,
+        "observedAt": "2026-12-14T03:30:43.199Z"
+      },
+      "archive": {
+        "directory": "phase30-uat-media/runs/ef683bdc-b265-4ff8-a830-16801ceea520",
+        "indexSha256": "56764cb3fec3c0836c1051952b31446a3a53b9d11309fb2a5d1feaddf3e19d8a",
+        "files": [
+          {
+            "name": "attempt-summary.json",
+            "bytes": 7248,
+            "sha256": "275469f80b4bd57495accd56ce890a6c0878988018d1be4e2e3ed3ceab1fc7b2",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "boot.json",
+            "bytes": 503,
+            "sha256": "36ffa8421c9340983358ad44bbf7c0e5615d6a50028791957bfbb36978b1017f",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "closed.json",
+            "bytes": 344,
+            "sha256": "a19d8fc0c0fa798c0ad2d76e4adb77fd7ba3bfaf1dee1897f8e3a0af710d3acd",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "diagnostic-deployment-observation.json",
+            "bytes": 347,
+            "sha256": "8fea4cda914505eb88c5dfb55a4a10ff1b3a8cbdc2a57646779d7abcdbf83a33",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "diagnostic-settings-observation.json",
+            "bytes": 213,
+            "sha256": "b067bc63506e5dce72488b4f9600bd947f5dbf2c8e9d6d666e52a84503835bb5",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "http-ready-observation.json",
+            "bytes": 838,
+            "sha256": "77367a950637b23f77c5196f406783d74ee8c7f6871b029809dd416dbcb9481f",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "http-results.jsonl",
+            "bytes": 5842,
+            "sha256": "78842a8a13eb5a1320c8ed2b8a51f364e726db0821d96635692a8f7e8421bbdd",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "inputs.json",
+            "bytes": 4260,
+            "sha256": "77c237f4c8dbcf35229fa7761603f4fcea475a8bb306e0afc16700be986135cc",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "live-manifest.json",
+            "bytes": 7795,
+            "sha256": "434e8a7452d8e97cf3d8849903f0b8d483d969f058be2898989cfc523090bdf8",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "native-exit-observation.json",
+            "bytes": 200,
+            "sha256": "aabf15a9964ad9105250f4b6e6cb24b1125ae73fef957d8fd6b923368e524f8f",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "negative-case-0-ledger.json",
+            "bytes": 13235,
+            "sha256": "c3dbd439d9b2ea3c141a8d572ef6f80201590f0f1e87e62c3c1761cd41395ad1",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "negative-case-1-ledger.json",
+            "bytes": 13290,
+            "sha256": "2e3e456e513bed3751b6945c12f95b5a96e58c9eb9ef2e7f865898eea2ee01fb",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "negative-case-2-ledger.json",
+            "bytes": 13345,
+            "sha256": "d03d1d46812ee1f0bf19d0545d2ce8ffaa0df04b566d0311c083211e5c4f6ca4",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "negative-case-3-ledger.json",
+            "bytes": 13400,
+            "sha256": "01f12a85c7f7d0c3b29f948073dc13a4f70c8963b960c65183adf4435be57c3f",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "negative-exhaustion-http.json",
+            "bytes": 1331,
+            "sha256": "aaf956d98d24c327c8d0ea7ce80ce66f37d973e51f0a5da24361dd11e28d651c",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "negative-exhaustion-ledger.json",
+            "bytes": 13400,
+            "sha256": "f278126bc5e9addbd9e46311c3d32172a094a890c792800269ddb54874671fa1",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "negative-exhaustion-proof.json",
+            "bytes": 472,
+            "sha256": "50731525f0bfa21938a74fde9e97e95a9c6cbd09efef06ae9f4d2e27c4ea4913",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "negative-post-expiry-proof.json",
+            "bytes": 2249,
+            "sha256": "8a45ef88267925a06ff31127552fcd4ffaee188d690a1cc78f15ae74697634cd",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "negative-pre-expiry-snapshot.json",
+            "bytes": 13399,
+            "sha256": "6b99d15931d7e19086bcebe98c8c2ac0a514da58b9fc0813a7771ad35d72ade5",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "observed-build-log.json",
+            "bytes": 238,
+            "sha256": "e08beb3012780c7d7ee7312dc8965cd34672f637e628aa1f12afaaba83a9507f",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-capture-log.cjs",
+            "bytes": 2632,
+            "sha256": "90d3399ccd9b45f4c43bc08e3aaeb9185756e5c7998d7eb82610cd58cf36912d",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-coarse-exhaustion-adoption.json",
+            "bytes": 709,
+            "sha256": "2b42806acf4f05a64f5e7d749c68a926386f785e1a284dacbe9cf343304c9531",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-coarse-exhaustion-cold-proof.cjs",
+            "bytes": 2151,
+            "sha256": "49d8f3871d5f5c1c303265458af4cc781d22b967b1d6dfb30b9bae93186a97f8",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-coarse-exhaustion-prepare.cjs",
+            "bytes": 3627,
+            "sha256": "e6ef6b1bcfb230d1bb1bfdc424a1bb64c4a3a2107bbd9c90d545d37734dcf50c",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-coarse-exhaustion-root-review.cjs",
+            "bytes": 3843,
+            "sha256": "595c41a40d507ae1e9b0731a12a50008a6aca061cbc69a4b48bb1dd268e789e7",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-coarse-exhaustion-root-review.json",
+            "bytes": 6218,
+            "sha256": "940cc1af724f2304674ef21c7d5336fb2c5b4a3008707ab775cd2ac3e111da55",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-coarse-exhaustion-session.candidate.cjs",
+            "bytes": 15147,
+            "sha256": "81fd3cc3aceaf7e774f7fcccb4f0b3a536e68cee259af089dfcf3a22f882fdd9",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/closed-cases.cjs",
+            "bytes": 12925,
+            "sha256": "639fb2885c6b91b647e33c9154fb1a30de7570d32de5862618560b65679d2ee5",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/closed-cases.test.cjs",
+            "bytes": 4119,
+            "sha256": "1cfe679672da719eaff0e7d4374ef4155e763b834ee0acfd3789d2b5d6e7c077",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/cold-plan-proof.json",
+            "bytes": 855,
+            "sha256": "4a5e70cd4a94ac78cde17fbe95af146a5d4f8463b25b11c8c72a5ae3a14380a6",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/exhausted-post.cjs",
+            "bytes": 6881,
+            "sha256": "d93d463b00f4a7ebec07563d629fd2e31748e4de2b7e8e5c2683dac3ac5c76b7",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/exhausted-post.test.cjs",
+            "bytes": 6920,
+            "sha256": "08e050f6f65cc5cbbdcb885a3e4158fdae12860feb0f7ea997c07dca9b225ed9",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/ledger-proof.test.cjs",
+            "bytes": 2148,
+            "sha256": "f286424ec7f561d10ee364427f879089a4ead751d8ce577ad90c90583567a4e7",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/operator-driver.candidate.cjs",
+            "bytes": 6687,
+            "sha256": "ad7458d761fd889700f80ef0fe0720301d8aa451e3db0edeb3eab1d320095cf6",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/operator-driver.test.cjs",
+            "bytes": 7534,
+            "sha256": "331807a528b5a60465df0a8f2cd0dbde1296862fd4abb981edf79d62d86b0eee",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/original-post-transport.cjs",
+            "bytes": 4069,
+            "sha256": "46a0b8c509f39a5701e638470d8fe2e343d1a6a688d1f762c4c6119f45d18662",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/original-post-transport.test.cjs",
+            "bytes": 3727,
+            "sha256": "783e25be08b941019fe473663704fba8d9a3700fc0ade9eaf49b07941b57a5a9",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/plan/inert-model.json",
+            "bytes": 10470,
+            "sha256": "2d154949a5c287a7866209833a2d9169d3c54de070dcba60bda5766b5178d814",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/plan/inputs.json",
+            "bytes": 3977,
+            "sha256": "94fcd98252eabdf5487a1979b33f174288d7730b4bdf8139a2c48e9dc66d6d92",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/preparation-proof.json",
+            "bytes": 2803,
+            "sha256": "08c4dcb28906dd2f619faf8a22c8e9838e8edb94700c17d11045a23810239b37",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/read-only-snapshot.cjs",
+            "bytes": 5931,
+            "sha256": "70a73a4ae08f0f4516601e7b9051774c914fa1d8ef7e2b47b063978056aef0aa",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/read-only-snapshot.test.cjs",
+            "bytes": 3787,
+            "sha256": "8db145378adbf278b842e76e299639e5f89298d56b30387414d674813c3a38a7",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/README.md",
+            "bytes": 2956,
+            "sha256": "e7755a4ca3bcf2e6c15d851af700e0c96c7ff5bed89b2b706e2db53abb16b965",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/session-boundary.test.cjs",
+            "bytes": 7026,
+            "sha256": "9318a33a9f0b8c9a3d9a8dfb00d8066c1bdf109dabcf065b43588b265ba41a47",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/test-fixtures.cjs",
+            "bytes": 3242,
+            "sha256": "fce1c9015bc9ebd12a5df7069f89df4020ae569542bffaaf095bc51a37dee7a7",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/verify-closed-evidence.candidate.cjs",
+            "bytes": 5534,
+            "sha256": "4012edcf58f081adeff5091548e6acabb03dad451da3976bad6cf85aa5f83631",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-coarse-exhaustion/verify-closed-evidence.test.cjs",
+            "bytes": 7829,
+            "sha256": "0ff66461c4b3e2a4680cea34280cd6b927badfeb2642a89895829da0fa556c69",
+            "scope": "REVIEWED_OPERATOR_BYTES_USED_OR_INERT_TESTS_NOT_RUNTIME_EVIDENCE"
+          },
+          {
+            "name": "phase30-provider-closure-root-review.json",
+            "bytes": 2431,
+            "sha256": "f7e34a712f150584c81b321074b9a4399020f9cd9f7533496be9c6b0c03e6390",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-provider-closure-staged-proof.json",
+            "bytes": 1901,
+            "sha256": "45bbda409b8d4b6c889ecbfcb8b66d673d7782cfef336c7964b43291d7fdb385",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-run75-workspace-lifecycle.json",
+            "bytes": 10058,
+            "sha256": "7f88f46e8ad2c25bfc92b4408aabe755f3b507fcc75e6c988e00382afc20e78c",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-source198-cleanup.cjs",
+            "bytes": 5116,
+            "sha256": "8c85888f8b4fd7717fb9c76397160f1870596d21543cb00cf7c87e9a41821dc3",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-source198-lifecycle.json",
+            "bytes": 39180,
+            "sha256": "2a1b37f34535fdedf15a6a2754b92f2edd0d6e7a2748de6374427492f683e389",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-source198-merge-checkpoint.json",
+            "bytes": 448,
+            "sha256": "af8405a09b77c7666a1b46be576851b375bdd75af6b59468356becbc4b4f4671",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-source198-ordinary-build.json",
+            "bytes": 220,
+            "sha256": "d081f20ca5ebd3e85ddeffd7a975443ca279a4af58ee041b3dfbeb48d5355f10",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-source198-ordinary-health.json",
+            "bytes": 281,
+            "sha256": "24ec2538b7259b4c8cbcc939124e69a17555fb2c1d7cd6561b5fa2bf5be75d6a",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-source198-ordinary-live.json",
+            "bytes": 1359,
+            "sha256": "1a97c41bdf839f07f65e35176f6a044a8fd6acd8b92fcd1114bfc12e3d364b09",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-source198-post-ci-proof.json",
+            "bytes": 11010,
+            "sha256": "2bf158503a8af81fff19bed5ad7fcfde48d8f9dc29d1f1b283180502b1e208a2",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-source198-pr-ci-proof.json",
+            "bytes": 18206,
+            "sha256": "53be5cb5381f6d2f60f76d605da8e8dcec9a84fff2c122182921727f520ebb2b",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-uat-command-verify.cjs",
+            "bytes": 6614,
+            "sha256": "11fdf89948c3086bb561a8694365602551419e8c9342750a994bb013988323e6",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-uat-control.cjs",
+            "bytes": 5973,
+            "sha256": "780268b3d9dc4a565bb68a07512b8094720dad37ea311432a19246cc1c507207",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-uat-health.cjs",
+            "bytes": 858,
+            "sha256": "88407ab6bdfff61074cf0a94e62f4504a007b2cfd4935802b4003187bc315c94",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-uat-http-ready.cjs",
+            "bytes": 3023,
+            "sha256": "bcec3cc102679a4bb62e001479d7f8344704ed56e0f5526404e2a9998637ba87",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-uat-readback.cjs",
+            "bytes": 3741,
+            "sha256": "2b480ea4537599aedd1f14622bd2d91be542a437718ee64ea876cb19fab4c569",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "phase30-uat-seal.cjs",
+            "bytes": 2223,
+            "sha256": "5dfa2cdb13f9e7c261a374ab07c0de3c9137ffbe4db9bc896f73865bcdba614d",
+            "scope": "FIXED_SOURCE_LIFECYCLE_OPERATOR_OR_SCOPE_PROOF"
+          },
+          {
+            "name": "pre-matrix-readback.json",
+            "bytes": 13175,
+            "sha256": "1fa580e2a1988b1a4ec5224acc7938f814704bd74f5f07791d2edb672b3ad9b5",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "promotion-observation.json",
+            "bytes": 901,
+            "sha256": "42f5299c4538c18d5e407f6e503f10cfbbfe6ea8175116dad781913c034bf918",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "provider-closed-observation.json",
+            "bytes": 649,
+            "sha256": "23041ae78f334dc1fd2b4964e1d6f1a6497029e3ff5202573657a1d6fe5dd881",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "restoration-build-observation.json",
+            "bytes": 220,
+            "sha256": "d081f20ca5ebd3e85ddeffd7a975443ca279a4af58ee041b3dfbeb48d5355f10",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "restoration-health-observation.json",
+            "bytes": 281,
+            "sha256": "e2054a37f7a1d4b359d7608352188ae6c6b9ed5be5e549cfa56f6d2d832c5212",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "restoration-observation.json",
+            "bytes": 1067,
+            "sha256": "dabf0f943b67343db6e22c7cc513a2942a70e67728e61c04ee2eb493f005561c",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "restoration-settings-observation.json",
+            "bytes": 319,
+            "sha256": "e778f0ada5f04be792fbfd2038e195d60e3b394db979eb9796049eb11fdd38c9",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "run-readback.json",
+            "bytes": 737,
+            "sha256": "5ac59e441f8952953693189c9f90438f1709dac9f665f6658f35563d30aac8b8",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "runtime-approval.json",
+            "bytes": 468,
+            "sha256": "909b9bbfebf4be6589072d7e584712a7492f35282ebc72ad3a50a43f16a22a6d",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "source-independent-preparation/inert-model.json",
+            "bytes": 10470,
+            "sha256": "2d154949a5c287a7866209833a2d9169d3c54de070dcba60bda5766b5178d814",
+            "scope": "STATIC_PRE_ADOPTION_SOURCE198_GRAPH_NOT_ACTUAL_SESSION_OR_DEPLOYMENT"
+          },
+          {
+            "name": "source-independent-preparation/inputs.json",
+            "bytes": 3977,
+            "sha256": "94fcd98252eabdf5487a1979b33f174288d7730b4bdf8139a2c48e9dc66d6d92",
+            "scope": "STATIC_PRE_ADOPTION_SOURCE198_GRAPH_NOT_ACTUAL_SESSION_OR_DEPLOYMENT"
+          },
+          {
+            "name": "source198/docs/handoffs/phase30-provider-closure-observation.md",
+            "bytes": 3107,
+            "sha256": "39a0bea8698913f529316343df35e5aff665b3f8e19b25c05f3720388e643c0e",
+            "scope": "FIXED_MERGED_SOURCE198_GIT_BLOB"
+          },
+          {
+            "name": "source198/src/attachments/test-admission/diagnostic-http-promotion.spec.ts",
+            "bytes": 31231,
+            "sha256": "1cdf25e991d3849d09fc0fb83d73f25251fcfdcfc14bb41d38c9d512054555ba",
+            "scope": "FIXED_MERGED_SOURCE198_GIT_BLOB"
+          },
+          {
+            "name": "source198/src/attachments/test-admission/diagnostic-http-runtime.ts",
+            "bytes": 35703,
+            "sha256": "edbe6e7d68f6f68ace6db57f40768d9c3760ae7a9e837b86cc02f9324da06157",
+            "scope": "FIXED_MERGED_SOURCE198_GIT_BLOB"
+          },
+          {
+            "name": "source198/src/attachments/test-admission/diagnostic-provider-closure.spec.ts",
+            "bytes": 5355,
+            "sha256": "eb52af087146f114cf8ef0aeeb8cd68af0e01f8a2174d1e7c268d44b6466d2c3",
+            "scope": "FIXED_MERGED_SOURCE198_GIT_BLOB"
+          },
+          {
+            "name": "source198/src/attachments/test-admission/diagnostic-provider-closure.ts",
+            "bytes": 4523,
+            "sha256": "19caec39e4fc3ea61b3d6a72f69b180461b404c35eca0226e3ec306b06b018c7",
+            "scope": "FIXED_MERGED_SOURCE198_GIT_BLOB"
+          },
+          {
+            "name": "start-command.txt",
+            "bytes": 2982,
+            "sha256": "66b2978798feb4d1ebfb209cbc74fe3383bad3d37f9c6f55bc78b9f352fc5de6",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          },
+          {
+            "name": "waiting.json",
+            "bytes": 478,
+            "sha256": "c4be07624b23646b6a7aa24166931113cc1ee8270d917bb2c8f3b2f0235fda2f",
+            "scope": "ACTUAL_FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_FULL_PHASE_ACCEPTANCE"
+          }
+        ]
+      }
     }
   ],
   "authPrerequisiteSourceLifecycle": {
@@ -72102,10 +74151,10 @@
     "branchCleanup": "REMOTE_AND_LOCAL_TEMPORARY_BRANCH_REMOVED"
   },
   "currentOrdinaryTest": {
-    "runId": "cb4a2446-6990-4c2b-a5fc-fe9cd9450b88",
+    "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
     "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
     "descriptorSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
-    "deploymentId": "dep-dcfmbrff3r2c739c5ut0",
+    "deploymentId": "dep-dcfnf05g1s2s73b81hm0",
     "status": "Deploy succeeded|Live",
     "duration": "1m 15s",
     "savedAndReloadedExact": true,
@@ -72126,10 +74175,10 @@
       "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
       "frame": "DENY",
       "nosniff": "nosniff",
-      "observedAt": "2026-12-14T03:45:24.199Z"
+      "observedAt": "2026-12-14T05:00:24.332Z"
     },
     "actualOrdinaryStartLogObserved": false,
-    "observedAt": "2026-12-14T03:46:02.831Z"
+    "observedAt": "2026-12-14T05:01:09.712Z"
   },
   "originalClockBridgeRemediation": {
     "pr": 169,
@@ -72240,13 +74289,13 @@
   },
   "nextRuntimeAction": {
     "status": "REMEDIATE_AND_RETEST",
-    "run75": "FOUR_FIXED_NEGATIVE_HTTP_SQL_PROVIDER_CLOSURE_AND_EXACT_ABSENCE_PASS",
-    "acceptedSubset": "FOUR_FIXED_NEGATIVE_HTTP_SQL_RUNTIME_PROVIDER_CLOSURE_AND_TWO_LITERAL_KEY_ABSENCE_CASES_ONLY",
+    "run76": "FOUR_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_HTTP_SQL_PROVIDER_AND_EXACT_ABSENCE_PASS",
+    "acceptedSubset": "FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_HTTP_SQL_RUNTIME_PROVIDER_CLOSURE_AND_TWO_LITERAL_KEY_ABSENCE_ONLY",
     "video": "SOURCE198_VIDEO_NOT_RUN; PREVIOUS_SOURCE197_RUN74_MEASURED_FAIL_UNRESOLVED; SIGKILL_CAUSE_NOT_PROVEN; LAZY_BOUNDARY_NOT_REACHED",
-    "required": "Implement and verify an evidence-backed VIDEO remedy preserving the original fixture, all ten checks, integrity/custody, whole15000ms deadline and caps. Independently complete remaining header/cancellation/exhaustion/expiry/rate/count/quota and restart/provider-failure recovery matrices. No unchanged VIDEO blind retry. Do not infer global storage absence or provider zero from SQL.",
+    "required": "Implement and verify an evidence-backed VIDEO remedy preserving the original fixture, all ten checks, integrity/custody, whole15000ms deadline and caps. Independently complete remaining header/cancellation/expiry/product-rate/count/quota and restart/provider-failure recovery matrices. No unchanged VIDEO blind retry. Do not infer global storage absence or provider zero from SQL.",
     "remaining002Groups": [
       "VIDEO_WHOLE_15S_AND_COMPLETE_RESOURCE_INTERFERENCE",
-      "OTHER_ACCOUNTING_HEADER_CANCELLATION_EXHAUSTION_EXPIRY_RATE_COUNT_QUOTA_GAPS",
+      "OTHER_ACCOUNTING_HEADER_CANCELLATION_EXPIRY_PRODUCT_RATE_COUNT_QUOTA_GAPS_COARSE_POST_EXHAUSTION_PASSED",
       "RESTART_PROVIDER_FAILURE_RECOVERY_GAPS"
     ],
     "downstream": "003-006_NOT_STARTED_RETAINED_DEPENDENCIES",
@@ -83257,6 +85306,100 @@
     "allPrior74AttemptsUnchanged": true,
     "archiveFiles": 73,
     "archiveIndexSha256": "83e077a010c66ea7077fe7ae065684ff8e6b5d0d484435cbba2bd59da7225228",
+    "runtimeSdkTotal": 0,
+    "operatorHeadOnly": 2,
+    "exactKeysAbsent": 2,
+    "retainedSql": {
+      "attachments": 0,
+      "objects": 0,
+      "cleanup_jobs": 0
+    },
+    "providerAndRuntimeOriginalClosed": true,
+    "sessionRevokedAndExpired": true,
+    "ordinaryRestoreVerified": true,
+    "ordinaryStartLog": "NOT_CAPTURED",
+    "videoAcceptance": false,
+    "phase30Acceptance": false
+  },
+  "previousRun76Render": {
+    "classification": "EXISTING_TEST_ONLY",
+    "service": "srv-dahnerh594qs73fp3420",
+    "branch": "dev",
+    "source": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+    "deployment": "dep-dcfmbrff3r2c739c5ut0",
+    "status": "LIVE_ORDINARY_SOURCE198_AFTER_RUN75_FOUR_FIXED_NEGATIVE_CASES_PASS",
+    "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "buildSourcePin": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+    "autoDeploy": false,
+    "restoreHealth": {
+      "status": 200,
+      "environment": "test",
+      "ok": true,
+      "cacheControl": null,
+      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+      "frame": "DENY",
+      "nosniff": "nosniff",
+      "observedAt": "2026-12-14T03:45:24.199Z"
+    },
+    "storageProvider": "r2",
+    "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
+    "activeDiagnosticRun": false,
+    "processorResourcesSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
+    "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs \"$RENDER_GIT_COMMIT\"",
+    "observedAt": "2026-12-14T03:46:02.831Z",
+    "observationScope": "FOUR_FIXED_CASES_ONLY_NOT_VIDEO_OR_FULL_PHASE_ACCEPTANCE",
+    "actualOrdinaryStartLogObserved": false
+  },
+  "previousRun76CurrentOrdinaryTest": {
+    "runId": "cb4a2446-6990-4c2b-a5fc-fe9cd9450b88",
+    "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+    "descriptorSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
+    "deploymentId": "dep-dcfmbrff3r2c739c5ut0",
+    "status": "Deploy succeeded|Live",
+    "duration": "1m 15s",
+    "savedAndReloadedExact": true,
+    "ordinaryCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "allFourFlagsFalse": true,
+    "planFree": true,
+    "planObservation": {
+      "monthlyUsd": 0,
+      "cpu": 0.1,
+      "memoryMiB": 512,
+      "actualCheckedFree": true
+    },
+    "health": {
+      "status": 200,
+      "environment": "test",
+      "ok": true,
+      "cacheControl": null,
+      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+      "frame": "DENY",
+      "nosniff": "nosniff",
+      "observedAt": "2026-12-14T03:45:24.199Z"
+    },
+    "actualOrdinaryStartLogObserved": false,
+    "observedAt": "2026-12-14T03:46:02.831Z"
+  },
+  "previousRun76NextRuntimeAction": {
+    "status": "REMEDIATE_AND_RETEST",
+    "run75": "FOUR_FIXED_NEGATIVE_HTTP_SQL_PROVIDER_CLOSURE_AND_EXACT_ABSENCE_PASS",
+    "acceptedSubset": "FOUR_FIXED_NEGATIVE_HTTP_SQL_RUNTIME_PROVIDER_CLOSURE_AND_TWO_LITERAL_KEY_ABSENCE_CASES_ONLY",
+    "video": "SOURCE198_VIDEO_NOT_RUN; PREVIOUS_SOURCE197_RUN74_MEASURED_FAIL_UNRESOLVED; SIGKILL_CAUSE_NOT_PROVEN; LAZY_BOUNDARY_NOT_REACHED",
+    "required": "Implement and verify an evidence-backed VIDEO remedy preserving the original fixture, all ten checks, integrity/custody, whole15000ms deadline and caps. Independently complete remaining header/cancellation/exhaustion/expiry/rate/count/quota and restart/provider-failure recovery matrices. No unchanged VIDEO blind retry. Do not infer global storage absence or provider zero from SQL.",
+    "remaining002Groups": [
+      "VIDEO_WHOLE_15S_AND_COMPLETE_RESOURCE_INTERFERENCE",
+      "OTHER_ACCOUNTING_HEADER_CANCELLATION_EXHAUSTION_EXPIRY_RATE_COUNT_QUOTA_GAPS",
+      "RESTART_PROVIDER_FAILURE_RECOVERY_GAPS"
+    ],
+    "downstream": "003-006_NOT_STARTED_RETAINED_DEPENDENCIES",
+    "phase30Acceptance": false
+  },
+  "run76Checkpoint": {
+    "status": "FOUR_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_HTTP_SQL_PROVIDER_AND_EXACT_ABSENCE_PASS",
+    "scope": "FOUR_FIXED_NEGATIVE_REQUESTS_PLUS_ONE_COARSE_EXHAUSTION_AND_TWO_LITERAL_KEYS_NOT_FULL_PHASE_ACCEPTANCE",
+    "allPrior75AttemptsUnchanged": true,
+    "archiveFiles": 82,
+    "archiveIndexSha256": "56764cb3fec3c0836c1051952b31446a3a53b9d11309fb2a5d1feaddf3e19d8a",
     "runtimeSdkTotal": 0,
     "operatorHeadOnly": 2,
     "exactKeysAbsent": 2,
