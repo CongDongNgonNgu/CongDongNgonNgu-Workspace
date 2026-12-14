@@ -37,8 +37,8 @@
     "service": "srv-dahnerh594qs73fp3420",
     "branch": "dev",
     "source": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
-    "deployment": "dep-dcfvmp5bedkc7391mfh0",
-    "status": "LIVE_ORDINARY_SOURCE201_AFTER_RUN82_TWO_FIXED_PARSER_HEADER_DENIALS",
+    "deployment": "dep-dcg13ta9lscs73afgv0g",
+    "status": "LIVE_ORDINARY_SOURCE201_AFTER_RUN85_NATIVE_UPLOAD_PASS_VIDEO_DEADLINE_FAILURE",
     "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
     "buildSourcePin": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
     "autoDeploy": false,
@@ -46,22 +46,18 @@
       "status": 200,
       "environment": "test",
       "ok": true,
-      "cacheControl": null,
-      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
-      "frame": "DENY",
-      "nosniff": "nosniff",
-      "observedAt": "2026-12-14T14:23:26.643Z"
+      "observedAt": "2026-12-14T15:59:30.859Z"
     },
     "storageProvider": "r2",
     "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
     "activeDiagnosticRun": false,
     "processorResourcesSha256": "79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f",
     "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs \"$RENDER_GIT_COMMIT\"",
-    "observedAt": "2026-12-14T14:24:23.381Z",
-    "observationScope": "TWO_PRE_AUTH_PARSER_HEADER_DENIALS_NOT_AUTH_PRODUCT_QUOTA_VIDEO_OR_FULL_PHASE_ACCEPTANCE",
-    "actualOrdinaryStartLogObserved": false,
+    "observedAt": "2026-12-14T16:01:31.541Z",
+    "observationScope": "FIXED_NATIVE_OPERATOR_UPLOAD_ONLY_WHOLE_VIDEO_AND_COMPLETE_RESOURCE_ACCEPTANCE_FAIL",
+    "actualOrdinaryStartLogObserved": true,
     "savedReadonlyReloadVerified": true,
-    "nestSuccessfullyStartedObserved": false
+    "nestSuccessfullyStartedObserved": true
   },
   "browser": {
     "health": "EARLIER_REAL_BROWSER_TEST_JSON_PASS_LATEST_RESTORE_HTTP_ONLY",
@@ -79009,6 +79005,258 @@
           }
         ]
       }
+    },
+    {
+      "run": 83,
+      "runId": "3ac7d975-9c03-4ba2-a459-ce5d60b41c5a",
+      "source": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
+      "descriptorSha256": "79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f",
+      "manifestSha256": "471078ebc702b17e04fafefcf5357b865df9183ab5c0c0988e25001b6ae523e6",
+      "result": "CLIENT_BODY_SENT_EVENT_THEN_TIMEOUT_NO_FINAL_UPLOAD_COARSE_COMMIT_VIDEO_NOT_REACHED",
+      "http": [
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video72-init",
+          "status": 201,
+          "state": "TEMPORARY",
+          "errorCode": null,
+          "durationMs": 1387,
+          "stage": null,
+          "elapsedMs": null
+        },
+        {
+          "kind": "UAT_CLIENT_UPLOAD_PROGRESS",
+          "operation": "video72-upload",
+          "status": null,
+          "state": null,
+          "errorCode": null,
+          "durationMs": null,
+          "stage": "CREATE",
+          "elapsedMs": 2
+        },
+        {
+          "kind": "UAT_CLIENT_UPLOAD_PROGRESS",
+          "operation": "video72-upload",
+          "status": null,
+          "state": null,
+          "errorCode": null,
+          "durationMs": null,
+          "stage": "SEND_HEADERS",
+          "elapsedMs": 5
+        },
+        {
+          "kind": "UAT_CLIENT_UPLOAD_PROGRESS",
+          "operation": "video72-upload",
+          "status": null,
+          "state": null,
+          "errorCode": null,
+          "durationMs": null,
+          "stage": "BODY_SENT",
+          "elapsedMs": 10
+        },
+        {
+          "kind": "UAT_CLIENT_UPLOAD_PROGRESS",
+          "operation": "video72-upload",
+          "status": null,
+          "state": null,
+          "errorCode": null,
+          "durationMs": null,
+          "stage": "ERROR",
+          "elapsedMs": 60010
+        },
+        {
+          "kind": "UAT_HTTP_FAILURE_OBSERVATION",
+          "operation": "video72-upload",
+          "status": null,
+          "state": null,
+          "errorCode": null,
+          "durationMs": 60014,
+          "stage": null,
+          "elapsedMs": null
+        },
+        {
+          "kind": "UAT_DRIVER_FAILED",
+          "status": null,
+          "state": null,
+          "errorCode": "OPERATOR_FAILURE",
+          "durationMs": null,
+          "stage": null,
+          "elapsedMs": null
+        }
+      ],
+      "archive": "phase30-uat-media/runs/3ac7d975-9c03-4ba2-a459-ce5d60b41c5a",
+      "indexSha256": "376304a34908204d0dfd21dafe31bd213870994b2815420a10ed59db208f760b",
+      "archivedPayloads": 25,
+      "wholeVideoAcceptance": false,
+      "phase30Acceptance": false,
+      "ordinaryRestored": {
+        "sourceSha": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
+        "descriptorSha256": "79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f",
+        "deploymentId": "dep-dcfvvmjl550s73ajr92g",
+        "live": true,
+        "duration": "1m19s",
+        "health": {
+          "status": 200,
+          "environment": "test",
+          "ok": true,
+          "cacheControl": null,
+          "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+          "frame": "DENY",
+          "nosniff": "nosniff",
+          "observedAt": "2026-12-14T14:42:31.757Z"
+        },
+        "allFourFlagsFalse": true,
+        "originalDisabledCommandExactBeforeSave": true,
+        "savedReadonlyReloadVerified": true,
+        "runningCommandObserved": false,
+        "nestSuccessfullyStartedObserved": true,
+        "nestStartupTime": "2026-12-14T14:41:40.000Z",
+        "freeBannerObservedAgain": true,
+        "freePlanExactSpec": "UNCHANGED_FROM_PRIOR_ACTUAL_COMPUTE_OBSERVATION_NO_PLAN_MUTATION",
+        "observedAt": "2026-12-14T14:44:39.353Z"
+      }
+    },
+    {
+      "run": 84,
+      "runId": "4cf78c47-f11b-48c9-9069-30858025818f",
+      "source": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
+      "descriptorSha256": "79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f",
+      "manifestSha256": "386993842a1cd8df4014256a1e78f13f5054bba71c9500bb39f0fd66eb6679e9",
+      "result": "OPERATOR_VALIDATION_CASE_FAILURE_AFTER_INIT_BEFORE_NATIVE_UPLOAD",
+      "http": [
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video72-init",
+          "status": 201,
+          "state": "TEMPORARY",
+          "errorCode": null,
+          "durationMs": 1678,
+          "stage": null,
+          "elapsedMs": null
+        },
+        {
+          "kind": "UAT_DRIVER_FAILED",
+          "status": null,
+          "state": null,
+          "errorCode": "UAT_VALIDATION_CASE_SCOPE",
+          "durationMs": null,
+          "stage": null,
+          "elapsedMs": null
+        }
+      ],
+      "archive": "phase30-uat-media/runs/4cf78c47-f11b-48c9-9069-30858025818f",
+      "indexSha256": "119c0b18ebaf3c321cf16c1e0b4bf46d7049e13a9d210904afa57459fbc7df79",
+      "archivedPayloads": 33,
+      "wholeVideoAcceptance": false,
+      "phase30Acceptance": false,
+      "ordinaryRestored": {
+        "sourceSha": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
+        "descriptorSha256": "79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f",
+        "deploymentId": "dep-dcg0qiivcj2c73enjga0",
+        "live": true,
+        "duration": "1m11s",
+        "health": {
+          "status": 200,
+          "environment": "test",
+          "ok": true,
+          "observedAt": "2026-12-14T15:39:30.150Z"
+        },
+        "allFourFlagsFalse": true,
+        "originalDisabledCommandExactBeforeSave": true,
+        "savedReadonlyReloadVerified": true,
+        "runningCommandObserved": true,
+        "nestSuccessfullyStartedObserved": true,
+        "nestStartupTime": "2026-12-14T15:38:54.000Z",
+        "freeBannerObservedAgain": true,
+        "freePlanExactSpec": "UNCHANGED_FROM_PRIOR_ACTUAL_COMPUTE_OBSERVATION_NO_PLAN_MUTATION",
+        "observedAt": "2026-12-14T15:40:53.142Z"
+      }
+    },
+    {
+      "run": 85,
+      "runId": "db511713-dd7c-4dbb-882c-319b0ef6f07c",
+      "source": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
+      "descriptorSha256": "79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f",
+      "manifestSha256": "23057053c683ef67868b27b9136e8c4dbc62ee6fadcf414571dbd31e97c8ac42",
+      "result": "NATIVE_HTTPS_UPLOAD200_PENDING_ORIGINAL_CLIENT_CLOSED_VIDEO_FINALIZE500_DEADLINE_AT_OUTPUT_DECODE",
+      "http": [
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video72-init",
+          "status": 201,
+          "state": "TEMPORARY",
+          "errorCode": null,
+          "durationMs": 1598,
+          "stage": null,
+          "elapsedMs": null
+        },
+        {
+          "kind": "UAT_NATIVE_UPLOAD_CLOSED",
+          "operation": "video72-upload",
+          "status": null,
+          "state": null,
+          "errorCode": null,
+          "durationMs": null,
+          "stage": null,
+          "elapsedMs": null
+        },
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video72-upload",
+          "status": 200,
+          "state": "PENDING",
+          "errorCode": null,
+          "durationMs": 21856,
+          "stage": null,
+          "elapsedMs": null
+        },
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video72-finalize",
+          "status": 500,
+          "state": null,
+          "errorCode": "INTERNAL_SERVER_ERROR",
+          "durationMs": 16947,
+          "stage": null,
+          "elapsedMs": null
+        },
+        {
+          "kind": "UAT_DRIVER_FAILED",
+          "status": null,
+          "state": null,
+          "errorCode": "UAT_MEDIA_OPERATION_FAILED",
+          "durationMs": null,
+          "stage": null,
+          "elapsedMs": null
+        }
+      ],
+      "archive": "phase30-uat-media/runs/db511713-dd7c-4dbb-882c-319b0ef6f07c",
+      "indexSha256": "c236110b607aafb6768927799821910e42fbeec099755b3516a72a611bb7726f",
+      "archivedPayloads": 31,
+      "wholeVideoAcceptance": false,
+      "phase30Acceptance": false,
+      "ordinaryRestored": {
+        "sourceSha": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
+        "descriptorSha256": "79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f",
+        "deploymentId": "dep-dcg13ta9lscs73afgv0g",
+        "live": true,
+        "duration": "1m10s",
+        "health": {
+          "status": 200,
+          "environment": "test",
+          "ok": true,
+          "observedAt": "2026-12-14T15:59:30.859Z"
+        },
+        "allFourFlagsFalse": true,
+        "originalDisabledCommandExactBeforeSave": true,
+        "savedReadonlyReloadVerified": true,
+        "runningCommandObserved": true,
+        "nestSuccessfullyStartedObserved": true,
+        "nestStartupTime": "2026-12-14T15:58:48.000Z",
+        "freeBannerObservedAgain": true,
+        "freePlanExactSpec": "UNCHANGED_FROM_PRIOR_ACTUAL_COMPUTE_OBSERVATION_NO_PLAN_MUTATION",
+        "observedAt": "2026-12-14T16:01:31.541Z"
+      }
     }
   ],
   "authPrerequisiteSourceLifecycle": {
@@ -79254,28 +79502,24 @@
   "currentOrdinaryTest": {
     "sourceSha": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
     "descriptorSha256": "79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f",
-    "deploymentId": "dep-dcfvmp5bedkc7391mfh0",
+    "deploymentId": "dep-dcg13ta9lscs73afgv0g",
     "live": true,
-    "duration": "1m16s",
+    "duration": "1m10s",
     "health": {
       "status": 200,
       "environment": "test",
       "ok": true,
-      "cacheControl": null,
-      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
-      "frame": "DENY",
-      "nosniff": "nosniff",
-      "observedAt": "2026-12-14T14:23:26.643Z"
+      "observedAt": "2026-12-14T15:59:30.859Z"
     },
     "allFourFlagsFalse": true,
     "originalDisabledCommandExactBeforeSave": true,
     "savedReadonlyReloadVerified": true,
-    "runningCommandObserved": false,
-    "nestSuccessfullyStartedObserved": false,
+    "runningCommandObserved": true,
+    "nestSuccessfullyStartedObserved": true,
+    "nestStartupTime": "2026-12-14T15:58:48.000Z",
     "freeBannerObservedAgain": true,
     "freePlanExactSpec": "UNCHANGED_FROM_PRIOR_ACTUAL_COMPUTE_OBSERVATION_NO_PLAN_MUTATION",
-    "preLiveHealthProbe": "FAILED_EXPECTED_BEFORE_LIVE_NOT_ACCEPTANCE",
-    "observedAt": "2026-12-14T14:24:23.381Z"
+    "observedAt": "2026-12-14T16:01:31.541Z"
   },
   "originalClockBridgeRemediation": {
     "pr": 169,
@@ -79389,11 +79633,11 @@
     "run79": "VIDEO_NOT_RUN_WINDOW_EXPIRED_DURING_BROWSER_SETUP",
     "run80": "UPLOAD_CLIENT_TIMEOUT_BEFORE_PROVIDER_DISPATCH_VIDEO_NOT_RUN",
     "lastMeasuredWholeVideo": {
-      "run": 78,
-      "source": "292bae25decb4fe43f27ed0e38b47e1ca2ff35d8",
-      "status": "SAMPLER_DISABLED_VIDEO_FAIL_ORIGINAL_DEADLINE_DURING_OUTPUT_PROBE"
+      "run": 85,
+      "source": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
+      "status": "ORIGINAL_15S_DEADLINE_DURING_OUTPUT_DECODE7_CHECKS7_9_INCOMPLETE"
     },
-    "required": "BOUNDED_CLIENT_UPLOAD_FAILURE_OBSERVATION_AND_FINITE_RETEST; RETAIN_AUTH_QUOTAS_CUSTODY_FULL_HASHES_30S_SOURCE_15S_VIDEO_DEADLINES_ALL10_NATIVE_CHECKS_FREE",
+    "required": "INVESTIGATE_MEASURED_NATIVE_BROKER_PREPARATION_CPU_KEEP_ALL10_CHECKS_FULL_HASHES_CUSTODY_ORIGINAL_15S_CAPS_FREE_SAMPLER_FALSE_AND_FINISH_REMAINING002_MATRIX",
     "remaining002Groups": [
       "VIDEO_WHOLE_15S_AND_COMPLETE_RESOURCE_INTERFERENCE",
       "OTHER_HEADERS_DECLARED_LENGTH_413_CANCELLATION_EXPIRY_CROSSING_PRODUCT_429_RATE_COUNT_QUOTA_CONCURRENCY_GAPS",
@@ -79402,12 +79646,12 @@
     "priorRun76CoarsePostExhaustion": "PASS_BOUNDED_CASES_ONLY_NOT_PRODUCT_RATE_QUOTA",
     "downstream": "003-006_NOT_STARTED_RETAINED_DEPENDENCIES",
     "phase30Acceptance": false,
-    "lastRun": 82,
-    "source201WholeVideo": "NOT_RUN_FINALIZE_NEVER_SENT",
-    "uploadFailure": "NETWORK_ECONNRESET_HTTP_STATUS_UNAVAILABLE_PRECISE_CAUSE_UNPROVEN",
+    "lastRun": 85,
+    "source201WholeVideo": "MEASURED_FAIL_ORIGINAL_DEADLINE_NOT_ACCEPTED",
+    "uploadFailure": "NATIVE_OPERATOR_UPLOAD_SUCCEEDED_SINGLE_COMPARISON_NOT_UNDICI_DEFECT_PROOF",
     "progressFramesObserved": 0,
     "missingFramesDoNotProveStageUnreached": true,
-    "lastMediaRun": 81,
+    "lastMediaRun": 85,
     "parserHeaderAcceptedCases": [
       {
         "method": "POST",
@@ -79428,7 +79672,9 @@
         "errorCode": "INVALID_REQUEST"
       }
     ],
-    "parserHeaderAcceptedScope": "TWO_FIXED_PRE_AUTH_415_CASES_ONLY"
+    "parserHeaderAcceptedScope": "TWO_FIXED_PRE_AUTH_415_CASES_ONLY",
+    "wholeVideoAcceptance": false,
+    "completeResourceInterferenceAcceptance": false
   },
   "nativePreflightCostMeasurement": {
     "pr": 171,
@@ -91591,5 +91837,108 @@
     "authenticationProof": false,
     "productQuotaAcceptance": false,
     "phase30Acceptance": false
+  },
+  "previousRuns83Through85Render": {
+    "classification": "EXISTING_TEST_ONLY",
+    "service": "srv-dahnerh594qs73fp3420",
+    "branch": "dev",
+    "source": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
+    "deployment": "dep-dcfvmp5bedkc7391mfh0",
+    "status": "LIVE_ORDINARY_SOURCE201_AFTER_RUN82_TWO_FIXED_PARSER_HEADER_DENIALS",
+    "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "buildSourcePin": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
+    "autoDeploy": false,
+    "restoreHealth": {
+      "status": 200,
+      "environment": "test",
+      "ok": true,
+      "cacheControl": null,
+      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+      "frame": "DENY",
+      "nosniff": "nosniff",
+      "observedAt": "2026-12-14T14:23:26.643Z"
+    },
+    "storageProvider": "r2",
+    "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
+    "activeDiagnosticRun": false,
+    "processorResourcesSha256": "79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f",
+    "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs \"$RENDER_GIT_COMMIT\"",
+    "observedAt": "2026-12-14T14:24:23.381Z",
+    "observationScope": "TWO_PRE_AUTH_PARSER_HEADER_DENIALS_NOT_AUTH_PRODUCT_QUOTA_VIDEO_OR_FULL_PHASE_ACCEPTANCE",
+    "actualOrdinaryStartLogObserved": false,
+    "savedReadonlyReloadVerified": true,
+    "nestSuccessfullyStartedObserved": false
+  },
+  "previousRuns83Through85CurrentOrdinaryTest": {
+    "sourceSha": "16b2b023d839674843f02c2a001e5d5b4fcba44e",
+    "descriptorSha256": "79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f",
+    "deploymentId": "dep-dcfvmp5bedkc7391mfh0",
+    "live": true,
+    "duration": "1m16s",
+    "health": {
+      "status": 200,
+      "environment": "test",
+      "ok": true,
+      "cacheControl": null,
+      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+      "frame": "DENY",
+      "nosniff": "nosniff",
+      "observedAt": "2026-12-14T14:23:26.643Z"
+    },
+    "allFourFlagsFalse": true,
+    "originalDisabledCommandExactBeforeSave": true,
+    "savedReadonlyReloadVerified": true,
+    "runningCommandObserved": false,
+    "nestSuccessfullyStartedObserved": false,
+    "freeBannerObservedAgain": true,
+    "freePlanExactSpec": "UNCHANGED_FROM_PRIOR_ACTUAL_COMPUTE_OBSERVATION_NO_PLAN_MUTATION",
+    "preLiveHealthProbe": "FAILED_EXPECTED_BEFORE_LIVE_NOT_ACCEPTANCE",
+    "observedAt": "2026-12-14T14:24:23.381Z"
+  },
+  "previousRuns83Through85NextRuntimeAction": {
+    "status": "REMEDIATE_AND_RETEST",
+    "run79": "VIDEO_NOT_RUN_WINDOW_EXPIRED_DURING_BROWSER_SETUP",
+    "run80": "UPLOAD_CLIENT_TIMEOUT_BEFORE_PROVIDER_DISPATCH_VIDEO_NOT_RUN",
+    "lastMeasuredWholeVideo": {
+      "run": 78,
+      "source": "292bae25decb4fe43f27ed0e38b47e1ca2ff35d8",
+      "status": "SAMPLER_DISABLED_VIDEO_FAIL_ORIGINAL_DEADLINE_DURING_OUTPUT_PROBE"
+    },
+    "required": "BOUNDED_CLIENT_UPLOAD_FAILURE_OBSERVATION_AND_FINITE_RETEST; RETAIN_AUTH_QUOTAS_CUSTODY_FULL_HASHES_30S_SOURCE_15S_VIDEO_DEADLINES_ALL10_NATIVE_CHECKS_FREE",
+    "remaining002Groups": [
+      "VIDEO_WHOLE_15S_AND_COMPLETE_RESOURCE_INTERFERENCE",
+      "OTHER_HEADERS_DECLARED_LENGTH_413_CANCELLATION_EXPIRY_CROSSING_PRODUCT_429_RATE_COUNT_QUOTA_CONCURRENCY_GAPS",
+      "RESTART_PROVIDER_FAILURE_RECOVERY_GAPS"
+    ],
+    "priorRun76CoarsePostExhaustion": "PASS_BOUNDED_CASES_ONLY_NOT_PRODUCT_RATE_QUOTA",
+    "downstream": "003-006_NOT_STARTED_RETAINED_DEPENDENCIES",
+    "phase30Acceptance": false,
+    "lastRun": 82,
+    "source201WholeVideo": "NOT_RUN_FINALIZE_NEVER_SENT",
+    "uploadFailure": "NETWORK_ECONNRESET_HTTP_STATUS_UNAVAILABLE_PRECISE_CAUSE_UNPROVEN",
+    "progressFramesObserved": 0,
+    "missingFramesDoNotProveStageUnreached": true,
+    "lastMediaRun": 81,
+    "parserHeaderAcceptedCases": [
+      {
+        "method": "POST",
+        "route": "/api/v1/attachments",
+        "contentType": "application/json",
+        "contentEncoding": "gzip",
+        "bodyBytes": 2,
+        "status": 415,
+        "errorCode": "INVALID_REQUEST"
+      },
+      {
+        "method": "POST",
+        "route": "/api/v1/attachments",
+        "contentType": "text/plain",
+        "contentEncoding": null,
+        "bodyBytes": 2,
+        "status": 415,
+        "errorCode": "INVALID_REQUEST"
+      }
+    ],
+    "parserHeaderAcceptedScope": "TWO_FIXED_PRE_AUTH_415_CASES_ONLY"
   }
 }
