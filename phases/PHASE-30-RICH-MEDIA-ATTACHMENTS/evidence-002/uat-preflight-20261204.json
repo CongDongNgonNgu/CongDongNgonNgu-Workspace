@@ -388,8 +388,8 @@
     "service": "srv-dahnerh594qs73fp3420",
     "branch": "dev",
     "source": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
-    "deployment": "dep-dcfnf05g1s2s73b81hm0",
-    "status": "LIVE_ORDINARY_SOURCE198_AFTER_RUN76_FOUR_FIXED_NEGATIVE_CASES_PASS",
+    "deployment": "dep-dcfnppfb9u1s73cc4vu0",
+    "status": "LIVE_ORDINARY_SOURCE198_AFTER_RUN77_CPU_SAMPLED_VIDEO_FAILURE",
     "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
     "buildSourcePin": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
     "autoDeploy": false,
@@ -401,15 +401,15 @@
       "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
       "frame": "DENY",
       "nosniff": "nosniff",
-      "observedAt": "2026-12-14T05:00:24.332Z"
+      "observedAt": "2026-12-14T05:24:02.966Z"
     },
     "storageProvider": "r2",
     "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
     "activeDiagnosticRun": false,
     "processorResourcesSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
     "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs \"$RENDER_GIT_COMMIT\"",
-    "observedAt": "2026-12-14T05:01:09.712Z",
-    "observationScope": "FOUR_FIXED_CASES_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_VIDEO_OR_FULL_PHASE_ACCEPTANCE",
+    "observedAt": "2026-12-14T05:24:44.889Z",
+    "observationScope": "CPU_SAMPLING_FAILURE_NOT_PERFORMANCE_OR_FULL_PHASE_ACCEPTANCE",
     "actualOrdinaryStartLogObserved": false
   },
   "browser": {
@@ -73908,6 +73908,3293 @@
           }
         ]
       }
+    },
+    {
+      "ordinal": 77,
+      "run": 77,
+      "runId": "7bd14332-3385-4f2b-931c-49fe87ae1843",
+      "status": "CPU_SAMPLED_VIDEO_FAIL_ORIGINAL_DEADLINE_AFTER_NORMALIZE_BEFORE_OUTPUT_CHECKS",
+      "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+      "descriptorSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
+      "manifestSha256": "1468d958075e5501b94c869313e707018e571204c087ffe57d5f0c45a4f50888",
+      "diagnosticDeploymentId": "dep-dcfnl48m7kps73f16clg",
+      "diagnosticApiCpuCapture": true,
+      "scope": "MAIN_ISOLATE_SAMPLING_INCLUDES_UNRELATED_WORK_NOT_CPU_ACCOUNTING_OR_PERFORMANCE_ACCEPTANCE",
+      "cpuCapture": {
+        "state": "COMPLETE",
+        "nativeDebt": false,
+        "setupMicros": 702787,
+        "tailMicros": 99976,
+        "managerProcessCpuMicros": {
+          "user": 1316610,
+          "system": 278065
+        },
+        "ranked": [
+          {
+            "label": "IDLE",
+            "elapsedSamplingMicros": 8992209,
+            "samples": 423
+          },
+          {
+            "label": "GC",
+            "elapsedSamplingMicros": 3156541,
+            "samples": 47
+          },
+          {
+            "label": "OTHER_JS",
+            "elapsedSamplingMicros": 1129608,
+            "samples": 18
+          },
+          {
+            "label": "NATIVE_ARTIFACT_PROTOCOL",
+            "elapsedSamplingMicros": 912945,
+            "samples": 21
+          },
+          {
+            "label": "NODE_CRYPTO",
+            "elapsedSamplingMicros": 889849,
+            "samples": 24
+          },
+          {
+            "label": "HTTP_TRANSPORT",
+            "elapsedSamplingMicros": 628336,
+            "samples": 14
+          },
+          {
+            "label": "NODE_FS",
+            "elapsedSamplingMicros": 540571,
+            "samples": 17
+          },
+          {
+            "label": "FINALIZE",
+            "elapsedSamplingMicros": 500210,
+            "samples": 15
+          },
+          {
+            "label": "UNATTRIBUTED",
+            "elapsedSamplingMicros": 490432,
+            "samples": 7
+          },
+          {
+            "label": "PG_PARSER",
+            "elapsedSamplingMicros": 100051,
+            "samples": 1
+          },
+          {
+            "label": "PG_CLIENT_POOL",
+            "elapsedSamplingMicros": 37608,
+            "samples": 5
+          },
+          {
+            "label": "SQL_OWNER_ADMISSION",
+            "elapsedSamplingMicros": 21102,
+            "samples": 2
+          },
+          {
+            "label": "AUTH_IDENTITY",
+            "elapsedSamplingMicros": 0,
+            "samples": 0
+          },
+          {
+            "label": "BOOT_FRESHNESS",
+            "elapsedSamplingMicros": 0,
+            "samples": 0
+          },
+          {
+            "label": "PG_SASL",
+            "elapsedSamplingMicros": 0,
+            "samples": 0
+          },
+          {
+            "label": "NODE_TLS",
+            "elapsedSamplingMicros": 0,
+            "samples": 0
+          }
+        ]
+      },
+      "completedNativeSequences": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "incompleteNativeSequences": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "terminal": {
+        "kind": "DIAGNOSTIC_VIDEO_WORKER_TERMINAL",
+        "role": "WHOLE_VIDEO_WORKER",
+        "elapsedMs": 15104,
+        "remainingOriginalBudgetMs": -501,
+        "originalDeadlineExpired": true,
+        "cancelled": true,
+        "resourceSampleRecords": 12,
+        "terminalStatus": "WORKER_CLOSED",
+        "terminalOk": false,
+        "rootCode": -1,
+        "rootSignal": 9,
+        "originalClosureObserved": false,
+        "scope": "VALIDATED_C_TERMINAL_NOT_ORIGINAL_JOIN"
+      },
+      "jobFailure": {
+        "kind": "DIAGNOSTIC_VIDEO_JOB_FAILURE",
+        "stage": "NORMALIZED_VALIDATION",
+        "sequence": 5,
+        "elapsedMs": 15203,
+        "remainingOriginalBudgetMs": -503
+      },
+      "http": [
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video72-init",
+          "attempt": "video72-init-attempt",
+          "status": 201,
+          "state": "TEMPORARY",
+          "errorCode": null,
+          "durationMs": 1565,
+          "observedAt": "2026-12-14T05:15:27.290Z"
+        },
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video72-upload",
+          "attempt": "video72-upload-attempt",
+          "status": 200,
+          "state": "PENDING",
+          "errorCode": null,
+          "durationMs": 20192,
+          "observedAt": "2026-12-14T05:15:47.484Z"
+        },
+        {
+          "kind": "UAT_HTTP_RESULT",
+          "operation": "video72-finalize",
+          "attempt": "video72-z-producer",
+          "status": 500,
+          "state": null,
+          "errorCode": "INTERNAL_SERVER_ERROR",
+          "durationMs": 17698,
+          "observedAt": "2026-12-14T05:16:05.182Z"
+        },
+        {
+          "kind": "UAT_DRIVER_FAILED",
+          "code": "UAT_MEDIA_OPERATION_FAILED",
+          "observedAt": "2026-12-14T05:16:05.663Z"
+        }
+      ],
+      "driver": {
+        "sessionId": 43864,
+        "exitCode": 1,
+        "completionMarker": "NOT_EMITTED_DRIVER_FAILED",
+        "actuallyCollected": true
+      },
+      "overlapHealth": "NOT_RUN_AVOID_ADDITIONAL_OPERATOR_WORKLOAD_NO_GLOBAL_ISOLATION_CLAIM",
+      "finalSqlOwnedRows": {
+        "attachments": 1,
+        "objects": 1,
+        "cleanup_jobs": 1
+      },
+      "sqlRunState": "CLOSED",
+      "pgOwnerState": "CLOSED",
+      "session": "REVOKED_EXPIRED_INDEPENDENT_READBACK",
+      "providerClosure": {
+        "kind": "DIAGNOSTIC_PROVIDER_CLOSED",
+        "runId": "7bd14332-3385-4f2b-931c-49fe87ae1843",
+        "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "manifestSha256": "1468d958075e5501b94c869313e707018e571204c087ffe57d5f0c45a4f50888",
+        "scope": "PROVIDER_ONLY_NOT_APPLICATION_SQL_OR_REMOTE_ABSENCE",
+        "originalClosureInspected": true,
+        "state": "CLOSED",
+        "sdk": {
+          "total": 3,
+          "put": 1,
+          "head": 1,
+          "get": 1,
+          "delete": 0,
+          "other": 0,
+          "overflow": false,
+          "unknown": false
+        },
+        "operations": {
+          "state": "KNOWN_OPERATION_TASKS_SETTLED",
+          "pendingTasks": 0,
+          "pendingBodies": 0
+        },
+        "transport": {
+          "state": "CLOSED",
+          "pendingOriginalTasks": 0,
+          "requestsCreated": 3,
+          "socketsCreated": 1,
+          "liveRequests": 0,
+          "liveSockets": 0
+        }
+      },
+      "physicalStorage": {
+        "plannedKeysAbsent": 3,
+        "unresolvedJobs": 0,
+        "globalScan": false,
+        "productRetention": "UNCHANGED_NOT_PURGED"
+      },
+      "terminalMetadata": {
+        "retained": {
+          "attachments": 1,
+          "objects": 1,
+          "cleanup_jobs": 1
+        },
+        "liveObjects": 0,
+        "unresolvedJobs": 0,
+        "terminalRetentionEarliest": "2026-12-21T05:20:48.660Z",
+        "purgeEligible": false,
+        "ttlChanged": false,
+        "purged": false
+      },
+      "ordinaryRestore": {
+        "runId": "7bd14332-3385-4f2b-931c-49fe87ae1843",
+        "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "descriptorSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
+        "deploymentId": "dep-dcfnppfb9u1s73cc4vu0",
+        "status": "Deploy succeeded|Live",
+        "duration": "1m 18s",
+        "savedAndReloadedExact": true,
+        "ordinaryCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+        "allFourFlagsFalse": true,
+        "planFree": true,
+        "planObservation": {
+          "monthlyUsd": 0,
+          "cpu": 0.1,
+          "memoryMiB": 512,
+          "actualCheckedFree": true
+        },
+        "health": {
+          "status": 200,
+          "environment": "test",
+          "ok": true,
+          "cacheControl": null,
+          "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+          "frame": "DENY",
+          "nosniff": "nosniff",
+          "observedAt": "2026-12-14T05:24:02.966Z"
+        },
+        "actualOrdinaryStartLogObserved": false,
+        "observedAt": "2026-12-14T05:24:44.889Z"
+      },
+      "ordinaryStartLog": "NOT_CAPTURED",
+      "performanceAnalysis": {
+        "kind": "RUN77_ACTUAL_CPU_SAMPLING_VIDEO_FAILURE_NOT_PERFORMANCE_ACCEPTANCE",
+        "runId": "7bd14332-3385-4f2b-931c-49fe87ae1843",
+        "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "apiCpuCapture": true,
+        "cpu": {
+          "kind": "DIAGNOSTIC_API_CPU_CAPTURE",
+          "scope": "MAIN_ISOLATE_INCLUDING_UNRELATED_WORK",
+          "samplingIntervalMicros": 10000,
+          "attribution": "ELAPSED_SAMPLING_NOT_CPU_ACCOUNTING",
+          "bounds": "JS_REDUCTION_ONLY_NATIVE_ALLOCATION_UNBOUNDED",
+          "acceptance": "NO_RESOURCE_OR_PERFORMANCE_ACCEPTANCE",
+          "latency": "SETUP_AND_TAIL_ADD_SERVICE_RETURN_LATENCY",
+          "result": {
+            "state": "COMPLETE",
+            "labels": [
+              "FINALIZE",
+              "AUTH_IDENTITY",
+              "BOOT_FRESHNESS",
+              "SQL_OWNER_ADMISSION",
+              "NATIVE_ARTIFACT_PROTOCOL",
+              "HTTP_TRANSPORT",
+              "PG_CLIENT_POOL",
+              "PG_PARSER",
+              "PG_SASL",
+              "NODE_CRYPTO",
+              "NODE_TLS",
+              "NODE_FS",
+              "GC",
+              "IDLE",
+              "OTHER_JS",
+              "UNATTRIBUTED"
+            ],
+            "elapsedSamplingMicros": [
+              500210,
+              0,
+              0,
+              21102,
+              912945,
+              628336,
+              37608,
+              100051,
+              0,
+              889849,
+              0,
+              540571,
+              3156541,
+              8992209,
+              1129608,
+              490432
+            ],
+            "sampleCounts": [
+              15,
+              0,
+              0,
+              2,
+              21,
+              14,
+              5,
+              1,
+              0,
+              24,
+              0,
+              17,
+              47,
+              423,
+              18,
+              7
+            ],
+            "timeBucketsMicros": [
+              [
+                0,
+                5708,
+                0,
+                200732,
+                192904,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                100866
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                11006,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                10096,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                99896,
+                0,
+                2909,
+                0,
+                11154,
+                197488,
+                14829,
+                0,
+                0,
+                0,
+                0,
+                80196,
+                0,
+                119419,
+                0,
+                182715,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                102310,
+                102029
+              ],
+              [
+                0,
+                0,
+                223727,
+                99982,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                22722,
+                0,
+                0,
+                1393,
+                0,
+                0,
+                100108,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                90191,
+                90213,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1598,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                10098,
+                0,
+                0,
+                0,
+                0,
+                5773,
+                0,
+                10083,
+                0,
+                10056,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                100051,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                220224,
+                210318,
+                0,
+                87420,
+                0,
+                0,
+                59117,
+                9638,
+                0,
+                0,
+                1202,
+                0,
+                717,
+                0,
+                90227,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                110055,
+                0,
+                100931,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                10107,
+                89859,
+                0,
+                12572,
+                307810,
+                0,
+                78964,
+                10328,
+                30351,
+                0,
+                0,
+                0,
+                0,
+                0,
+                580,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                75364,
+                100005,
+                299981,
+                2027,
+                0,
+                10077,
+                88838,
+                105018,
+                105500,
+                9989,
+                0,
+                281112,
+                198742,
+                0,
+                199942,
+                10067,
+                489948,
+                0,
+                389733,
+                100243,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                399758,
+                92784,
+                197413
+              ],
+              [
+                0,
+                361973,
+                91242,
+                0,
+                0,
+                179799,
+                290010,
+                406934,
+                289987,
+                0,
+                222420,
+                437348,
+                531608,
+                209213,
+                210084,
+                465661,
+                10095,
+                359698,
+                130275,
+                193361,
+                203016,
+                410737,
+                589146,
+                541216,
+                540478,
+                548487,
+                489892,
+                500167,
+                279441,
+                200835,
+                199156,
+                99930
+              ],
+              [
+                0,
+                703705,
+                135558,
+                6473,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                145309,
+                0,
+                0,
+                0,
+                11449,
+                22555,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3853,
+                100706
+              ],
+              [
+                0,
+                0,
+                0,
+                99686,
+                0,
+                97987,
+                0,
+                89886,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                89587,
+                13361,
+                99925,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "setupMicros": 702787,
+          "tailMicros": 99976,
+          "observerMicros": 91960,
+          "setupProcessCpuMicros": {
+            "user": 102089,
+            "system": 8038
+          },
+          "tailProcessCpuMicros": {
+            "user": 10776,
+            "system": 2148
+          },
+          "observerProcessCpuMicros": {
+            "user": 3850,
+            "system": 965
+          },
+          "managerProcessCpuMicros": {
+            "user": 1316610,
+            "system": 278065
+          },
+          "nativeDebt": false
+        },
+        "completedNativeCommands": [
+          {
+            "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+            "sequence": 0,
+            "elapsedMs": 3605,
+            "commandElapsedMs": 1000,
+            "remainingOriginalBudgetMs": 11096,
+            "apiCurrentRssBytes": 147161088,
+            "apiProcessLifetimeMaxRssBytes": 147472384,
+            "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+            "combinedObservedJobPeakBytes": 147542016,
+            "scratchReservationBytes": 19464860,
+            "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+          },
+          {
+            "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+            "sequence": 1,
+            "elapsedMs": 5921,
+            "commandElapsedMs": 2313,
+            "remainingOriginalBudgetMs": 8779,
+            "apiCurrentRssBytes": 157515776,
+            "apiProcessLifetimeMaxRssBytes": 157515776,
+            "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+            "combinedObservedJobPeakBytes": 158216192,
+            "scratchReservationBytes": 19464860,
+            "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+          },
+          {
+            "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+            "sequence": 2,
+            "elapsedMs": 7007,
+            "commandElapsedMs": 1085,
+            "remainingOriginalBudgetMs": 7693,
+            "apiCurrentRssBytes": 150360064,
+            "apiProcessLifetimeMaxRssBytes": 164462592,
+            "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+            "combinedObservedJobPeakBytes": 165728256,
+            "scratchReservationBytes": 19464860,
+            "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+          },
+          {
+            "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+            "sequence": 3,
+            "elapsedMs": 8198,
+            "commandElapsedMs": 1191,
+            "remainingOriginalBudgetMs": 6502,
+            "apiCurrentRssBytes": 152399872,
+            "apiProcessLifetimeMaxRssBytes": 164462592,
+            "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+            "combinedObservedJobPeakBytes": 168697856,
+            "scratchReservationBytes": 19464860,
+            "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+          },
+          {
+            "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+            "sequence": 4,
+            "elapsedMs": 12900,
+            "commandElapsedMs": 4701,
+            "remainingOriginalBudgetMs": 1800,
+            "apiCurrentRssBytes": 152924160,
+            "apiProcessLifetimeMaxRssBytes": 164462592,
+            "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+            "combinedObservedJobPeakBytes": 185987072,
+            "scratchReservationBytes": 19464860,
+            "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+          },
+          {
+            "kind": "DIAGNOSTIC_VIDEO_COMMAND_CLOSED",
+            "sequence": 5,
+            "elapsedMs": 14306,
+            "commandElapsedMs": 1406,
+            "remainingOriginalBudgetMs": 394,
+            "apiCurrentRssBytes": 155938816,
+            "apiProcessLifetimeMaxRssBytes": 164462592,
+            "apiResourceScope": "API_PARENT_SAMPLES_LIFETIME_MAX_NOT_PER_JOB_PEAK_OR_CONTAINER_USAGE",
+            "combinedObservedJobPeakBytes": 185987072,
+            "scratchReservationBytes": 19464860,
+            "resourceScope": "WORKER_AND_SERIAL_NATIVE_NOT_API"
+          }
+        ],
+        "profiles": [
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "WORKER_BROKER"
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 0,
+                  "system": 1412
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1041,
+                  "system": 323
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 25,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2448,
+                  "system": 328
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 8,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1034,
+                  "system": 1007
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 949,
+                  "system": 0
+                }
+              }
+            ],
+            "totalObservedMs": 44,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "WORKER"
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1417,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 641,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 9,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2189,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 7,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2092,
+                  "system": 851
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 438,
+                  "system": 99
+                }
+              }
+            ],
+            "totalObservedMs": 25,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "WHOLE_VIDEO_WORKER",
+            "outcome": "SOURCE_VALIDATED_ORIGINAL_RETAINED",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "phases": [
+              {
+                "phase": "HOST",
+                "observedMs": 92,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 4287,
+                  "system": 65
+                }
+              },
+              {
+                "phase": "NODE_FILE",
+                "observedMs": 1113,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 156701,
+                  "system": 16657
+                }
+              },
+              {
+                "phase": "WORKER_FILE",
+                "observedMs": 86,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1031,
+                  "system": 8
+                }
+              },
+              {
+                "phase": "BROKER_FILE",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 671,
+                  "system": 151
+                }
+              },
+              {
+                "phase": "WORKER_GRAPH",
+                "observedMs": 4,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 4279,
+                  "system": 64
+                }
+              },
+              {
+                "phase": "SCRATCH_SETUP",
+                "observedMs": 61,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1693,
+                  "system": 4151
+                }
+              },
+              {
+                "phase": "BROKER_ADMISSION",
+                "observedMs": 45,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 6502,
+                  "system": 3070
+                }
+              },
+              {
+                "phase": "BROKER_PREPARATION_OBSERVED",
+                "observedMs": 90,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 6041,
+                  "system": 4365
+                }
+              },
+              {
+                "phase": "WORKER_ADMISSION",
+                "observedMs": 25,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 7044,
+                  "system": 1011
+                }
+              },
+              {
+                "phase": "PERMIT_WORKER_SOURCE_VALIDATION",
+                "observedMs": 772,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 4187,
+                  "system": 1360
+                }
+              }
+            ],
+            "totalObservedMs": 2293,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_ADMISSION_CONSTRUCTION",
+            "outcome": "OBSERVATION_COMPLETE",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "phases": [
+              {
+                "phase": "OPTIONS_AND_OBSERVER_LOAD",
+                "observedMs": 9,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 6534,
+                  "system": 2015
+                }
+              },
+              {
+                "phase": "NORMALIZE_CONSTRUCTOR",
+                "observedMs": 93,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 9339,
+                  "system": 3618
+                }
+              },
+              {
+                "phase": "TIME_VERSION_CONSTRUCTOR",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 347,
+                  "system": 79
+                }
+              },
+              {
+                "phase": "FFMPEG_VERSION_CONSTRUCTOR",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 66,
+                  "system": 15
+                }
+              },
+              {
+                "phase": "FFPROBE_VERSION_CONSTRUCTOR",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 47,
+                  "system": 11
+                }
+              },
+              {
+                "phase": "SOURCE_PROBE_CONSTRUCTOR",
+                "observedMs": 94,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 7178,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "SOURCE_DECODE_CONSTRUCTOR",
+                "observedMs": 103,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 11037,
+                  "system": 154
+                }
+              },
+              {
+                "phase": "BINDING_CONSTRUCTION",
+                "observedMs": 1,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2015,
+                  "system": 1001
+                }
+              }
+            ],
+            "totalObservedMs": 302,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_JOB_STARTUP",
+            "outcome": "OBSERVATION_COMPLETE",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "phases": [
+              {
+                "phase": "WORKER_PREPARE",
+                "observedMs": 97,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 15466,
+                  "system": 3078
+                }
+              },
+              {
+                "phase": "WAIT_SOURCE_VALIDATED",
+                "observedMs": 2200,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 187328,
+                  "system": 30340
+                }
+              },
+              {
+                "phase": "SOURCE_RESOURCE_CHECKS",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 328,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "SOURCE_HASH",
+                "observedMs": 1,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1792,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "NATIVE_ADMISSION_CONSTRUCTION",
+                "observedMs": 302,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 37150,
+                  "system": 6932
+                }
+              }
+            ],
+            "totalObservedMs": 2604,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_BROKER",
+              "kind": "TIME_VERSION",
+              "sequence": 0
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1230,
+                  "system": 116
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 640,
+                  "system": 144
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 12,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2503,
+                  "system": 339
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 11,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1934,
+                  "system": 434
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 4,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 611,
+                  "system": 0
+                }
+              }
+            ],
+            "totalObservedMs": 34,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_COMMAND",
+              "kind": "TIME_VERSION",
+              "sequence": 0
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 4,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1221,
+                  "system": 860
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 86,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1076,
+                  "system": 1012
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 12,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 5485,
+                  "system": 1110
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 9,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 342,
+                  "system": 1842
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 5,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1200,
+                  "system": 46
+                }
+              }
+            ],
+            "totalObservedMs": 118,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "TIME_VERSION",
+            "outcome": "COMMAND_SUCCESS_ORIGINAL_CLOSED",
+            "originalClosureObserved": true,
+            "archiveObservation": "NOT_APPLICABLE",
+            "phases": [
+              {
+                "phase": "HOST",
+                "observedMs": 107,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 13655,
+                  "system": 4375
+                }
+              },
+              {
+                "phase": "TIME_BUNDLE_AND_EXECUTABLE",
+                "observedMs": 584,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 65097,
+                  "system": 7261
+                }
+              },
+              {
+                "phase": "BROKER_ADMISSION",
+                "observedMs": 34,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 7564,
+                  "system": 1033
+                }
+              },
+              {
+                "phase": "BROKER_PREPARATION_OBSERVED",
+                "observedMs": 72,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 5173,
+                  "system": 2800
+                }
+              },
+              {
+                "phase": "COMMAND_ADMISSION",
+                "observedMs": 118,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 9877,
+                  "system": 4956
+                }
+              },
+              {
+                "phase": "PERMIT_EXECUTION_ORIGINAL_CLOSE",
+                "observedMs": 77,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 3631,
+                  "system": 371
+                }
+              }
+            ],
+            "totalObservedMs": 995,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_BROKER",
+              "kind": "FFMPEG_VERSION",
+              "sequence": 1
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 88,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2039,
+                  "system": 252
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1003,
+                  "system": 2
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 90,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 17028,
+                  "system": 300
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 203,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 40694,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 199,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 19469,
+                  "system": 0
+                }
+              }
+            ],
+            "totalObservedMs": 585,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_COMMAND",
+              "kind": "FFMPEG_VERSION",
+              "sequence": 1
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 749,
+                  "system": 936
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 410,
+                  "system": 97
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 92,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2502,
+                  "system": 880
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 7,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1513,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 0,
+                  "system": 496
+                }
+              }
+            ],
+            "totalObservedMs": 108,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "FFMPEG_VERSION",
+            "outcome": "COMMAND_SUCCESS_ORIGINAL_CLOSED",
+            "originalClosureObserved": true,
+            "archiveObservation": "VERIFIED_NOW",
+            "phases": [
+              {
+                "phase": "HOST",
+                "observedMs": 9,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 3846,
+                  "system": 1191
+                }
+              },
+              {
+                "phase": "MANIFEST",
+                "observedMs": 5,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 973,
+                  "system": 765
+                }
+              },
+              {
+                "phase": "FF_ARCHIVES",
+                "observedMs": 1267,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 46585,
+                  "system": 68316
+                }
+              },
+              {
+                "phase": "EXECUTABLES_TIME_BUNDLE_AND_BROKER",
+                "observedMs": 25,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 11057,
+                  "system": 5243
+                }
+              },
+              {
+                "phase": "BROKER_ADMISSION",
+                "observedMs": 585,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 80558,
+                  "system": 578
+                }
+              },
+              {
+                "phase": "BROKER_PREPARATION_OBSERVED",
+                "observedMs": 304,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 22671,
+                  "system": 9636
+                }
+              },
+              {
+                "phase": "COMMAND_ADMISSION",
+                "observedMs": 108,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 5282,
+                  "system": 2583
+                }
+              },
+              {
+                "phase": "PERMIT_EXECUTION_ORIGINAL_CLOSE",
+                "observedMs": 4,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 871,
+                  "system": 964
+                }
+              }
+            ],
+            "totalObservedMs": 2312,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_BROKER",
+              "kind": "FFPROBE_VERSION",
+              "sequence": 2
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 882,
+                  "system": 211
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 4,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2908,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 10,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2969,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 82,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1783,
+                  "system": 169
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 561,
+                  "system": 134
+                }
+              }
+            ],
+            "totalObservedMs": 103,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_COMMAND",
+              "kind": "FFPROBE_VERSION",
+              "sequence": 2
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 99,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 18922,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 100,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 17327,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 302,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 38834,
+                  "system": 5983
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 96,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1179,
+                  "system": 1036
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 0,
+                  "system": 977
+                }
+              }
+            ],
+            "totalObservedMs": 602,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "FFPROBE_VERSION",
+            "outcome": "COMMAND_SUCCESS_ORIGINAL_CLOSED",
+            "originalClosureObserved": true,
+            "archiveObservation": "REUSED",
+            "phases": [
+              {
+                "phase": "HOST",
+                "observedMs": 78,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 4412,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "MANIFEST",
+                "observedMs": 1,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 527,
+                  "system": 930
+                }
+              },
+              {
+                "phase": "FF_ARCHIVES",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 16,
+                  "system": 4
+                }
+              },
+              {
+                "phase": "EXECUTABLES_TIME_BUNDLE_AND_BROKER",
+                "observedMs": 101,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 8952,
+                  "system": 6718
+                }
+              },
+              {
+                "phase": "BROKER_ADMISSION",
+                "observedMs": 104,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 9298,
+                  "system": 561
+                }
+              },
+              {
+                "phase": "BROKER_PREPARATION_OBSERVED",
+                "observedMs": 191,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 11025,
+                  "system": 7455
+                }
+              },
+              {
+                "phase": "COMMAND_ADMISSION",
+                "observedMs": 603,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 76579,
+                  "system": 8059
+                }
+              },
+              {
+                "phase": "PERMIT_EXECUTION_ORIGINAL_CLOSE",
+                "observedMs": 5,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 969,
+                  "system": 986
+                }
+              }
+            ],
+            "totalObservedMs": 1085,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_BROKER",
+              "kind": "SOURCE_PROBE",
+              "sequence": 3
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2293,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1749,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 10,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1313,
+                  "system": 613
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 79,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 3176,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 409,
+                  "system": 0
+                }
+              }
+            ],
+            "totalObservedMs": 98,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_COMMAND",
+              "kind": "SOURCE_PROBE",
+              "sequence": 3
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 191,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 21675,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 100,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 16167,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 299,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 38850,
+                  "system": 1499
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 8,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2352,
+                  "system": 88
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 561,
+                  "system": 0
+                }
+              }
+            ],
+            "totalObservedMs": 603,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "SOURCE_PROBE",
+            "outcome": "COMMAND_SUCCESS_ORIGINAL_CLOSED",
+            "originalClosureObserved": true,
+            "archiveObservation": "REUSED",
+            "phases": [
+              {
+                "phase": "HOST",
+                "observedMs": 4,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2270,
+                  "system": 1727
+                }
+              },
+              {
+                "phase": "MANIFEST",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 621,
+                  "system": 148
+                }
+              },
+              {
+                "phase": "FF_ARCHIVES",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 13,
+                  "system": 3
+                }
+              },
+              {
+                "phase": "EXECUTABLES_TIME_BUNDLE_AND_BROKER",
+                "observedMs": 92,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 6914,
+                  "system": 3962
+                }
+              },
+              {
+                "phase": "BROKER_ADMISSION",
+                "observedMs": 98,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 9297,
+                  "system": 630
+                }
+              },
+              {
+                "phase": "BROKER_PREPARATION_OBSERVED",
+                "observedMs": 201,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 17720,
+                  "system": 6178
+                }
+              },
+              {
+                "phase": "COMMAND_ADMISSION",
+                "observedMs": 603,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 79859,
+                  "system": 1604
+                }
+              },
+              {
+                "phase": "PERMIT_EXECUTION_ORIGINAL_CLOSE",
+                "observedMs": 97,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 3250,
+                  "system": 240
+                }
+              }
+            ],
+            "totalObservedMs": 1099,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_BROKER",
+              "kind": "SOURCE_DECODE",
+              "sequence": 4
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2195,
+                  "system": 808
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 10,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 575,
+                  "system": 134
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 10,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 736,
+                  "system": 2151
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 7,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 555,
+                  "system": 1119
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 353,
+                  "system": 83
+                }
+              }
+            ],
+            "totalObservedMs": 34,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_COMMAND",
+              "kind": "SOURCE_DECODE",
+              "sequence": 4
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 2,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1453,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 657,
+                  "system": 31
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 290,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 48547,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 303,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 36529,
+                  "system": 1129
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 431,
+                  "system": 100
+                }
+              }
+            ],
+            "totalObservedMs": 604,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "SOURCE_DECODE",
+            "outcome": "COMMAND_SUCCESS_ORIGINAL_CLOSED",
+            "originalClosureObserved": true,
+            "archiveObservation": "REUSED",
+            "phases": [
+              {
+                "phase": "HOST",
+                "observedMs": 5,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 3238,
+                  "system": 1011
+                }
+              },
+              {
+                "phase": "MANIFEST",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 740,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "FF_ARCHIVES",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 26,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "EXECUTABLES_TIME_BUNDLE_AND_BROKER",
+                "observedMs": 96,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 11467,
+                  "system": 1074
+                }
+              },
+              {
+                "phase": "BROKER_ADMISSION",
+                "observedMs": 34,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 4609,
+                  "system": 4341
+                }
+              },
+              {
+                "phase": "BROKER_PREPARATION_OBSERVED",
+                "observedMs": 366,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 10813,
+                  "system": 14587
+                }
+              },
+              {
+                "phase": "COMMAND_ADMISSION",
+                "observedMs": 604,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 87820,
+                  "system": 1309
+                }
+              },
+              {
+                "phase": "PERMIT_EXECUTION_ORIGINAL_CLOSE",
+                "observedMs": 3593,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 7750,
+                  "system": 10130
+                }
+              }
+            ],
+            "totalObservedMs": 4700,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_BROKER",
+              "kind": "NORMALIZE",
+              "sequence": 5
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1524,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 770,
+                  "system": 75
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 14,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1308,
+                  "system": 1063
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 73,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 1550,
+                  "system": 1874
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2494,
+                  "system": 0
+                }
+              }
+            ],
+            "totalObservedMs": 98,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "VIDEO_FORWARD_GATE",
+            "outcome": "GATE_CALLBACK_SUCCESS",
+            "originalClosureObserved": false,
+            "archiveObservation": "NOT_APPLICABLE",
+            "gate": {
+              "phase": "NATIVE_COMMAND",
+              "kind": "NORMALIZE",
+              "sequence": 5
+            },
+            "phases": [
+              {
+                "phase": "SESSION_BOOT_REFRESH",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 11933,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PG_CONNECTION_SETUP",
+                "observedMs": 198,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 23086,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "PIN_LOCKS_ENTRIES_AND_FRESHNESS",
+                "observedMs": 300,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 37479,
+                  "system": 448
+                }
+              },
+              {
+                "phase": "DRAFT_AUTH_AND_LEASE",
+                "observedMs": 8,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2405,
+                  "system": 0
+                }
+              },
+              {
+                "phase": "FINAL_FRESHNESS_COMMIT",
+                "observedMs": 3,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 420,
+                  "system": 0
+                }
+              }
+            ],
+            "totalObservedMs": 513,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          },
+          {
+            "kind": "DIAGNOSTIC_PARENT_OBSERVED_PREFLIGHT",
+            "role": "NORMALIZE",
+            "outcome": "COMMAND_SUCCESS_ORIGINAL_CLOSED",
+            "originalClosureObserved": true,
+            "archiveObservation": "REUSED",
+            "phases": [
+              {
+                "phase": "HOST",
+                "observedMs": 4,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 2146,
+                  "system": 1752
+                }
+              },
+              {
+                "phase": "MANIFEST",
+                "observedMs": 1,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 289,
+                  "system": 1054
+                }
+              },
+              {
+                "phase": "FF_ARCHIVES",
+                "observedMs": 0,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 23,
+                  "system": 5
+                }
+              },
+              {
+                "phase": "EXECUTABLES_TIME_BUNDLE_AND_BROKER",
+                "observedMs": 98,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 9256,
+                  "system": 2294
+                }
+              },
+              {
+                "phase": "BROKER_ADMISSION",
+                "observedMs": 99,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 7872,
+                  "system": 3026
+                }
+              },
+              {
+                "phase": "BROKER_PREPARATION_OBSERVED",
+                "observedMs": 206,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 13799,
+                  "system": 9794
+                }
+              },
+              {
+                "phase": "COMMAND_ADMISSION",
+                "observedMs": 601,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 79072,
+                  "system": 461
+                }
+              },
+              {
+                "phase": "PERMIT_EXECUTION_ORIGINAL_CLOSE",
+                "observedMs": 394,
+                "completed": true,
+                "cpuUsageMicros": {
+                  "user": 15042,
+                  "system": 4232
+                }
+              }
+            ],
+            "totalObservedMs": 1405,
+            "phasesTruncated": false,
+            "timeBasis": "PARENT_WALL_NOT_ISOLATED_C_OR_SQL_CPU",
+            "cpuScope": "API_PROCESS_DURING_PARENT_PHASE_NOT_CHILD_SQL_OR_EXCLUSIVE_TASK_CPU",
+            "scope": "OBSERVATION_ONLY_NOT_AUTHORIZATION_OR_JOB_ACCEPTANCE"
+          }
+        ],
+        "terminal": {
+          "kind": "DIAGNOSTIC_VIDEO_WORKER_TERMINAL",
+          "role": "WHOLE_VIDEO_WORKER",
+          "elapsedMs": 15104,
+          "remainingOriginalBudgetMs": -501,
+          "originalDeadlineExpired": true,
+          "cancelled": true,
+          "resourceSampleRecords": 12,
+          "terminalStatus": "WORKER_CLOSED",
+          "terminalOk": false,
+          "rootCode": -1,
+          "rootSignal": 9,
+          "originalClosureObserved": false,
+          "scope": "VALIDATED_C_TERMINAL_NOT_ORIGINAL_JOIN"
+        },
+        "jobFailure": {
+          "kind": "DIAGNOSTIC_VIDEO_JOB_FAILURE",
+          "stage": "NORMALIZED_VALIDATION",
+          "sequence": 5,
+          "elapsedMs": 15203,
+          "remainingOriginalBudgetMs": -503
+        },
+        "interpretation": {
+          "cpuSampling": "ELAPSED_SAMPLING_NOT_CPU_ACCOUNTING; MAIN_ISOLATE_INCLUDES_UNRELATED_WORK",
+          "gc": "SIGNIFICANT_SAMPLED_ELAPSED_BUCKET_NOT_EXCLUSIVE_CPU_OR_PROVEN_ROOT_CAUSE",
+          "nodeFile": "Run77observed1113ms versus historical Run74Source1972502ms; different runs/sampler/workload, not paired remedy proof",
+          "exclusiveCpu": "NOT_PROVEN",
+          "nativeChecksCompleted": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "performanceAcceptance": false,
+          "causalRemedy": "NOT_IMPLEMENTED"
+        },
+        "http": [
+          {
+            "kind": "UAT_HTTP_RESULT",
+            "operation": "video72-init",
+            "attempt": "video72-init-attempt",
+            "status": 201,
+            "state": "TEMPORARY",
+            "errorCode": null,
+            "durationMs": 1565,
+            "observedAt": "2026-12-14T05:15:27.290Z"
+          },
+          {
+            "kind": "UAT_HTTP_RESULT",
+            "operation": "video72-upload",
+            "attempt": "video72-upload-attempt",
+            "status": 200,
+            "state": "PENDING",
+            "errorCode": null,
+            "durationMs": 20192,
+            "observedAt": "2026-12-14T05:15:47.484Z"
+          },
+          {
+            "kind": "UAT_HTTP_RESULT",
+            "operation": "video72-finalize",
+            "attempt": "video72-z-producer",
+            "status": 500,
+            "state": null,
+            "errorCode": "INTERNAL_SERVER_ERROR",
+            "durationMs": 17698,
+            "observedAt": "2026-12-14T05:16:05.182Z"
+          },
+          {
+            "kind": "UAT_DRIVER_FAILED",
+            "code": "UAT_MEDIA_OPERATION_FAILED",
+            "observedAt": "2026-12-14T05:16:05.663Z"
+          }
+        ],
+        "phase30Acceptance": false,
+        "observedAt": "2026-12-14T05:18:00.509Z",
+        "cpuRanked": [
+          {
+            "label": "IDLE",
+            "elapsedSamplingMicros": 8992209,
+            "samples": 423
+          },
+          {
+            "label": "GC",
+            "elapsedSamplingMicros": 3156541,
+            "samples": 47
+          },
+          {
+            "label": "OTHER_JS",
+            "elapsedSamplingMicros": 1129608,
+            "samples": 18
+          },
+          {
+            "label": "NATIVE_ARTIFACT_PROTOCOL",
+            "elapsedSamplingMicros": 912945,
+            "samples": 21
+          },
+          {
+            "label": "NODE_CRYPTO",
+            "elapsedSamplingMicros": 889849,
+            "samples": 24
+          },
+          {
+            "label": "HTTP_TRANSPORT",
+            "elapsedSamplingMicros": 628336,
+            "samples": 14
+          },
+          {
+            "label": "NODE_FS",
+            "elapsedSamplingMicros": 540571,
+            "samples": 17
+          },
+          {
+            "label": "FINALIZE",
+            "elapsedSamplingMicros": 500210,
+            "samples": 15
+          },
+          {
+            "label": "UNATTRIBUTED",
+            "elapsedSamplingMicros": 490432,
+            "samples": 7
+          },
+          {
+            "label": "PG_PARSER",
+            "elapsedSamplingMicros": 100051,
+            "samples": 1
+          },
+          {
+            "label": "PG_CLIENT_POOL",
+            "elapsedSamplingMicros": 37608,
+            "samples": 5
+          },
+          {
+            "label": "SQL_OWNER_ADMISSION",
+            "elapsedSamplingMicros": 21102,
+            "samples": 2
+          },
+          {
+            "label": "AUTH_IDENTITY",
+            "elapsedSamplingMicros": 0,
+            "samples": 0
+          },
+          {
+            "label": "BOOT_FRESHNESS",
+            "elapsedSamplingMicros": 0,
+            "samples": 0
+          },
+          {
+            "label": "PG_SASL",
+            "elapsedSamplingMicros": 0,
+            "samples": 0
+          },
+          {
+            "label": "NODE_TLS",
+            "elapsedSamplingMicros": 0,
+            "samples": 0
+          }
+        ],
+        "candidateNextInvestigation": "Bounded allocation audit of original admission/control/freshness and constructor/normalization stages; map aggregateGC to available time buckets without exclusive attribution. Do not alter gc flags, disable checks, share unproven mutable custody or retry unchanged for acceptance.",
+        "performanceRemedyImplemented": false
+      },
+      "nextAction": "BOUNDED_ALLOCATION_AUDIT_OF_CONTROL_FRESHNESS_CONSTRUCTOR_AND_NORMALIZED_VALIDATION; GC_ELAPSED_BUCKET_NOT_EXCLUSIVE_ROOT_CAUSE; NO_UNCHANGED_ACCEPTANCE_RETRY_OR_INTEGRITY_WEAKENING",
+      "performanceAcceptance": false,
+      "remedyImplemented": false,
+      "phase30Acceptance": false,
+      "disposition": "001_DONE_002_REMEDIATE_AND_RETEST_003_006_NOT_STARTED_STOP_BEFORE31",
+      "originalRuntimeClosed": {
+        "kind": "DIAGNOSTIC_RUNTIME_CLOSED",
+        "scope": "OWNED_DIAGNOSTIC_WAITING_CLOSED",
+        "runId": "7bd14332-3385-4f2b-931c-49fe87ae1843",
+        "waitingNonce": "cb87ac4e-534e-49d6-9a5e-383751e3b5e8",
+        "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+        "manifestSha256": "1468d958075e5501b94c869313e707018e571204c087ffe57d5f0c45a4f50888"
+      },
+      "finalRunReadback": {
+        "kind": "UAT_EXACT_RUN_READBACK",
+        "runId": "7bd14332-3385-4f2b-931c-49fe87ae1843",
+        "state": [
+          {
+            "run_state": "CLOSED",
+            "expired": true,
+            "control_state": "CONSUMED",
+            "consumed_at": "2026-12-14T05:14:35.458Z"
+          }
+        ],
+        "owned": {
+          "attachments": 1,
+          "objects": 1,
+          "cleanup_jobs": 1
+        },
+        "sessions": [
+          {
+            "id": "18c59219-cdb7-4bc4-bc9e-dfd4e4b67abf",
+            "revoked": true,
+            "expired": true
+          }
+        ],
+        "attempts": [
+          {
+            "state": "AVAILABLE",
+            "count": 4
+          },
+          {
+            "state": "BOUND",
+            "count": 3
+          }
+        ],
+        "operations": [
+          {
+            "operation_key": "policy-i001",
+            "state": "BOUND"
+          },
+          {
+            "operation_key": "policy-i003",
+            "state": "BOUND"
+          },
+          {
+            "operation_key": "policy-i006",
+            "state": "BOUND"
+          }
+        ],
+        "attachmentStates": [
+          {
+            "id": "e90ba06b-17d5-448c-a4ef-fb53954f69d3",
+            "format": "VIDEO",
+            "state": "DELETED",
+            "rejection_code": "PROCESSING_FAILED",
+            "physically_clean": true,
+            "upload_slot_held": false,
+            "pending_slot_held": false,
+            "lease_owner": null
+          }
+        ],
+        "producerLeases": [],
+        "observedAt": "2026-12-14T05:21:01.775Z",
+        "pgState": "CLOSED"
+      },
+      "cleanup": {
+        "kind": "UAT_EXACT_OWNED_CLEANUP",
+        "runId": "7bd14332-3385-4f2b-931c-49fe87ae1843",
+        "scope": "LITERAL_OWNED_FIXTURES_ONLY",
+        "retained": [
+          {
+            "id": "e90ba06b-17d5-448c-a4ef-fb53954f69d3",
+            "state": "DELETED",
+            "physically_clean": true
+          }
+        ],
+        "exactAbsent": 3,
+        "unresolvedJobs": 0,
+        "globalScan": false,
+        "productRetention": "UNCHANGED_NOT_PURGED",
+        "observedAt": "2026-12-14T05:20:50.825Z"
+      },
+      "terminalMetadataInventory": {
+        "kind": "UAT_EXACT_TERMINAL_METADATA_INVENTORY",
+        "runId": "7bd14332-3385-4f2b-931c-49fe87ae1843",
+        "attachments": [
+          {
+            "id": "e90ba06b-17d5-448c-a4ef-fb53954f69d3",
+            "uploader_id": "a2addeae-8e0c-4880-828f-0978e3476ba3",
+            "state": "DELETED",
+            "physical_cleanup_at": "2026-12-14T05:20:48.660Z",
+            "terminal_retention_earliest": "2026-12-21T05:20:48.660Z",
+            "purge_eligible": false
+          }
+        ],
+        "objects": [
+          {
+            "id": "c2d0707f-2d0b-4f7f-b741-27dbbeb01e3b",
+            "attachment_id": "e90ba06b-17d5-448c-a4ef-fb53954f69d3",
+            "status": "DELETED",
+            "put_uncertain": false,
+            "put_settled": true
+          }
+        ],
+        "jobs": [
+          {
+            "id": "3bd54aca-20f9-45ae-bc83-88f4c6bd45a6",
+            "attachment_id": "e90ba06b-17d5-448c-a4ef-fb53954f69d3",
+            "object_id": "c2d0707f-2d0b-4f7f-b741-27dbbeb01e3b",
+            "completed_at": "2026-12-14T05:20:47.769Z",
+            "lease_owner": null,
+            "last_error_code": null
+          }
+        ],
+        "liveObjects": 0,
+        "unresolvedJobs": 0,
+        "ttlChanged": false,
+        "purged": false,
+        "sqlWrites": false,
+        "observedAt": "2026-12-14T05:21:02.718Z",
+        "pgState": "CLOSED"
+      },
+      "archive": {
+        "directory": "phase30-uat-media/runs/7bd14332-3385-4f2b-931c-49fe87ae1843",
+        "indexSha256": "d0ab704ded5de1f803af8bd7a8b796f3255dd85cfe45caebf94dbddb1e14e5b6",
+        "files": [
+          {
+            "name": "api-cpu-observation.json",
+            "bytes": 9388,
+            "sha256": "83e6e2e4084834ee7437d9b087d2a8b1ab4a8c91c1d8f8110b336295e40a3cc2",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "attempt-summary.json",
+            "bytes": 7868,
+            "sha256": "15161a2ba3eff3ff9c6c7a76ab82273cf8da99792d715791671bb3a25e609fd8",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "boot.json",
+            "bytes": 503,
+            "sha256": "3d1e60876f6450e2dd41af71fa1080e7c33e60806cc5a31d30402725eb01ceb5",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "cleanup-receipt.json",
+            "bytes": 431,
+            "sha256": "7d7e318ad33a1593e7c0bc5c06c01d6772a023833acd8cad0e8642e37f11891a",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "closed.json",
+            "bytes": 344,
+            "sha256": "b9a2c2e522e441899d5d0dc97c899038344d6a57f5f6e90c426817d91de7a4d5",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "diagnostic-deployment-observation.json",
+            "bytes": 347,
+            "sha256": "6ad820ce96931dc685624c3b373a4138f7513207a1303a50448e85f00f065e93",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "diagnostic-observation.json",
+            "bytes": 36350,
+            "sha256": "3df89141e3b9c7f0715952d3e4894cdff363283afdb538d0955694756250cf97",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "diagnostic-settings-observation.json",
+            "bytes": 289,
+            "sha256": "d61ac74562b522fa2213b51a2e50a05c1673a7d7ac84cfa77269073f923121df",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "health-observation-scope.json",
+            "bytes": 365,
+            "sha256": "768acb8b3774f129195e39e9a67499dd6b21c52958dca4e6d5028ad859c6f703",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "http-ready-observation.json",
+            "bytes": 838,
+            "sha256": "32b3e2b55394e8a0e097540985050568abf18a43ecfc9b76e90e3102c73c94a0",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "http-results.jsonl",
+            "bytes": 708,
+            "sha256": "f46b89d171e78077cb2c5f5e861353672ef22ed0748a9a44617cac3e93629ba8",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "inert-read-plan.json",
+            "bytes": 13240,
+            "sha256": "f482766e3e0a2b4cdc2b287299d1e23f8c67655fb57a374e2c232a230452401e",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "inputs.json",
+            "bytes": 1675,
+            "sha256": "31ead6a76c2abcc0305ad154a42f517c54f80f16f179f0d5c4979e9eb1613ae3",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "live-manifest.json",
+            "bytes": 9944,
+            "sha256": "1468d958075e5501b94c869313e707018e571204c087ffe57d5f0c45a4f50888",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "native-exit-observation.json",
+            "bytes": 192,
+            "sha256": "2e37655db04118c5682e5fc98c7fa13e32854d50042216c075ac46ec36c44cb5",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "observed-build-log.json",
+            "bytes": 238,
+            "sha256": "e08beb3012780c7d7ee7312dc8965cd34672f637e628aa1f12afaaba83a9507f",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "phase30-capture-log.cjs",
+            "bytes": 2632,
+            "sha256": "90d3399ccd9b45f4c43bc08e3aaeb9185756e5c7998d7eb82610cd58cf36912d",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-node-hash-chunk-comparison.cjs",
+            "bytes": 2680,
+            "sha256": "4e946e385411bb16ded6db3b9476e867308f530460c201ff8b3eeb892b7e9e25",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-node-hash-chunk-comparison.json",
+            "bytes": 5577,
+            "sha256": "7ef4ea2370e86b245e054e571d635415430692125f1b51a5f1c783997133d6c6",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-prepare-video77.cjs",
+            "bytes": 4788,
+            "sha256": "447619909578dd064dcc28da342f8935f80b3b8483304d3f9fb39ecb5a3422ba",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-run76-workspace-lifecycle.json",
+            "bytes": 10170,
+            "sha256": "0c28285664b8c5705769e787bb8a55809f7402390285c9591023dddad1efc122",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-run77-performance-analysis.json",
+            "bytes": 60607,
+            "sha256": "d5d946f1abbd14f1b9cfd7bae928110def1e2cc52d602645a3761f0f9fc60f64",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-run77-terminal-inventory.cjs",
+            "bytes": 2579,
+            "sha256": "418584607562861363b9106c89b92dda112ea868f9104973f0345c4394210ebb",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-source198-lifecycle.json",
+            "bytes": 39180,
+            "sha256": "2a1b37f34535fdedf15a6a2754b92f2edd0d6e7a2748de6374427492f683e389",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-source198-post-ci-proof.json",
+            "bytes": 11010,
+            "sha256": "2bf158503a8af81fff19bed5ad7fcfde48d8f9dc29d1f1b283180502b1e208a2",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-source198-pr-ci-proof.json",
+            "bytes": 18206,
+            "sha256": "53be5cb5381f6d2f60f76d605da8e8dcec9a84fff2c122182921727f520ebb2b",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-cleanup.cjs",
+            "bytes": 3265,
+            "sha256": "00017bc40a1aa68f0f54540818c49752eb181152ee81dfeab6f75202dadd0d37",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-command-verify.cjs",
+            "bytes": 6614,
+            "sha256": "11fdf89948c3086bb561a8694365602551419e8c9342750a994bb013988323e6",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-control.cjs",
+            "bytes": 5973,
+            "sha256": "780268b3d9dc4a565bb68a07512b8094720dad37ea311432a19246cc1c507207",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-cpu-mode.test.cjs",
+            "bytes": 4406,
+            "sha256": "43bfbd60a2e6192d2406716d2e49220ce7c741e627350c8eb832e1877782e176",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-driver.cjs",
+            "bytes": 22542,
+            "sha256": "58aef49f14846263792e275ea1c1496919d170371ffdf5b7a1ba87a4a133c99f",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-health.cjs",
+            "bytes": 858,
+            "sha256": "88407ab6bdfff61074cf0a94e62f4504a007b2cfd4935802b4003187bc315c94",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-http-ready.cjs",
+            "bytes": 3023,
+            "sha256": "bcec3cc102679a4bb62e001479d7f8344704ed56e0f5526404e2a9998637ba87",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-readback.cjs",
+            "bytes": 3741,
+            "sha256": "2b480ea4537599aedd1f14622bd2d91be542a437718ee64ea876cb19fab4c569",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-retire.cjs",
+            "bytes": 6068,
+            "sha256": "764f424486451d4c7ab5144de2a12df43862983ec5c2e8f413f85a51e652be71",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-seal.cjs",
+            "bytes": 2223,
+            "sha256": "5dfa2cdb13f9e7c261a374ab07c0de3c9137ffbe4db9bc896f73865bcdba614d",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-uat-session.cjs",
+            "bytes": 13122,
+            "sha256": "8de8e06dbcbff8fab3a9369c0c23ee5cf1be5b7c72bcdf8059e6e5e356b60061",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-video77-adoption.json",
+            "bytes": 953,
+            "sha256": "09a979dc2d5e26c6cf35feb69d5bcca5497e8dd195718bfac2057c9ebfa5457b",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "phase30-video77-preparation.json",
+            "bytes": 3242,
+            "sha256": "c4737f57464ca4c113b9da8b40f3d7b310289cd79187e725e160b30a490e12d2",
+            "scope": "FIXED_OPERATOR_ANALYSIS_OR_SOURCE_LIFECYCLE_SCOPE_ONLY"
+          },
+          {
+            "name": "pre-close-readback.json",
+            "bytes": 1399,
+            "sha256": "781d052f05addd0a4f5f3c79c5b93e5033d66ba3ad2f957118d4b6e2253be5e6",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "pre-retirement-readback.json",
+            "bytes": 1248,
+            "sha256": "7fa0bd728cd3b8ed5dd91c684099408e2a1376cb8d86761adad3eaac025ac825",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "promotion-observation.json",
+            "bytes": 902,
+            "sha256": "743f29dc8ee40bf459a312ac9fd18626f99260ab4b134d0c5ce21b6edf76a466",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "provider-closed-observation.json",
+            "bytes": 649,
+            "sha256": "a6d0a68e3f752370b6dfe0b8e010e9d4946854f24f934690fb625c34ac461252",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "restoration-build-observation.json",
+            "bytes": 220,
+            "sha256": "d081f20ca5ebd3e85ddeffd7a975443ca279a4af58ee041b3dfbeb48d5355f10",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "restoration-health-observation.json",
+            "bytes": 281,
+            "sha256": "91c63bfe20271f6d70224b158da3b5c54d15406ab2f48384aca011279ad87791",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "restoration-observation.json",
+            "bytes": 1067,
+            "sha256": "abbf8e88ff64bcdf7469ae6b902faa384bc797d7f434c2859c0e3ba83e147318",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "restoration-settings-observation.json",
+            "bytes": 319,
+            "sha256": "4192af6073745a3d5613ee2b644fef6741940d42a18e5a1029bc1b7d9319c176",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "run-readback.json",
+            "bytes": 1246,
+            "sha256": "a822911d58c453c0965c86c6096561eb2c92eee58960979948f30089be945216",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "runtime-approval.json",
+            "bytes": 468,
+            "sha256": "5f9697c53b5c5396f8d2a106ca7c8249cfdf29633482abff6343b60a28bb9a3b",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "source-independent-preparation/inert-read-plan.json",
+            "bytes": 13240,
+            "sha256": "f482766e3e0a2b4cdc2b287299d1e23f8c67655fb57a374e2c232a230452401e",
+            "scope": "STATIC_PRE_ADOPTION_TEMPLATE_NOT_ACTUAL_SESSION"
+          },
+          {
+            "name": "source-independent-preparation/inputs.json",
+            "bytes": 1614,
+            "sha256": "973a04a9183b77eadd53faee6d15e8a1279cdb1669622954076be19a94c01801",
+            "scope": "STATIC_PRE_ADOPTION_TEMPLATE_NOT_ACTUAL_SESSION"
+          },
+          {
+            "name": "source198/docs/handoffs/phase30-api-cpu-capture.md",
+            "bytes": 7452,
+            "sha256": "fa7d098618169235b94534a7d7e9e63b60e527ded68f0e83fb1ed7193c6adfbd",
+            "scope": "FIXED_MERGED_SOURCE198_GIT_BLOB"
+          },
+          {
+            "name": "source198/src/attachments/test-admission/diagnostic-api-cpu-capture.ts",
+            "bytes": 16906,
+            "sha256": "2be1549a8457edfdaa58187cad45416b944046aa2250ac6225ccdb7db8aab293",
+            "scope": "FIXED_MERGED_SOURCE198_GIT_BLOB"
+          },
+          {
+            "name": "source198/src/attachments/test-admission/diagnostic-provider-closure.ts",
+            "bytes": 4523,
+            "sha256": "19caec39e4fc3ea61b3d6a72f69b180461b404c35eca0226e3ec306b06b018c7",
+            "scope": "FIXED_MERGED_SOURCE198_GIT_BLOB"
+          },
+          {
+            "name": "source198/src/attachments/video-processing/controlled-video-worker-custody.ts",
+            "bytes": 33993,
+            "sha256": "059b806c820c27d96407a52fe58563faa5c94e9d7b3d275867859205a75c76de",
+            "scope": "FIXED_MERGED_SOURCE198_GIT_BLOB"
+          },
+          {
+            "name": "source198/src/attachments/video-processing/time-version-admission.ts",
+            "bytes": 21675,
+            "sha256": "3918ad4a5aeefb6baca0816ebbcbcb7824ebdbacbfbf96d53a7770b73eeb5eb2",
+            "scope": "FIXED_MERGED_SOURCE198_GIT_BLOB"
+          },
+          {
+            "name": "start-command.txt",
+            "bytes": 3237,
+            "sha256": "2503257786579a5de132db88a8a34bdc4ecaf8feca3a0a2379c97268e6588a11",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "terminal-metadata-inventory.json",
+            "bytes": 1146,
+            "sha256": "e2bb5de7ac2b29abd37733ed6bfc557c3cd22f5d9c55725cb63cf0ce344778d2",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          },
+          {
+            "name": "waiting.json",
+            "bytes": 478,
+            "sha256": "5bfacd36bf919e767b7c712194e603defa69e11292b5bbd841457a8b9f54fe46",
+            "scope": "ACTUAL_RUN77_CPU_SAMPLED_VIDEO_FAILURE_CLEANUP_RESTORE_NOT_PERFORMANCE_ACCEPTANCE"
+          }
+        ]
+      }
     }
   ],
   "authPrerequisiteSourceLifecycle": {
@@ -74151,12 +77438,12 @@
     "branchCleanup": "REMOTE_AND_LOCAL_TEMPORARY_BRANCH_REMOVED"
   },
   "currentOrdinaryTest": {
-    "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+    "runId": "7bd14332-3385-4f2b-931c-49fe87ae1843",
     "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
     "descriptorSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
-    "deploymentId": "dep-dcfnf05g1s2s73b81hm0",
+    "deploymentId": "dep-dcfnppfb9u1s73cc4vu0",
     "status": "Deploy succeeded|Live",
-    "duration": "1m 15s",
+    "duration": "1m 18s",
     "savedAndReloadedExact": true,
     "ordinaryCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
     "allFourFlagsFalse": true,
@@ -74175,10 +77462,10 @@
       "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
       "frame": "DENY",
       "nosniff": "nosniff",
-      "observedAt": "2026-12-14T05:00:24.332Z"
+      "observedAt": "2026-12-14T05:24:02.966Z"
     },
     "actualOrdinaryStartLogObserved": false,
-    "observedAt": "2026-12-14T05:01:09.712Z"
+    "observedAt": "2026-12-14T05:24:44.889Z"
   },
   "originalClockBridgeRemediation": {
     "pr": 169,
@@ -74289,13 +77576,13 @@
   },
   "nextRuntimeAction": {
     "status": "REMEDIATE_AND_RETEST",
-    "run76": "FOUR_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_HTTP_SQL_PROVIDER_AND_EXACT_ABSENCE_PASS",
-    "acceptedSubset": "FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_HTTP_SQL_RUNTIME_PROVIDER_CLOSURE_AND_TWO_LITERAL_KEY_ABSENCE_ONLY",
-    "video": "SOURCE198_VIDEO_NOT_RUN; PREVIOUS_SOURCE197_RUN74_MEASURED_FAIL_UNRESOLVED; SIGKILL_CAUSE_NOT_PROVEN; LAZY_BOUNDARY_NOT_REACHED",
-    "required": "Implement and verify an evidence-backed VIDEO remedy preserving the original fixture, all ten checks, integrity/custody, whole15000ms deadline and caps. Independently complete remaining header/cancellation/expiry/product-rate/count/quota and restart/provider-failure recovery matrices. No unchanged VIDEO blind retry. Do not infer global storage absence or provider zero from SQL.",
+    "run77": "CPU_SAMPLED_VIDEO_FAIL_ORIGINAL_DEADLINE_AFTER_NORMALIZE_BEFORE_OUTPUT_CHECKS",
+    "required": "Bounded allocation audit of control/freshness, constructors and normalized validation. CPU sampler showed significant GC elapsed bucket but does not prove exclusive CPU or causal root. Preserve original fixture/all10checks/whole15000ms/caps/full integrity/custody; no unchanged acceptance retry, speculative GC flags or unproven mutable snapshot/cache reuse.",
+    "source198Video": "CPU_SAMPLED_FAIL_NO_PERFORMANCE_ACCEPTANCE",
+    "priorRun76CoarsePostExhaustion": "PASS_BOUNDED_CASES_ONLY_NOT_PRODUCT_RATE_QUOTA",
     "remaining002Groups": [
       "VIDEO_WHOLE_15S_AND_COMPLETE_RESOURCE_INTERFERENCE",
-      "OTHER_ACCOUNTING_HEADER_CANCELLATION_EXPIRY_PRODUCT_RATE_COUNT_QUOTA_GAPS_COARSE_POST_EXHAUSTION_PASSED",
+      "OTHER_HEADER_CANCELLATION_EXPIRY_PRODUCT_RATE_COUNT_QUOTA_GAPS",
       "RESTART_PROVIDER_FAILURE_RECOVERY_GAPS"
     ],
     "downstream": "003-006_NOT_STARTED_RETAINED_DEPENDENCIES",
@@ -85413,6 +88700,110 @@
     "ordinaryRestoreVerified": true,
     "ordinaryStartLog": "NOT_CAPTURED",
     "videoAcceptance": false,
+    "phase30Acceptance": false
+  },
+  "previousRun77Render": {
+    "classification": "EXISTING_TEST_ONLY",
+    "service": "srv-dahnerh594qs73fp3420",
+    "branch": "dev",
+    "source": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+    "deployment": "dep-dcfnf05g1s2s73b81hm0",
+    "status": "LIVE_ORDINARY_SOURCE198_AFTER_RUN76_FOUR_FIXED_NEGATIVE_CASES_PASS",
+    "ordinaryStart": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "buildSourcePin": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+    "autoDeploy": false,
+    "restoreHealth": {
+      "status": 200,
+      "environment": "test",
+      "ok": true,
+      "cacheControl": null,
+      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+      "frame": "DENY",
+      "nosniff": "nosniff",
+      "observedAt": "2026-12-14T05:00:24.332Z"
+    },
+    "storageProvider": "r2",
+    "authPersistencePrerequisite": "REMOVED_IN_PR162_NATIVE_SQL_IDENTITY_RETAINED_NO_AGENT_GLOBAL_ENV_CHANGE",
+    "activeDiagnosticRun": false,
+    "processorResourcesSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
+    "buildCommand": "npm ci --include=dev && node scripts/build-phase30-diagnostic.cjs \"$RENDER_GIT_COMMIT\"",
+    "observedAt": "2026-12-14T05:01:09.712Z",
+    "observationScope": "FOUR_FIXED_CASES_PLUS_COARSE_POST_EXHAUSTION_ONLY_NOT_VIDEO_OR_FULL_PHASE_ACCEPTANCE",
+    "actualOrdinaryStartLogObserved": false
+  },
+  "previousRun77CurrentOrdinaryTest": {
+    "runId": "ef683bdc-b265-4ff8-a830-16801ceea520",
+    "sourceSha": "5dc96ef6bf1102d9e74a3b326ba4e658222b6a35",
+    "descriptorSha256": "0f3720587e0df843ddc61cfc0166acaa669b6f344ffbfe11089a51b5944d72ca",
+    "deploymentId": "dep-dcfnf05g1s2s73b81hm0",
+    "status": "Deploy succeeded|Live",
+    "duration": "1m 15s",
+    "savedAndReloadedExact": true,
+    "ordinaryCommand": "ATTACHMENTS_ENABLED=false ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=false npm run start",
+    "allFourFlagsFalse": true,
+    "planFree": true,
+    "planObservation": {
+      "monthlyUsd": 0,
+      "cpu": 0.1,
+      "memoryMiB": 512,
+      "actualCheckedFree": true
+    },
+    "health": {
+      "status": 200,
+      "environment": "test",
+      "ok": true,
+      "cacheControl": null,
+      "csp": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'self'",
+      "frame": "DENY",
+      "nosniff": "nosniff",
+      "observedAt": "2026-12-14T05:00:24.332Z"
+    },
+    "actualOrdinaryStartLogObserved": false,
+    "observedAt": "2026-12-14T05:01:09.712Z"
+  },
+  "previousRun77NextRuntimeAction": {
+    "status": "REMEDIATE_AND_RETEST",
+    "run76": "FOUR_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_HTTP_SQL_PROVIDER_AND_EXACT_ABSENCE_PASS",
+    "acceptedSubset": "FOUR_FIXED_NEGATIVE_PLUS_COARSE_POST_EXHAUSTION_HTTP_SQL_RUNTIME_PROVIDER_CLOSURE_AND_TWO_LITERAL_KEY_ABSENCE_ONLY",
+    "video": "SOURCE198_VIDEO_NOT_RUN; PREVIOUS_SOURCE197_RUN74_MEASURED_FAIL_UNRESOLVED; SIGKILL_CAUSE_NOT_PROVEN; LAZY_BOUNDARY_NOT_REACHED",
+    "required": "Implement and verify an evidence-backed VIDEO remedy preserving the original fixture, all ten checks, integrity/custody, whole15000ms deadline and caps. Independently complete remaining header/cancellation/expiry/product-rate/count/quota and restart/provider-failure recovery matrices. No unchanged VIDEO blind retry. Do not infer global storage absence or provider zero from SQL.",
+    "remaining002Groups": [
+      "VIDEO_WHOLE_15S_AND_COMPLETE_RESOURCE_INTERFERENCE",
+      "OTHER_ACCOUNTING_HEADER_CANCELLATION_EXPIRY_PRODUCT_RATE_COUNT_QUOTA_GAPS_COARSE_POST_EXHAUSTION_PASSED",
+      "RESTART_PROVIDER_FAILURE_RECOVERY_GAPS"
+    ],
+    "downstream": "003-006_NOT_STARTED_RETAINED_DEPENDENCIES",
+    "phase30Acceptance": false
+  },
+  "run77Checkpoint": {
+    "status": "CPU_SAMPLED_VIDEO_FAIL_ORIGINAL_DEADLINE_AFTER_NORMALIZE_BEFORE_OUTPUT_CHECKS",
+    "allPrior76AttemptsUnchanged": true,
+    "archiveFiles": 59,
+    "archiveIndexSha256": "d0ab704ded5de1f803af8bd7a8b796f3255dd85cfe45caebf94dbddb1e14e5b6",
+    "cpuSampling": "COMPLETE_NATIVE_DEBT_FALSE_NO_PERFORMANCE_ACCEPTANCE",
+    "completedNativeSequences": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "incompleteNativeSequences": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "retainedSql": {
+      "attachments": 1,
+      "objects": 1,
+      "cleanup_jobs": 1
+    },
+    "physicalPlannedKeysAbsent": 3,
+    "unresolvedJobs": 0,
+    "ordinaryRestoreVerified": true,
+    "ordinaryStartLog": "NOT_CAPTURED",
     "phase30Acceptance": false
   }
 }
