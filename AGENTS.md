@@ -96,3 +96,13 @@ grant owner authorization for production, persistent-user-data collection,
 credentials, payment activation, security weakening or CI bypass.
 
 Examples: `feat(language-profile): add multilingual onboarding`, `feat(community): implement correction requests`, `feat(ai): add writing coach workflow`, `fix(auth): harden refresh-token rotation`, `refactor(onboarding): split state by responsibility`.
+
+## Workspace hygiene
+
+After each completed task or milestone, remove generated scripts, logs, profiles, duplicate fixtures and temporary folders that are no longer used. Do not accumulate them in the workspace root.
+
+- Use the operating-system temporary directory for disposable work, or one scoped scratch directory while the task is active.
+- Before removal, check direct and indirect dependencies, including paths loaded from JSON plans; preserve active tools, configuration, secrets, required evidence and unique unmerged work.
+- Keep one canonical copy of required evidence. Delete redundant copies only after verifying their byte lengths and hashes against the retained copy. Move unique historical material that still needs retention into a dated `_archive` directory with a path and hash inventory.
+- Verify resolved paths stay within the intended workspace and reject symbolic links or unlisted files before deleting a directory. Compare relevant checks before and after cleanup.
+- Remove merged temporary branches and worktrees after verifying integration and required CI. Report any exact cleanup blocker.
