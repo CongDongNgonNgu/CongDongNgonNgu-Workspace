@@ -1,3 +1,7 @@
+## Verified Phase30 product checkpoint - 2026-12-15
+
+Current development:001 DONE;002 remediation continues;003-005 IN_PROGRESS source/integration, not accepted;006 NOT_STARTED;STOP31. [Canonical checkpoint](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md) records three-repository SHAs, merged product work, pending PRs, the browser-verified API-root production hotfix and read-only VPS feasibility. No media enablement, runtime-target substitution,15s waiver or Task/Phase acceptance follows from this checkpoint. Earlier dated state below is historical.
+
 Current execution authority: [DEC-050](DECISIONS.md#dec-050---owner-permits-parallel-phase30-development-and-isolated-test-feasibility-assessment) permits003-005 development alongside002.001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-005 DEVELOPMENT_AUTHORIZED (not accepted);006 NOT_STARTED. Full acceptance/DEC-049/STOP31 and numeric/runtime gates remain; isolated existing-VPS TEST assessment is not runtime-target/deployment authorization. Earlier evidence snapshots below remain historical.
 
 # Phase30 Run88 fully offered declared-length413 case accepted - 2026-12-15
