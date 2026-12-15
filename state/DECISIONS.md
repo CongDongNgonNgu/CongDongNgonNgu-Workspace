@@ -373,3 +373,10 @@ The owner explicitly authorizes development of LNG-30-003,004 and005 in parallel
 The owner also authorizes assessment of an isolated Phase30 TEST environment on the existing VPS. This permits the bounded read-only feasibility/inventory work, not Production/media enablement, disruption of other applications, secret disclosure, new spending or an automatic change of accepted runtime environment. Any TEST provisioning/deployment or substitution for the current Render acceptance target must follow the owner's actual explicit authorization and retain isolation, evidence and rollback controls. The original15s processing policy, all10 native checks, full hashes/custody and other numeric/security requirements are unchanged by this sequencing/assessment decision.
 
 Authority: the owner's explicit current-conversation instruction, recorded here as a scoped paraphrase. Development start, integration readiness and acceptance are separate states. Historical snapshots and earlier sequential plans remain evidence of their cutoffs, with this decision authoritative for current execution order.
+
+
+## DEC-051 - Owner selects public read-only Swagger on API root
+
+**Date:** 2026-12-15. **Status:** ACCEPTED_OWNER_DOCUMENTATION_ACCESS_CHOICE.
+
+The owner clarified that opening the API hostname must display Swagger rather than health JSON, and explicitly selected immediate access without a separate documentation password. Publish the existing Swagger/OpenAPI implementation from dev through reviewed dev/main changes. Root redirects to /docs; public read-only UI/spec/local assets require no documentation credentials. Preserve API JWT/session/role/CSRF boundaries, no credential persistence, no Production browser execution, and docs-only CSP/no-store/noindex. Explicit documentation disable and optional authenticated mode remain operator choices. No application secrets, Production schema, media capabilities, processing budget or Phase30 acceptance/runtime target is changed by this decision. Real Chrome Work verification after automatic main deployment remains required.
