@@ -1,3 +1,23 @@
+# Phase30 source202 integrated and TEST Live; runtime acceptance remains pending - 2026-12-15
+
+Run86 09aa1b3a-c540-4b04-869b-3cd9b5000c99 used source201 16b2b023d839674843f02c2a001e5d5b4fcba44e and descriptor79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f. This separate CPU diagnostic enabled sampling and supplies no performance or complete resource acceptance. INIT201/1520ms, original native HTTPS upload200 PENDING/18807ms with original request/response/socket closure, FINALIZE500/17332ms. Commands0-6 closed; the unchanged original deadline expired during OUTPUT_DECODE7, leaving checks7-9 incomplete.
+
+The API CPU capture completed, scoped to the main isolate including unrelated work. Its attribution is elapsed sampling, not exclusive CPU accounting. GC and native protocol labels justify investigating allocation churn; they do not prove an exclusive cause or speedup. Run85 remains the latest sampler-disabled measured whole-video failure.
+
+Original runtime/provider closure and revoked/expired session were verified. Exact-owned cleanup found all3literal keys absent, no unresolved jobs, and DELETED/physically_clean metadata under unchanged product TTL. Ordinary TEST restored as dep-dcg1jld9fdbs73c41ml0, Live1m34s, health200/test at2026-12-14T16:33:51.938Z; exact four-false command, Running command and Nest startup were observed. The31-payload archive index is 69f9a6f6e278060e5c00c9e4f11b89fc1dc25bada70cfb078e4a588ae1fc3b61. No Production mutation or plan upgrade.
+
+PR202 merged as9dd39018be1f7624713256a381319b6831163a2f, treee45b49cd2687860c2e08838f363cae103144d535 equal to reviewed head02755e2068cc099d0351fbe65b18df90037d7d37. The private program-read buffer remains exclusive and capped at1MiB; full hashes/EOF/original FDs, all ten native checks and the original15s cap are unchanged. Independent code review found no actionable findings. Local179tests/11suites, final-head CI49434743787 and postmerge CI49437779388 passed; applicable original-header runs49434743702/49437779390 and fixed historical reproduction runs49434743629/49437779643 also passed. Historical reproduction is not current TEST artifact acceptance. Remote/local temporary branch and backend worktree were removed after verifying zero unique unmerged commits. Production main remainsfeae4e2c186795f1b1a4034e84f3fccd86330906. The isolated Windows experiment reduced allocation32buffers/9,306,088bytes to1buffer/1,048,576bytes; CPU and wall-time improvement remain unproven.
+
+Ordinary TEST source202 is Live at dep-dcg9e5uc6qcc73e55sl0, duration1m41s; its actual DIAGNOSTIC_BUILD descriptor is87c3541e0c0c1b5db70788a81f2f2d007de26fec4bf4eea6e34edaa0a9feb28a. Running the exact four-false command and Nest startup2026-12-15T01:27:20Z were observed; health200/test was observed at01:28:57.324Z. Later Settings readback reconfirmed the same source/deployment, readonly four-false command and Free banner; it is not a new health or media test.
+
+Run87 1ce684d4-72b5-4594-b454-61a10f9132ca is prepared with fresh IDs and CPU samplingfalse, but execution remains disabled and no session was created. A separate inert fully-offered declared-length413 case8e4a7c37-4a0a-4299-b271-8c902266131a retains Run51's zero-body gap. Local operator regressions153/153 and the separate413 preparation60/60 passed. Health observation has bounded baseline/concurrent/recovery probes and excludes observation overhead from recorded HTTP duration; this provides no RSS-tail or runtime acceptance by itself.
+
+The planned read-only exact-ID SQL preflight was not executed: automatic approval review reported a usage-limit failure, not an unsafe-action finding. Do not record unused-ID, new-session, video, resource or413 runtime success from these preparations. Source202 runtime acceptance remains NOT_RUN.
+
+002 remains REMEDIATE_AND_RETEST, 003-006 NOT_STARTED, Phase30 NOT_COMPLETE. Remaining002 gates include whole-video15s/complete resource interference, other headers/declared-length413/cancellation/expiry/product429/rate/count/quota/concurrency, and restart/provider-failure recovery. Do not replace those with this diagnostic or source tests.
+
+---
+
 # Phase30 Run85 native upload passed; whole video still exceeds15s - 2026-12-14
 
 Source201 remains16b2b023d839674843f02c2a001e5d5b4fcba44e / descriptor79481aa00f9da6aa2b987ead5213efe2130aa83aa86628c3e4b133332034619f. Workspace PR318 integrated the preceding source/Run81-82 evidence as0458dc9aba41849d6f5be23346ab6500843e81d7; PR/main CI and temporary branch/worktree cleanup passed. No backend source changed in these three operator trials.
