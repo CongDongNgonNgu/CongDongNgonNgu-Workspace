@@ -1,5 +1,9 @@
 # Phase 30 Tasks
 
+## Current development authorization - 2026-12-15
+
+[DEC-050](../../state/DECISIONS.md#dec-050---owner-permits-parallel-phase30-development-and-isolated-test-feasibility-assessment) authorizes003-005 development in parallel with002; no requirement below is removed.001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-005 DEVELOPMENT_AUTHORIZED, not accepted;006 NOT_STARTED. Integrate compatible shared/backend contracts behind disabled capabilities; all original acceptance and STOP31 remain. Existing-VPS isolated TEST feasibility assessment is authorized, with no automatic runtime-target substitution, deployment, Production or numeric-policy waiver.
+
 ## Current acceptance timing - owner override2026-12-04
 
 [DEC-049 owner direct UAT](OWNER-DIRECT-UAT-20261204.md) removes the natural seven-day observation/history prerequisite. Acceptance uses direct tests and real browser UAT performed by Codex after TEST deployment at006; owner extra testing is optional; minimumObservationDays=0. Product retention TTLs remain intact. Older seven-day acceptance requirements are superseded, not reported as passed.

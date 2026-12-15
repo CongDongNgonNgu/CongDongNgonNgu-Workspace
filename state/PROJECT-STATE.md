@@ -1,3 +1,5 @@
+Current execution authority: [DEC-050](DECISIONS.md#dec-050---owner-permits-parallel-phase30-development-and-isolated-test-feasibility-assessment) permits003-005 development alongside002.001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-005 DEVELOPMENT_AUTHORIZED (not accepted);006 NOT_STARTED. Full acceptance/DEC-049/STOP31 and numeric/runtime gates remain; isolated existing-VPS TEST assessment is not runtime-target/deployment authorization. Earlier evidence snapshots below remain historical.
+
 # Phase30 Run88 fully offered declared-length413 case accepted - 2026-12-15
 
 Run88 8e4a7c37-4a0a-4299-b271-8c902266131a on source2029dd39018be1f7624713256a381319b6831163a2f/descriptor87c3541e0c0c1b5db70788a81f2f2d007de26fec4bf4eea6e34edaa0a9feb28a returned413 INVALID_REQUEST/85byte private,no-store/nosniff JSON at03:24:40.270UTC. The original native client offered102401bytes with declared length102401 and verified request/response/socket closure. This is one fully offered POST /api/v1/attachments ceiling case; it does not prove server consumption of every byte or close Run51's zero-body/header-only gap.
