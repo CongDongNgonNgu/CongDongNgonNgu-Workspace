@@ -100,3 +100,11 @@ Required004-006 remain original acceptance plus threat-model inventory: separate
 ## Freeze approval and effective entry gate
 
 ARCHITECTURE_FROZEN=YES. Independent /root/storage_audit approves image source/raw/contract; independent /root/domain_audit approves architecture/domain/API/runner/video. Authorships are complementary and disclosed in REVIEW-001-FREEZE.md; neither approves its own implementation as independent review. All previous findings remediated; no remaining architecture finding. LNG_30_001=DONE after verified PR179 lifecycle; LNG_30_002=READY_NOT_STARTED and003-006 PLANNED_NOT_STARTED. Receipt publication/cleanup and terminal-relay gates still precede002 implementation. This is design approval, not deployed attachment safety or product acceptance.
+
+## Frontend build presentation configuration
+
+The shared browser route wrappers use public VITE_ATTACHMENTS_ENABLED plus VITE_ATTACHMENTS_IMAGE, VITE_ATTACHMENTS_VIDEO and VITE_ATTACHMENTS_TEXT. Only the exact string true enables a flag; global enablement and at least one explicitly enabled format are both required. Missing/false/malformed values disable media presentation. These build-time UI hints require a rebuild, contain no secrets, grant no API permission and never enable backend media. Approved TEST configuration must match the server format flags and the frozen per-scope format policy; actual environments remain unchanged until authorized rollout. Parent references and client validation never replace fresh server authorization or file validation.
+
+### Parent metadata and removed-file response shape
+
+Community PATCH may add attachmentMetadata: at most four unique entries {id,expectedMetadataVersion,caption,alt} whose IDs belong to the final retained/new attachment set. Existing safe normalization and optimistic versions apply in the same author post-edit transaction as text, binding order and removals; any invalid/foreign/stale entry rolls the entire edit back. Group/DM metadata editing remains unsupported. Their freshly authorized parent responses may add hasRemovedAttachments=true as a generic fallback when immutable original send IDs outlive live bindings; no deleted ID, filename, byte count, caption or locator is serialized. Missing optional fields preserve old-client behavior.
