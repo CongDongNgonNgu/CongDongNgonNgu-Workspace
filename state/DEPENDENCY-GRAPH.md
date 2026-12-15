@@ -1,5 +1,21 @@
 # Current Phase30 completion dependencies - 2026-11-26
 
+## Current Phase30 execution override - DEC-050 / 2026-12-15
+
+[Owner decision](DECISIONS.md#dec-050---owner-permits-parallel-phase30-development-and-isolated-test-feasibility-assessment) supersedes the earlier accepted002-before003 development-start edge only.
+
+```text
+001 DONE -> 002 backend/runtime IN_PROGRESS
+         -> 003 shared frontend DEVELOPMENT_AUTHORIZED
+         -> 004 Community DEVELOPMENT_AUTHORIZED
+         -> 005 Groups/Messages DEVELOPMENT_AUTHORIZED
+002-005 compatible contract/component integration -> required integrated acceptance
+006 NOT_STARTED -> full original acceptance/real-browser UAT/closeout -> STOP before31
+```
+
+Development authorization is not evidence of implementation, integration or acceptance. Technical dependencies remain; capabilities stay disabled until their applicable gates pass. Existing-VPS isolated TEST feasibility assessment does not substitute the accepted runtime target or waive15s/security/resource limits. DEC-049/product TTLs remain. Historical graph entries below retain their original cutoffs.
+
+
 001 DONE ->002 IN_PROGRESS/REMEDIATE_AND_RETEST (accounting integration, policy binding, exact allocation, bootstrap and actual TEST/provider/retention acceptance) ->003 shared frontend ->004 Community ->005 private groups/direct pairs ->006 full acceptance/cleanup ->Phase30 verified closeout ->STOP before31.003+ remain NOT_STARTED. Source-only/isolated proofs never satisfy deployed gates. Current completion path: phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/COMPLETION-PLAN-20261126.md. Earlier checkpoints below are historical.
 
 # Phase30 authorized dependency graph - 2026-10-21

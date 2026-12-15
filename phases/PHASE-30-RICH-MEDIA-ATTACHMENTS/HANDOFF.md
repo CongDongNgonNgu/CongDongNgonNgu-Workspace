@@ -1,3 +1,7 @@
+## Current owner authority - 2026-12-15
+
+[DEC-050](../../state/DECISIONS.md#dec-050---owner-permits-parallel-phase30-development-and-isolated-test-feasibility-assessment): proceed with003-005 development in parallel with002; this is start authority, not implementation or acceptance evidence.001 DONE;002 in progress/remediation;003-005 DEVELOPMENT_AUTHORIZED;006 NOT_STARTED. Retain full acceptance/DEC-049/STOP31. Existing-VPS isolated TEST feasibility assessment only; no15s waiver or automatic accepted-runtime substitution. Historical handoffs below keep their cutoffs.
+
 # Phase30 Run88 fully offered declared-length413 case accepted - 2026-12-15
 
 Run88 8e4a7c37-4a0a-4299-b271-8c902266131a on source2029dd39018be1f7624713256a381319b6831163a2f/descriptor87c3541e0c0c1b5db70788a81f2f2d007de26fec4bf4eea6e34edaa0a9feb28a returned413 INVALID_REQUEST/85byte private,no-store/nosniff JSON at03:24:40.270UTC. The original native client offered102401bytes with declared length102401 and verified request/response/socket closure. This is one fully offered POST /api/v1/attachments ceiling case; it does not prove server consumption of every byte or close Run51's zero-body/header-only gap.

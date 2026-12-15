@@ -1,5 +1,7 @@
 # LNG-30-001 attachment architecture
 
+Current execution order: [DEC-050](../../state/DECISIONS.md#dec-050---owner-permits-parallel-phase30-development-and-isolated-test-feasibility-assessment) allows003-005 development alongside unfinished002. The frozen architecture, format/security/numeric contracts and runtime enablement/acceptance gates remain intact; technical integration is still required. Existing-VPS isolated TEST feasibility is assessment only until actual owner deployment/runtime-target authorization. Earlier freeze statements below are historical.
+
 Recorded 2026-10-21 Asia/Saigon. Status: FROZEN_CONDITIONAL_TEST_CONTRACT. CONTRACT-001.md is the authoritative selected entity/API/format/limit/transaction/lifecycle contract; initial audit evidence remains preserved in PR177 and EVIDENCE-001.md. Original TASKS.md remains authoritative. LNG-30-002 must not start until001 Workspace publication/main/tree/branch-cleanup gates pass. Actual Render enablement remains mandatory002, not inferred from equivalent cgroups. Owner authorization covers001->006 then STOP; Phase31+ excluded.
 
 ## Source audit and reuse

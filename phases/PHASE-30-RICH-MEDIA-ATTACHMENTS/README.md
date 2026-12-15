@@ -1,5 +1,7 @@
 # Phase 30 — Rich Media & Attachments Platform
 
+Current owner sequencing: [DEC-050](../../state/DECISIONS.md#dec-050---owner-permits-parallel-phase30-development-and-isolated-test-feasibility-assessment) permits003-005 development alongside002, with no acceptance/numeric/runtime waiver.001 DONE;002 in progress;003-005 DEVELOPMENT_AUTHORIZED, not accepted;006 NOT_STARTED;STOP31. Existing-VPS isolated TEST feasibility assessment is authorized; deployment/runtime-target substitution needs actual owner authority. Earlier dated execution snapshots below are historical.
+
 Latest TEST rollout: [canonical schema installed and read back](RUNTIME-ROLLOUT-20261204.md); runtime157/launcher160 lifecycle and cleanup verified; exact TEST final build Live and browser health200, media/runtime acceptance and full browser UAT still pending.
 
 Current source/Render checkpoint: [runtime delivery2026-12-04](RUNTIME-DELIVERY-20261204.md). Browser access restored;157/160 CI pending, TEST deployment/browser UAT not yet performed. DEC-049 direct browser UAT has no natural seven-day wait.

@@ -10,5 +10,27 @@
   "executor": "CODEX_REAL_BROWSER",
   "browserUatStage": "006",
   "browserUatStatus": "PENDING_TEST_DEPLOYMENT",
-  "ownerManualTest": "OPTIONAL"
+  "ownerManualTest": "OPTIONAL",
+  "developmentSequencing": {
+    "decision": "DEC-050",
+    "ownerDecisionDate": "2026-12-15",
+    "parallelDevelopment": [
+      "LNG-30-003",
+      "LNG-30-004",
+      "LNG-30-005"
+    ],
+    "backend002CompletionRequiredToStartDevelopment": false,
+    "integration": "COMPATIBLE_FROZEN_SHARED_BACKEND_AND_DOMAIN_CONTRACTS_DISABLED_CAPABILITIES",
+    "acceptance": "ALL_ORIGINAL_001_006_GATES_UNCHANGED_NOT_GRANTED_BY_DEVELOPMENT_START",
+    "subphase006": "NOT_STARTED",
+    "stopBeforePhase": 31
+  },
+  "environmentAssessment": {
+    "authority": "DEC-050",
+    "scope": "EXISTING_VPS_ISOLATED_TEST_READ_ONLY_FEASIBILITY",
+    "runtimeTargetSubstitution": "NOT_AUTHORIZED_BY_ASSESSMENT_ALONE",
+    "testProvisioningOrDeployment": "REQUIRES_ACTUAL_OWNER_AUTHORIZATION",
+    "productionMedia": "NOT_AUTHORIZED",
+    "processingNumericPolicy": "UNCHANGED"
+  }
 }
