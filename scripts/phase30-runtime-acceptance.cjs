@@ -215,8 +215,8 @@ function validateOperatorReceipt(receipt, localLedger) {
   )
     fail();
   const validateLedger = (ledger) => {
-    if (!Array.isArray(ledger) || ledger.length !== 39) fail();
-    for (let i = 0; i < 39; i++) {
+    if (!Array.isArray(ledger) || ledger.length !== 42) fail();
+    for (let i = 0; i < 42; i++) {
       const r = ledger[i];
       exact(r, ["filename", "checksum"]);
       if (

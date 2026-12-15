@@ -2,7 +2,7 @@
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const h = require("./phase30-runtime-acceptance.cjs");
-const ledger = Array.from({ length: 39 }, (_, i) => ({
+const ledger = Array.from({ length: 42 }, (_, i) => ({
   filename: String(i + 1).padStart(4, "0") + "_synthetic.sql",
   checksum: "a".repeat(64),
 }));
@@ -103,8 +103,8 @@ test("HTTP client rejects redirects and keeps bearer private", async () => {
   client.close();
   await assert.rejects(client.request(null, "GET", "health"));
 });
-test("operator receipt pins dev SHA, TEST health and all39 migration checksums", () => {
-  const ledger = Array.from({ length: 39 }, (_, i) => ({
+test("operator receipt pins dev SHA, TEST health and all42 migration checksums", () => {
+  const ledger = Array.from({ length: 42 }, (_, i) => ({
     filename: String(i + 1).padStart(4, "0") + "_synthetic.sql",
     checksum: "a".repeat(64),
   }));
@@ -131,9 +131,24 @@ test("operator receipt pins dev SHA, TEST health and all39 migration checksums",
   ])
     assert.throws(() => h.validateOperatorReceipt(bad, ledger));
   const changed = structuredClone(ledger);
-  changed[38].checksum = "d".repeat(64);
+  changed[41].checksum = "d".repeat(64);
   assert.throws(() => h.validateOperatorReceipt(r, changed));
 });
+test("reviewed backend ledger42 matches actual files; truncated or extended ledgers fail closed", () => {
+  const current = h.loadLocalMigrationLedger();
+  assert.equal(current.length, 42);
+  assert.equal(h.validateOperatorReceipt({ ...receipt, migrationLedger: current }, current), true);
+  for (const count of [0, 39, 40, 41, 43]) {
+    const other = count <= current.length ? current.slice(0, count) : [...current, { filename: "0043_unreviewed.sql", checksum: "a".repeat(64) }];
+    assert.throws(() => h.validateOperatorReceipt({ ...receipt, migrationLedger: other }, other));
+  }
+  for (let i = 0; i < current.length; i++) {
+    const changed = structuredClone(current);
+    changed[i].checksum = changed[i].checksum === "a".repeat(64) ? "b".repeat(64) : "a".repeat(64);
+    assert.throws(() => h.validateOperatorReceipt({ ...receipt, migrationLedger: changed }, current));
+  }
+});
+
 test("exact TEST database guard rejects host override, duplicated TLS and production targets without connections", () => {
   const good =
     "postgresql://synthetic:synthetic@ep-crimson-grass-azmsfir8-pooler.c-3.ap-southeast-1.aws.neon.tech/neondb?sslmode=verify-full";

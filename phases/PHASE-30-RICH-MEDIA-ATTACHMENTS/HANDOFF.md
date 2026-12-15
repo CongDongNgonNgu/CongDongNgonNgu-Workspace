@@ -1,3 +1,9 @@
+## Acceptance tooling ledger synchronization - 2026-12-15
+
+The existing inert operator-receipt guard still required39migrations after reviewed Backend integration added0040/0041/0042. A real-files regression failed with PHASE30_RUNTIME_GUARD, then passed after the strict requirement became42; contiguous ordering, exact filename/checksum equality, TEST origin/health/dev SHA and no-operational-I/O guards remain. The Workspace CI sparse Backend fixture is pinned to reviewed dev9fef62ab94ab5ca186fdd2731a9661ad83e29b66. All20tool tests, selftest and six-file raw-evidence preservation pass locally; PR CI remains required. No schema application, TEST deployment, resource/acceptance policy change or historical receipt rewrite occurs.
+
+Backend PR220 post CI49551031657/reproduction49551031442/descriptor49551031460 all passed, reviewed tree equals merged dev9fef62ab94ab5ca186fdd2731a9661ad83e29b66, and temporary remote/local branch/worktree were deleted after zero-unique-commit verification. Workspace327 merged7e7e887ef80c2555b0343c680376855642e854ea with PR49551632986/post49551820494 passing and verified cleanup.002/003-005 remain IN_PROGRESS;006 NOT_STARTED. Real TEST API/browser evidence and Work tab confirmation remain pending; STOP before31.
+
 ## Original-video Linux result and product source checkpoint - 2026-12-15T13:28Z
 
 001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-005 IN_PROGRESS source integration, not accepted;006 NOT_STARTED. DEC-049 direct UAT, DEC-050 parallel development and STOP before31 remain.

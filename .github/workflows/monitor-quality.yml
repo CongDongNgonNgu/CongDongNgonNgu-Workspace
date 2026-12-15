@@ -35,7 +35,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: CongDongNgonNgu/CongDongNgonNgu-Back-End
-          ref: 872fad89ca4553574ddd406112e9e2d0677a4219
+          ref: 9fef62ab94ab5ca186fdd2731a9661ad83e29b66
           path: CongDongNgonNgu-Back-End
           persist-credentials: false
           sparse-checkout: |
