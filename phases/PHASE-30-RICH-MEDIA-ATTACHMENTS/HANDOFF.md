@@ -1,3 +1,11 @@
+## Community parent deletion source integrated - 2026-12-16
+
+001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-005 IN_PROGRESS source/integration, not accepted;006 NOT_STARTED. DEC-049/DEC-050 and STOP before31 remain.
+
+Backend PR229 merged dev c479a06a7f3ce1a6e4370659a40db60ac2a1988f. Deleting a Community parent now retires its files and live bindings and schedules exact object cleanup in the same transaction. Existing quota retention, audit TTL and public authorization remain. Required PR CI49769151265 and post CI49805720857 passed, including six real PostgreSQL deletion, rollback, concurrency and retention cases. Reviewed and merged trees match; both merged temporary branches/worktrees from229 and superseded230 were removed with zero unique unmerged commits. This is source verification; deployed API and browser acceptance remain outstanding.
+
+Operational-only PR231 merged main8f5362b9130bee92b7ffe1e3e9b92797bb8ba3a0: two existing preflight files add sanitized read-only Docker capability checks without starting services or containers. PR CI49806131372 passed; main post CI49809092877 is running. Host assessment has not executed. No TEST runtime activation, production media or acceptance-runtime substitution. Chrome Work connection is unavailable; preserve last observed Render source327 and all92 run evidence rather than infer deployment adoption.
+
 ## Runs91-92 private anonymous reads accepted after operator framing correction - 2026-12-16
 
 001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-005 IN_PROGRESS source/integration, not accepted;006 NOT_STARTED. DEC-049 direct UAT, DEC-050 and STOP before31 remain.
