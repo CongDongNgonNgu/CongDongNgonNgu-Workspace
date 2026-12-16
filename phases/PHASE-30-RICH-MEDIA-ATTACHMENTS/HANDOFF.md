@@ -1,3 +1,15 @@
+## Run90 anonymous private TEXT check stopped and cleaned - 2026-12-16
+
+001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-005 IN_PROGRESS source/integration, not accepted;006 NOT_STARTED. DEC-049/DEC-050 and STOP before31 remain.
+
+Run90 f04d157f-a961-4063-a9d0-b2d8e13bf8d1 used source32720572a26698c116feadf416c150aa6f831065, descriptor e4eb9cfdb5a8efb59eca41953694b26310319717f382699b1c64c12311582f84 and controlled deployment dep-dch4e9ek1f9s739855ug. Original window08:08:16.093-08:18:05UTC. INIT201, PUT200/PENDING, FINALIZE200/READY and metadata200/READY passed; canonical binding created only the declared PRIVATE synthetic parent. Owner GET200 returned the correct65536bytes/hash. Anonymous GET returned404 and the exact99byte unavailable JSON/hash, then strict validation failed with UAT_PRIVATE_READ_SCOPE. The failed header predicate was not recorded. HEAD, range and owner-after control did not execute: no anonymous matrix or new domain acceptance is claimed.
+
+Public TEST health separately showed111decoded bytes with Content-Length82 and Content-Encoding br. This supports proxy compression as a hypothesis, not proof of the failed attachment header. Existing operator now records bounded allowlisted header facts and requests Accept-Encoding:identity for anonymous reads; all validation gates remain unchanged. Focused18tests and123operator regressions passed. These post-run changes have not been live-accepted.
+
+Original provider/runtime closure was observed; SDK8=PUT2/HEAD4/GET2 and pending tasks/bodies/requests/sockets0. Exact cleanup confirmed two objects absent, debt0, attachmentDELETED/physically_clean and synthetic parent soft-deleted, retaining audit/TTL. SQL confirms runCLOSED, sessionrevoked/expired,6BOUND attempts and3AVAILABLE, no producer/upload/pending lease. Ordinary TEST restored as dep-dch4jbutlv9c73fvt100, Live20.5s, same327; actual Running command and readonly settings retain fourfalse, Free/dev/Auto After CI Checks Pass. Health200/test/ok at08:21:05.648UTC.
+
+Canonical project-root archive phase30-uat-media/runs/f04d157f-a961-4063-a9d0-b2d8e13bf8d1 has35payloads/indexSHA256d94315e39ad40827f8dfc2ca053f15f987ce858f7e71dca94b1f39a64ff38e16. Executed and post-run candidate versions are distinguished. Hash-verified18completed active files were removed. Prior89 attempts and evidence remain intact. Continue the bounded privacy check after reviewing the protocol observation; browser authentication and performance-runtime choice remain pending. No Production, cost, media rollout, accepted runtime target or15s policy change.
+
 ## Run89 private TEXT owner reads and exact cleanup verified - 2026-12-16
 
 001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-005 IN_PROGRESS source/integration, not accepted;006 NOT_STARTED. DEC-049/DEC-050 and STOP before31 remain.
