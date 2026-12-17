@@ -31,7 +31,8 @@
     "runtimeTargetSubstitution": "NOT_AUTHORIZED_BY_ASSESSMENT_ALONE",
     "testProvisioningOrDeployment": "REQUIRES_ACTUAL_OWNER_AUTHORIZATION",
     "productionMedia": "NOT_AUTHORIZED",
-    "processingNumericPolicy": "UNCHANGED"
+    "processingNumericPolicy": "UNCHANGED",
+    "supersededForVideoBy": "DEC-053"
   },
   "existingEnvironmentTesting": {
     "authority": "DEC-052",
@@ -45,6 +46,45 @@
     "targetMapping": "VERIFY_ACTUAL_API_DATABASE_STORAGE_BEFORE_OPERATION",
     "newPrivilegedInfrastructure": "NOT_GRANTED_BY_EXISTING_ENVIRONMENT_TESTING",
     "runtimeTargetSubstitution": "NOT_AUTOMATIC",
-    "originalAcceptanceAndSecurityGates": "UNCHANGED"
+    "originalAcceptanceAndSecurityGates": "UNCHANGED",
+    "supersededForVideoBy": "DEC-053"
+  },
+  "videoRuntimeAcceptance": {
+    "authority": "DEC-053",
+    "ownerDecisionDate": "2026-12-17",
+    "acceptedEnvironment": "EXISTING_VPS_ISOLATED_TEST",
+    "scope": "VIDEO_AND_INTEGRATED_RUNTIME_API_RESOURCE_INTERFERENCE_LIFECYCLE_BROWSER_GATES",
+    "supersededCondition": "RENDER_FREE_REQUIRED_AS_PASS_TARGET_FOR_THIS_SCOPE",
+    "renderResults": "PRESERVE_ACTUAL_FAILURES_NO_VPS_TO_RENDER_PASS_SUBSTITUTION",
+    "otherScopedEvidence": "REMAINS_VALID_ONLY_FOR_ACTUAL_SOURCE_AND_ENVIRONMENT",
+    "testPreparationDeployment": "OWNER_AUTHORIZED_WITH_ENFORCED_ISOLATION_AND_EXACT_TEST_TARGET_GUARDS",
+    "productionMedia": "NOT_AUTHORIZED",
+    "newCosts": "NOT_AUTHORIZED",
+    "secretRotationDisclosure": "NOT_AUTHORIZED",
+    "otherApplications": "NO_MUTATION",
+    "initialEnvelope": {
+      "cpuQuotaPercent": 100,
+      "memoryMaxBytes": 536870912,
+      "memorySwapMaxBytes": 0,
+      "tasksMax": 64,
+      "listener": "127.0.0.1:4321_AFTER_COLLISION_CHECK"
+    },
+    "unchanged": {
+      "nativeVideoChecks": 10,
+      "processingDeadlineMs": 15000,
+      "videoDurationSeconds": 15,
+      "workerObservedRssBytes": 201326592,
+      "temporaryBytes": 67108864,
+      "allOtherPolicyAndSecurityGates": true,
+      "realApiAndBrowserAcceptance": true,
+      "cleanupAndSourceLifecycle": true
+    },
+    "runtimeStatus": "NOT_RUN_FULL_API_BROWSER",
+    "feasibilityOnly": {
+      "elapsedMs": 4554.799375,
+      "sourceSha256": "598f6d9aa585d9e2922bc28ef919960f6bd57ad14244051ba132e6ff97acfd98",
+      "nativeChecks": 10
+    },
+    "stopBeforePhase": 31
   }
 }
