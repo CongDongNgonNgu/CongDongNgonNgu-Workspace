@@ -97660,5 +97660,144 @@
     "actualProfilePreviewHttp": 404,
     "noProfilePreferencesMutated": true,
     "remaining": "Prepare a reversible legitimate TEST pair via normal product flows, then exercise actual DM attachment UI"
+  },
+  "imageTextDmBrowserCheckpoint20261217": {
+    "date": "2026-12-17",
+    "scope": "SCOPED_IMAGE_TEXT_PRODUCT_UAT_NOT_PHASE_ACCEPTANCE",
+    "sourceLifecycleCanonicalWorkspacePath": "_archive/phase30-vps-isolation-facts/source-lifecycle.json",
+    "backend": {
+      "dev": "b45d19976aca37402498c88633a5df073637334e",
+      "deployment": "dep-dchoqu2jnfac73bl9dag",
+      "target": "Render TEST Free",
+      "image": true,
+      "text": true,
+      "video": false,
+      "mainPromotion": "PENDING"
+    },
+    "frontend": {
+      "dev": "99a1ae8422d4066f83b3031530954f6dbe9b65ba",
+      "prs": [
+        {
+          "number": 89,
+          "merge": "90ebb45ebe43379043798df11e1e6187d377014e",
+          "ci": 50004891556,
+          "artifact": 50004891412,
+          "branchCleanup": true
+        },
+        {
+          "number": 90,
+          "merge": "99a1ae8422d4066f83b3031530954f6dbe9b65ba",
+          "ci": 50016861276,
+          "artifact": 50016861106,
+          "branchCleanup": true
+        }
+      ],
+      "deployment": "AM69xkv18sUpkJKSHuT2TwLzWTM3",
+      "liveAsset": "MessagesPage-BsYe5pah.js",
+      "tests": {
+        "passed": 973,
+        "files": 160,
+        "newRegressionCases": 7,
+        "lint": true,
+        "typecheck": true,
+        "build": true,
+        "performanceBudget": true,
+        "auditVulnerabilities": 0
+      },
+      "manualVercelIdentityBlocker": "SUPERSEDED_BY_SUCCESSFUL_AUTOMATIC_GIT_DEPLOYMENT",
+      "mainPromotion": "PENDING"
+    },
+    "browser": {
+      "provenWorkPageId": 42,
+      "communityImageText": "PASS_SCOPED",
+      "groupImage": "PASS_SCOPED",
+      "dmSenderRecipientImageText": "PASS_SCOPED",
+      "responsive": {
+        "surfaces": [
+          "Community",
+          "DM"
+        ],
+        "locales": [
+          "vi",
+          "en"
+        ],
+        "widths": [
+          320,
+          375,
+          390,
+          412,
+          768,
+          1024,
+          1440
+        ],
+        "documentOverflow": false
+      },
+      "dmOfflineRetry": {
+        "failedInit": 950,
+        "failedHistory": 951,
+        "retainedDraft": true,
+        "interactionSuspended": true,
+        "reconnectForwardCursor": true,
+        "init": 201,
+        "upload": 200,
+        "finalize": 200,
+        "ready": true,
+        "removedAfterTest": true
+      },
+      "dmDisconnect": {
+        "historyAndPrivateFiles": "OPAQUE_404",
+        "privateDomPurged": true,
+        "oldImageAndTextBlobUrlsRevoked": true,
+        "normalReconnectAuthorized": true
+      },
+      "dmAuthorRemoval": {
+        "delete200": true,
+        "recipientRemovedFallback": true,
+        "recipientContent404": true
+      },
+      "slow3gCancel": {
+        "progressObserved": true,
+        "uploadAborted": true,
+        "removed": true
+      }
+    },
+    "cleanup": {
+      "dm": {
+        "at": "2026-12-17T09:22:04.194Z",
+        "attachments": 4,
+        "physicallyClean": true,
+        "slotsHeld": 0,
+        "leasesHeld": 0,
+        "activeBindings": 0,
+        "pendingJobs": 0,
+        "r2ExactObjectsAbsent": 7,
+        "sqlClosed": true,
+        "r2Closed": true
+      },
+      "communityAndGroup": {
+        "attachments": 3,
+        "r2ExactObjectsAbsent": 8,
+        "physicallyClean": true
+      },
+      "syntheticGroupText": "Archived normally; moderation hide auto-review rejected; audit text retained",
+      "syntheticDmActors": "Retained only for remaining Phase30 DM UAT; teardown required at closeout"
+    },
+    "remaining": [
+      "VIDEO all10 within15s and full resource/interference gates",
+      "remaining lifecycle/generation/concurrency/restart/provider-failure matrices",
+      "full integrated real-browser acceptance",
+      "Backend and Frontend dev to main CI/CD and VPS verification",
+      "final exact fixture/branch/file cleanup"
+    ],
+    "taskStates": {
+      "001": "DONE",
+      "002": "IN_PROGRESS/REMEDIATE_AND_RETEST",
+      "003": "IN_PROGRESS_NOT_ACCEPTED",
+      "004": "IN_PROGRESS_NOT_ACCEPTED",
+      "005": "IN_PROGRESS_NOT_ACCEPTED",
+      "006": "NOT_STARTED"
+    },
+    "phaseComplete": false,
+    "stopBefore31": true
   }
 }
