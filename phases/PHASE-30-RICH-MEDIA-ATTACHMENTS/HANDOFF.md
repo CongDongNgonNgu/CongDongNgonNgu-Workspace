@@ -1,3 +1,7 @@
+## Existing environment testing authorized by owner - 2026-12-17
+
+DEC-052 records owner permission for tests on Vercel dev/Render TEST and the existing project VPS, which is currently also used for testing. No repeat general testing permission is needed. Normal Chrome Work sign-in and Community/language API200 were observed; with QUESTION/vi selected, Add file remains disabled in the current Vercel build. No file upload or parent publication occurred. Next: reversible format-specific TEST activation and real functional UAT; retain unresolved full video/resource, security/recovery/domain and browser acceptance. Existing VPS target mapping and fail-closed database guards remain required. No new privileged provisioning or acceptance-runtime substitution is inferred. All previous evidence follows unchanged.
+
 ## Public Community TEXT anonymous reads accepted in bounded TEST - 2026-12-17
 
 001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-005 IN_PROGRESS source/integration, not accepted;006 NOT_STARTED. DEC-049 direct UAT, DEC-050 and STOP before31 remain.

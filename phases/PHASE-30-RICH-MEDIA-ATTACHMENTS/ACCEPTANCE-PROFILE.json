@@ -32,5 +32,19 @@
     "testProvisioningOrDeployment": "REQUIRES_ACTUAL_OWNER_AUTHORIZATION",
     "productionMedia": "NOT_AUTHORIZED",
     "processingNumericPolicy": "UNCHANGED"
+  },
+  "existingEnvironmentTesting": {
+    "authority": "DEC-052",
+    "ownerDecisionDate": "2026-12-17",
+    "environments": [
+      "VERCEL_DEV_WITH_RENDER_TEST_API",
+      "EXISTING_PROJECT_VPS_CURRENTLY_USED_FOR_TESTING"
+    ],
+    "generalTestExecution": "OWNER_AUTHORIZED_NO_REPEAT_GENERAL_PERMISSION",
+    "temporaryFunctionalActivation": "FORMAT_SPECIFIC_REVERSIBLE_TEST_ONLY; NOT_ACCEPTANCE",
+    "targetMapping": "VERIFY_ACTUAL_API_DATABASE_STORAGE_BEFORE_OPERATION",
+    "newPrivilegedInfrastructure": "NOT_GRANTED_BY_EXISTING_ENVIRONMENT_TESTING",
+    "runtimeTargetSubstitution": "NOT_AUTOMATIC",
+    "originalAcceptanceAndSecurityGates": "UNCHANGED"
   }
 }
