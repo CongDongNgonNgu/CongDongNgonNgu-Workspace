@@ -27,9 +27,9 @@
     "service": "srv-dahnerh594qs73fp3420",
     "branch": "dev",
     "source": "b45d19976aca37402498c88633a5df073637334e",
-    "deployment": "dep-dchni8rtqb8s73dd8o70",
-    "status": "LIVE_ORDINARY_TEXT_ENABLED_FOR_OWNER_AUTHORIZED_FUNCTIONAL_UAT",
-    "ordinaryStart": "ATTACHMENTS_ENABLED=true ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=true npm run start",
+    "deployment": "dep-dchoqu2jnfac73bl9dag",
+    "status": "LIVE_ORDINARY_IMAGE_TEXT_FUNCTIONAL_UAT",
+    "ordinaryStart": "ATTACHMENTS_ENABLED=true ATTACHMENTS_IMAGE_ENABLED=true ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=true npm run start",
     "buildSourcePin": "b45d19976aca37402498c88633a5df073637334e",
     "autoDeploy": true,
     "autoDeployPolicy": "After CI Checks Pass",
@@ -39,7 +39,7 @@
     "actualOrdinaryStartLogObserved": true,
     "savedReadonlyReloadVerified": true,
     "freePlanReverified": true,
-    "observationScope": "NORMAL_TEXT_FUNCTIONAL_TEST_NOT_VIDEO_OR_FULL_PHASE_ACCEPTANCE"
+    "observationScope": "NORMAL_IMAGE_TEXT_FUNCTIONAL_TEST_NOT_FULL_RESOURCE_OR_PHASE_ACCEPTANCE"
   },
   "browser": {
     "health": "EARLIER_REAL_BROWSER_TEST_JSON_PASS_LATEST_RESTORE_HTTP_ONLY",
@@ -82366,16 +82366,16 @@
     "branchCleanup": "REMOTE_AND_LOCAL_TEMPORARY_BRANCH_REMOVED"
   },
   "currentOrdinaryTest": {
-    "kind": "ORDINARY_TEXT_FUNCTIONAL_UAT",
+    "kind": "ORDINARY_IMAGE_TEXT_FUNCTIONAL_UAT",
     "classification": "EXISTING_RENDER_FREE_TEST_ONLY",
     "sourceSha": "b45d19976aca37402498c88633a5df073637334e",
-    "deploymentId": "dep-dchni8rtqb8s73dd8o70",
-    "startCommand": "ATTACHMENTS_ENABLED=true ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=true npm run start",
+    "deploymentId": "dep-dchoqu2jnfac73bl9dag",
+    "startCommand": "ATTACHMENTS_ENABLED=true ATTACHMENTS_IMAGE_ENABLED=true ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=true npm run start",
     "live": true,
     "activeDiagnosticRun": false,
     "formats": {
       "TEXT": true,
-      "IMAGE": false,
+      "IMAGE": true,
       "VIDEO": false
     },
     "authority": "DEC-052",
@@ -97390,5 +97390,275 @@
       "cleanup": "GROUP_ARCHIVED_TEXT_HIDDEN_FILE_DELETED_EXACT_OBJECTS_ABSENT",
       "scope": "OWNER_BROWSER_PLUS_FOREIGN_AND_ANONYMOUS_READ_DENIAL_NOT_FULL_MEMBERSHIP_MATRIX"
     }
+  },
+  "beforeImageFunctionalTest": {
+    "render": {
+      "classification": "EXISTING_TEST_ONLY",
+      "service": "srv-dahnerh594qs73fp3420",
+      "branch": "dev",
+      "source": "b45d19976aca37402498c88633a5df073637334e",
+      "deployment": "dep-dchni8rtqb8s73dd8o70",
+      "status": "LIVE_ORDINARY_TEXT_ENABLED_FOR_OWNER_AUTHORIZED_FUNCTIONAL_UAT",
+      "ordinaryStart": "ATTACHMENTS_ENABLED=true ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=true npm run start",
+      "buildSourcePin": "b45d19976aca37402498c88633a5df073637334e",
+      "autoDeploy": true,
+      "autoDeployPolicy": "After CI Checks Pass",
+      "storageProvider": "r2",
+      "activeDiagnosticRun": false,
+      "processorResourcesSha256": "c3edc2db2315a1214959716c83719374f3195ed328a71ed62a9aea55e33c6e5e",
+      "actualOrdinaryStartLogObserved": true,
+      "savedReadonlyReloadVerified": true,
+      "freePlanReverified": true,
+      "observationScope": "NORMAL_TEXT_FUNCTIONAL_TEST_NOT_VIDEO_OR_FULL_PHASE_ACCEPTANCE"
+    },
+    "currentOrdinaryTest": {
+      "kind": "ORDINARY_TEXT_FUNCTIONAL_UAT",
+      "classification": "EXISTING_RENDER_FREE_TEST_ONLY",
+      "sourceSha": "b45d19976aca37402498c88633a5df073637334e",
+      "deploymentId": "dep-dchni8rtqb8s73dd8o70",
+      "startCommand": "ATTACHMENTS_ENABLED=true ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=true npm run start",
+      "live": true,
+      "activeDiagnosticRun": false,
+      "formats": {
+        "TEXT": true,
+        "IMAGE": false,
+        "VIDEO": false
+      },
+      "authority": "DEC-052",
+      "autoDeploy": "After CI Checks Pass",
+      "branch": "dev"
+    }
+  },
+  "normalImageTestRollout": {
+    "status": "BACKEND_IMAGE_LIVE_FRONTEND_IDENTITY_VERIFICATION_PENDING",
+    "service": "srv-dahnerh594qs73fp3420",
+    "source": "b45d19976aca37402498c88633a5df073637334e",
+    "startCommand": "ATTACHMENTS_ENABLED=true ATTACHMENTS_IMAGE_ENABLED=true ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=true npm run start",
+    "rollbackCommand": "ATTACHMENTS_ENABLED=true ATTACHMENTS_IMAGE_ENABLED=false ATTACHMENTS_VIDEO_ENABLED=false ATTACHMENTS_TEXT_ENABLED=true npm run start",
+    "authority": "DEC-052 existing TEST functional activation",
+    "videoEnabled": false,
+    "productionChanged": false,
+    "backendDeployment": "dep-dchoqu2jnfac73bl9dag",
+    "frontendSource": "15100f8f9f589680c814f24bc1dd016c0321e543",
+    "frontendConfig": {
+      "key": "VITE_ATTACHMENTS_IMAGE",
+      "value": "true",
+      "type": "Config",
+      "environment": "Vercel Production tracking dev"
+    },
+    "frontendRollback": "Delete only VITE_ATTACHMENTS_IMAGE and redeploy same source",
+    "backendHealth": {
+      "status": 200,
+      "environment": "test",
+      "health": "ok",
+      "observedAt": "2026-12-17T07:24:58.816Z"
+    },
+    "backendStatus": "LIVE",
+    "backendDeploymentDuration": "25.5s",
+    "frontendRedeployStatus": "WAITING_OWNER_IDENTITY_VERIFICATION",
+    "frontendRedeployHttp": 403,
+    "verificationDialogObserved": true,
+    "vercelCurrentDeployment": "9xQjZgwiXM18JTMnNEpUVXDpsaMw",
+    "vercelCurrentSource": "15100f8f9f589680c814f24bc1dd016c0321e543",
+    "browserImageEnabled": "NOT_YET_DEPLOYED",
+    "browserImageUat": "NOT_RUN_WAITING_IDENTITY_VERIFICATION"
+  },
+  "normalTextConcurrency": {
+    "status": "PASS_SCOPED_INITIATION_IDEMPOTENCY_AND_CONCURRENT_FINALIZE",
+    "attachmentId": "8c2df91c-6627-42f7-8c33-d657326b5d1b",
+    "clientUploadId": "d2e062f3-4109-49a5-933f-934d256f607a",
+    "events": [
+      {
+        "method": "POST",
+        "route": "/api/v1/attachments",
+        "status": 201,
+        "state": "TEMPORARY",
+        "code": null
+      },
+      {
+        "method": "POST",
+        "route": "/api/v1/attachments",
+        "status": 201,
+        "state": "TEMPORARY",
+        "code": null
+      },
+      {
+        "method": "POST",
+        "route": "/api/v1/attachments",
+        "status": 409,
+        "state": null,
+        "code": "ATTACHMENT_INITIATION_CONFLICT"
+      },
+      {
+        "method": "PUT",
+        "route": "/api/v1/attachments/8c2df91c-6627-42f7-8c33-d657326b5d1b/content",
+        "status": 200,
+        "state": "PENDING",
+        "code": null
+      },
+      {
+        "method": "POST",
+        "route": "/api/v1/attachments/8c2df91c-6627-42f7-8c33-d657326b5d1b/finalize",
+        "status": 200,
+        "state": "PENDING",
+        "code": null
+      },
+      {
+        "method": "POST",
+        "route": "/api/v1/attachments/8c2df91c-6627-42f7-8c33-d657326b5d1b/finalize",
+        "status": 200,
+        "state": "READY",
+        "code": null
+      },
+      {
+        "method": "GET",
+        "route": "/api/v1/attachments/8c2df91c-6627-42f7-8c33-d657326b5d1b",
+        "status": 200,
+        "state": "READY",
+        "code": null
+      },
+      {
+        "method": "POST",
+        "route": "/api/v1/attachments/8c2df91c-6627-42f7-8c33-d657326b5d1b/finalize",
+        "status": 200,
+        "state": "READY",
+        "code": null
+      },
+      {
+        "method": "DELETE",
+        "route": "/api/v1/attachments/8c2df91c-6627-42f7-8c33-d657326b5d1b",
+        "status": 200,
+        "state": "DELETED",
+        "code": null
+      }
+    ],
+    "sessionRevokedAndPgClosed": true
+  },
+  "normalImageApi": {
+    "attachmentId": "a30f3829-8a56-4240-9f4d-52bc838afdca",
+    "fixture": {
+      "file": "uat.jpg",
+      "bytes": 3990972,
+      "sha256": "a19debbdeaa8233d49d3e3f773fd68055316c34862f616b5bf4f666591726341"
+    },
+    "events": [
+      {
+        "method": "POST",
+        "route": "/api/v1/attachments",
+        "status": 201,
+        "state": "TEMPORARY",
+        "code": null,
+        "elapsedMs": 420
+      },
+      {
+        "method": "PUT",
+        "route": "/api/v1/attachments/a30f3829-8a56-4240-9f4d-52bc838afdca/content",
+        "status": 200,
+        "state": "PENDING",
+        "code": null,
+        "elapsedMs": 22306
+      },
+      {
+        "method": "POST",
+        "route": "/api/v1/attachments/a30f3829-8a56-4240-9f4d-52bc838afdca/finalize",
+        "status": 200,
+        "state": "READY",
+        "code": null,
+        "elapsedMs": 12750
+      },
+      {
+        "method": "DELETE",
+        "route": "/api/v1/attachments/a30f3829-8a56-4240-9f4d-52bc838afdca",
+        "status": 200,
+        "state": "DELETED",
+        "code": null,
+        "elapsedMs": 423
+      }
+    ],
+    "outcome": {
+      "status": "PASS_INIT_UPLOAD_FINALIZE_DELETE_ONLY_READ_PROOF_NOT_ACCEPTED",
+      "finalizeMs": 12750,
+      "readFailure": {
+        "message": "IMAGE read response mismatch",
+        "observedAt": "2026-12-17T07:30:46.792Z"
+      },
+      "sourceContract": "attachment-access.ts lockBound requires current binding even for uploader; this fixture was intentionally unbound",
+      "readHttpStatus": "NOT_RECORDED_BY_FAILED_PROBE",
+      "fullDerivativeDecode": "NOT_ACCEPTED",
+      "browserUat": "WAITING_VERCEL_IDENTITY_VERIFICATION",
+      "resourceAcceptance": false
+    },
+    "nextAction": "Bind a fresh browser image to its legitimate parent and verify actual normalized content/preview; do not treat the unbound read rejection as a product bug or repeat this unbound probe"
+  },
+  "latestNativeExactCleanup": {
+    "attachments": [
+      {
+        "id": "8c2df91c-6627-42f7-8c33-d657326b5d1b",
+        "state": "DELETED",
+        "physically_clean": true,
+        "upload_slot_held": false,
+        "pending_slot_held": false,
+        "lease_owner": null
+      },
+      {
+        "id": "a30f3829-8a56-4240-9f4d-52bc838afdca",
+        "state": "DELETED",
+        "physically_clean": true,
+        "upload_slot_held": false,
+        "pending_slot_held": false,
+        "lease_owner": null
+      }
+    ],
+    "activeBindings": 0,
+    "pendingCleanupJobs": 0,
+    "objects": [
+      {
+        "attachmentId": "8c2df91c-6627-42f7-8c33-d657326b5d1b",
+        "objectId": "46fbdfa3-0162-4111-a69c-3be9b59e9c18",
+        "variant": "source",
+        "absent": true
+      },
+      {
+        "attachmentId": "a30f3829-8a56-4240-9f4d-52bc838afdca",
+        "objectId": "7a81a9a5-a9dd-4d79-8d6f-2c4a405a045a",
+        "variant": "thumbnail",
+        "absent": true
+      },
+      {
+        "attachmentId": "a30f3829-8a56-4240-9f4d-52bc838afdca",
+        "objectId": "ab057352-28bf-4c85-a5f7-b78c1afc4243",
+        "variant": "normalized",
+        "absent": true
+      },
+      {
+        "attachmentId": "8c2df91c-6627-42f7-8c33-d657326b5d1b",
+        "objectId": "b851c0d1-8e77-43b9-9baa-588daac5d870",
+        "variant": "normalized",
+        "absent": true
+      },
+      {
+        "attachmentId": "a30f3829-8a56-4240-9f4d-52bc838afdca",
+        "objectId": "c0bcdc9c-7d4e-4f71-8da5-5ca39564c5d2",
+        "variant": "source",
+        "absent": true
+      }
+    ],
+    "observedAt": "2026-12-17T07:34:11.903Z",
+    "pgState": "CLOSED",
+    "r2State": "CLOSED"
+  },
+  "dmFixtureEligibility": {
+    "status": "FIXTURE_NOT_READY_NOT_MEDIA_FAILURE",
+    "browserActor": "30148685-c78e-4227-bf4b-c2f9debe4694",
+    "browserProfileLanguages": 0,
+    "browserExchangePreferenceAbsent": true,
+    "approvedUatActor": "a2addeae-8e0c-4880-828f-0978e3476ba3",
+    "uatExchangeOptIn": false,
+    "uatDiscoverable": false,
+    "uatOfferCount": 0,
+    "uatWantCount": 0,
+    "actualProfilePreviewHttp": 404,
+    "noProfilePreferencesMutated": true,
+    "remaining": "Prepare a reversible legitimate TEST pair via normal product flows, then exercise actual DM attachment UI"
   }
 }
