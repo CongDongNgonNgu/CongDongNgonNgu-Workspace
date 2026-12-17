@@ -1,5 +1,10 @@
 # Phase30 completion path - 2026-11-26
 
+## Current video acceptance environment - DEC-053 / 2026-12-17
+
+[DEC-053](../../state/DECISIONS.md#dec-053---owner-selects-isolated-vps-test-for-phase30-video-acceptance) selects isolated TEST on the existing project VPS for VIDEO and its integrated runtime/API/resource/lifecycle/browser gates. This replaces Render Free as the mandatory pass environment for those gates only. Keep Render failures and all previous evidence; a VPS pass never proves Render Free passed. Initial envelope1CPU/512MiB, swap0/tasks64, loopback-only listener pending collision/access checks; verify actual enforced isolation and exact TEST SQL/R2 targets before activation. All10 checks, processing15s (separate from video duration15s), integrity, worker/scratch/size/rate/quota/cleanup/CI and full real-browser acceptance remain unchanged. Necessary reversible isolated TEST deployment is owner-authorized; no spending, secret rotation, other-app mutation or production media enablement. Current offline4554.799375ms result is feasibility only; full VPS API/browser acceptance remains NOT_RUN. DEC-049/050 and STOP31 remain.
+
+
 Objective: finish all authorized Phase30-001..006 and verified closeout, then STOP before Phase31. Current state:001 DONE;002 IN_PROGRESS/REMEDIATE_AND_RETEST;003-005 DEVELOPMENT_AUTHORIZED in parallel by DEC-050, not accepted;006 NOT_STARTED. Prior source/evidence increments do not constitute runtime acceptance.
 
 ## Current owner sequencing - 2026-12-15
