@@ -68,7 +68,7 @@ review and operator authorization; no Production mutation was performed in this 
 
 ## Source and verification tracking
 
-- Backend [PR #240](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/240) merged to dev at 96d7417476a108f5196bd183283c724e87ff86bf. [PR CI](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/actions/runs/50232504723) passed. [Draft promotion PR #242](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/242) is held pending VPS verification and authorization.
+- Backend [PR #240](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/240) merged to dev at 96d7417476a108f5196bd183283c724e87ff86bf. [PR CI](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/actions/runs/50232504723) passed. [Promotion PR #242](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/242) later merged independently. See the production follow-up below.
 - Frontend [PR #95](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/95) merged to dev at 108172fd86f13080a13e7270ce0d674f9f1d86df. [Post-merge CI](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/actions/runs/50232901333) passed. [Draft promotion PR #96](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/96) is held pending VPS verification and authorization.
 - Windows local deployment suites: Backend 109 pass / 86 Linux-only skips; Frontend 21 pass / 57 Linux-only skips (before adding the transport fixture). Bash parsing and Python AST validation passed. Linux integration and required CI must pass before integration.
 - Initial Linux CI stopped on ShellCheck SC2029 at the intentional local expansion of the fixed SSH program. The revised command has an explicitly scoped explanation; all other shell checks remain enabled.
@@ -168,3 +168,20 @@ proposed actions, and reconcile any remaining deferrals before scheduling apply.
 
 - [Backend correction PR #243](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/243)
 - [Frontend correction PR #97](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/97)
+
+## Backend Production follow-up (2026-12-18 UTC)
+
+Backend PR #242 merged at 07:47 UTC before the reference scan correction. The
+[main CI and deploy run](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/actions/runs/50251037867)
+verified SHA 669e51889b49078acd11f4a4a0cab5f77a6c6012 at 08:07 UTC. Its automatic
+retention deferred because an application process could not be inspected. The
+operator's earlier c8c6c98 dependency results precede this deployment and do not
+identify the current active dependency path.
+
+Both reference scan corrections passed post-merge dev CI.
+[Backend promotion #244](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/244)
+and [Frontend promotion #96](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/96)
+remain draft pending the corrected host dry-runs and owner release approval.
+The revised dry-run must establish process visibility under the operator account.
+If automatic retention still defers under the deploy account, evaluate the
+reviewed scheduled operator configuration before authorizing its first apply.
