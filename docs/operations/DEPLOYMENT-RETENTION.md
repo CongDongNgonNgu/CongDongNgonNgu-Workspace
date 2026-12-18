@@ -181,7 +181,30 @@ identify the current active dependency path.
 Both reference scan corrections passed post-merge dev CI.
 [Backend promotion #244](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/244)
 and [Frontend promotion #96](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/96)
-remain draft pending the corrected host dry-runs and owner release approval.
+were held in draft until the corrected host dry-runs and owner release approval. See the approved release record below.
 The revised dry-run must establish process visibility under the operator account.
 If automatic retention still defers under the deploy account, evaluate the
 reviewed scheduled operator configuration before authorizing its first apply.
+
+## Approved release and host verification
+
+The operator ran the checksum-verified correction as root for both applications.
+Both dry-runs returned 0 with no proposed deletions. The owner then explicitly
+approved the two dev-to-main promotions.
+
+- Backend #244 merged as 86e2c67b0f6fafd28de9f6a6761658c60b6054b9.
+  [Main CI/deploy](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/actions/runs/50263989947)
+  succeeded and the deploy log verified that exact SHA. Public health returned
+  success:true, status:ok and environment:production.
+- Frontend #96 merged as 03987b618cc492e1e436b430c6378cd384838b2a.
+  [Main CI/deploy](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/actions/runs/50264010883)
+  succeeded and the public Production marker confirmed the exact SHA. The current
+  entry JavaScript/CSS and two previously confirmed historical entry hashes each
+  returned HTTP 200.
+
+Both deployment jobs emitted a retention deferral because the deployment account
+could not inspect a process. Automatic removal on the VPS is still pending.
+The next check is a checksum-pinned root dry-run in a transient systemd service
+using the same filesystem and capability settings as the proposed timer service.
+Review the new snapshot and its exact proposed paths before authorizing an apply
+or enabling the timer. No scheduled service or timer was installed by the release.
