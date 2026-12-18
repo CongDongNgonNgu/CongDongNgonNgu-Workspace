@@ -1,4 +1,6 @@
-## Current TEST runtime lifetime blocker - 2026-12-18
+## Verified TEST runtime lifetime recovery - 2026-12-18
+
+Fresh bounded TEST start50287989703/job155110699822 passed on source86e2c67 with invocation762cde0b1f074d0ebd898eaebb1548d4 and actual1CPU/512MiB/swap0/tasks64 limits. Real Chrome Work health at https://congdongngonngu.vn/api/v1/health returned application/json, success=true, status=ok, service=congdongngonngu-backend, environment=test at11:44UTC after CI SSH disconnected (startup completed11:43:32UTC). The lifetime blocker below is resolved by measured public availability. Frontend TEST run50288475844 and browser media UAT are separate pending work; no acceptance follows from health. Respect the approximately12:13UTC backend deadline and restore ordinary frontend before stop/expiry.
 
 Owner applied the project-only HTTPS TEST route in /etc/nginx/sites-available/cdnn; both nginx -t checks and reload passed with PHASE30_TEST_ROUTE_APPLIED. The marked /api/v1/ route targets127.0.0.1:4321, preserves the ordinary API3201 and retains a private original backup for exact removal. Earlier missing-route/HTML404 observations below are historical.
 
