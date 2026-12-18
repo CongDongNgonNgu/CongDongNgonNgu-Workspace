@@ -77,3 +77,9 @@ review and operator authorization; no Production mutation was performed in this 
 If old Backend dependencies are missing, recover the exact active SHA and lockfile in an isolated build and validate the dependency resolution of the exact intended target before restoring it under an approved recovery procedure. An arbitrary dependency install or blind symlink repair cannot establish the original runtime identity.
 
 Manual historical rollback must be reviewed against the retained backup inode, matching source and dependency release, migration compatibility and current runtime snapshot. For Frontend, ensure the candidate rollback contains the current live hashed-asset union before any atomic exchange. Reuse the existing release verification and runtime checks for any authorized rollback or redeploy. A storage cleanup is never a database rollback.
+## Public read-only observation (2026-12-18 UTC)
+
+- Backend public /api/v1/health returned HTTP 200 with success:true, status:ok, service:congdongngonngu-backend and environment:production.
+- Frontend public cdnn-release.json returned HTTP 200, SHA c18c7d419d312d027d845f2ff92910ef53bf8450, profile production. Current entry files index-CL0GuC96.js and index-Bff2J55J.css each returned HTTP 200.
+- Two historical frontend entry hashes found in the Phase30 continuity evidence, index-Bx-vIbsd.js and index-BDZ2AARZ.js, also returned HTTP 200. This verifies those public resources remain available, with the broader live filesystem and all old assets still pending host inspection.
+- Linux CI exercised the real exchange and transport tests. Initial process-fixture failure showed that a same-UID runner process denied /proc/PID/cwd. The guard correctly deferred. The fixture now tests an actual child process plus simulated denied access; full final-head CI remains required.
