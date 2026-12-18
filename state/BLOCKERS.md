@@ -1,3 +1,7 @@
+## BLOCKER-30-TEST-ACTIVATION - DEC-054 authorization reconciliation - 2026-12-18
+
+Owner explicitly approved reuse of the existing VPS backend .env and mapped VPS TEST database. The separate test.env prerequisite below is superseded for that isolated profile; retain its original failure evidence. Remaining dependencies: reviewed backend adaptation, actual source/target/resource checks and project-only HTTPS routing, then real API/browser acceptance. This approval does not grant acceptance or normal-production media. See DEC-054 in state/DECISIONS.md.
+
 ## BLOCKER-30-TEST-ACTIVATION - OPEN - 2026-12-18
 
 Isolated start50223584149 stopped at PRIVATE_TEST_CONFIG_REQUIRED; noSoftwareStaged=true. The private TEST config /var/www/congdongngonngu/backend/.phase30-test/config/test.env is absent/invalid at the mandatory filesystem preflight. Website /api/v1/health still renders frontend HTML, so the reviewed project-only HTTPS TEST route is also not ready. Needed: existing authorized operator/configuration access to provision the approved TEST file and scoped route, then retry once and verify actual API/browser/runtime gates. This is an operational prerequisite, not missing general TEST permission. Main source deployments are verified; no new Task/Phase acceptance is granted. See [current handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md). Do not repeat unchanged startup or Render video diagnostics. STOP31.

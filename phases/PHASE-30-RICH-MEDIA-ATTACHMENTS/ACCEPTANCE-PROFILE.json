@@ -85,6 +85,28 @@
       "sourceSha256": "598f6d9aa585d9e2922bc28ef919960f6bd57ad14244051ba132e6ff97acfd98",
       "nativeChecks": 10
     },
-    "stopBeforePhase": 31
+    "stopBeforePhase": 31,
+    "configurationReuse": {
+      "authority": "DEC-054",
+      "ownerDecisionDate": "2026-12-18",
+      "source": "/var/www/congdongngonngu/backend/.env",
+      "separateTestEnvRequired": false,
+      "selection": "REQUIRED_SETTINGS_ONLY; PARSE_AS_DATA; NO_UNRELATED_INTEGRATIONS_OR_STARTUP_HOOKS",
+      "sourceSecrets": "REUSE_EXISTING_PROJECT_VALUES_WITHOUT_ROTATION_OR_DISCLOSURE",
+      "isolatedVpsDatabase": {
+        "project": "aged-star-64533756",
+        "branch": "br-broad-cloud-ao1rbmbp",
+        "database": "neondb",
+        "endpoint": "ep-summer-bread-aoiy2u7t",
+        "canonicalHosts": [
+          "ep-summer-bread-aoiy2u7t.c-2.ap-southeast-1.aws.neon.tech",
+          "ep-summer-bread-aoiy2u7t-pooler.c-2.ap-southeast-1.aws.neon.tech"
+        ],
+        "activation": "EXACT_TARGET_AND_ISOLATED_RUNTIME_VERIFICATION_REQUIRED"
+      },
+      "defaultRenderCiGuard": "UNCHANGED_EPCRIMSON",
+      "productionNamedAppMedia": "NOT_AUTHORIZED",
+      "runtimeAcceptance": "NOT_GRANTED_BY_CONFIGURATION_APPROVAL"
+    }
   }
 }

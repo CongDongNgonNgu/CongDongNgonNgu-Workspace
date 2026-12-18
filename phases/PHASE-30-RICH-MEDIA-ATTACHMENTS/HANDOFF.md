@@ -1,3 +1,7 @@
+## Existing VPS .env reuse explicitly approved - 2026-12-18
+
+Owner DEC-054 now permits required database/JWT/R2/attachment settings from /var/www/congdongngonngu/backend/.env and the mapped existing VPS TEST database in the isolated profile. This replaces the separate test.env owner prerequisite; default Render/CI epCrimson guard and every DEC-053 resource/security/acceptance gate remain. Backend implementation is in progress; no new activation, target-match verification or API/browser pass is claimed. HTTPS route preparation remains required. Previous start50223584149 rejection stays preserved as an observed historical preflight result. PHASE30_NOT_COMPLETE;STOP31.
+
 ## VPS source deployed; isolated TEST start blocked at private configuration preflight - 2026-12-18
 
 Backend PR238 merged dev39bfe5420b86ffde68d0deabd7e081d5061deb2c after CI50214173177, full application-bundle50214173129 and artifact50214173273 success. Dev postmerge CI50218965394/artifact50218965285 passed. PR239 promoted mainc8c6c98c5b116140a4c1c6f85ee7e15c7e61f349 after PR CI50219034645/bundle50219034578 success. Main CI50221128251 and deploy154895413836 passed; sanitized log proves exact deployed SHA. Real Chrome Work04:21UTC opening API root still renders public Swagger at /docs without a documentation password. FE remains mainc18c7d419d312d027d845f2ff92910ef53bf8450, profile production, media off; its prior verified CI/deploy/browser evidence remains valid.
