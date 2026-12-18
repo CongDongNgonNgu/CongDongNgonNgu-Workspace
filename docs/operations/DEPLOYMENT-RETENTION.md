@@ -68,7 +68,7 @@ review and operator authorization; no Production mutation was performed in this 
 
 ## Source and verification tracking
 
-- Backend maintenance: [PR #240](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/240), targeting dev.
+- Backend [PR #240](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/240) merged to dev at 96d7417476a108f5196bd183283c724e87ff86bf. [PR CI](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/actions/runs/50232504723) passed. [Draft promotion PR #242](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/242) is held pending VPS verification and authorization.
 - Frontend [PR #95](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/95) merged to dev at 108172fd86f13080a13e7270ce0d674f9f1d86df. [Post-merge CI](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/actions/runs/50232901333) passed. [Draft promotion PR #96](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/96) is held pending VPS verification and authorization.
 - Windows local deployment suites: Backend 109 pass / 86 Linux-only skips; Frontend 21 pass / 57 Linux-only skips (before adding the transport fixture). Bash parsing and Python AST validation passed. Linux integration and required CI must pass before integration.
 - Initial Linux CI stopped on ShellCheck SC2029 at the intentional local expansion of the fixed SSH program. The revised command has an explicitly scoped explanation; all other shell checks remain enabled.
@@ -83,3 +83,67 @@ Manual historical rollback must be reviewed against the retained backup inode, m
 - Frontend public cdnn-release.json returned HTTP 200, SHA c18c7d419d312d027d845f2ff92910ef53bf8450, profile production. Current entry files index-CL0GuC96.js and index-Bff2J55J.css each returned HTTP 200.
 - Two historical frontend entry hashes found in the Phase30 continuity evidence, index-Bx-vIbsd.js and index-BDZ2AARZ.js, also returned HTTP 200. This verifies those public resources remain available, with the broader live filesystem and all old assets still pending host inspection.
 - Linux CI exercised the real exchange and transport tests. Initial process-fixture failure showed that a same-UID runner process denied /proc/PID/cwd. The guard correctly deferred. The corrected fixture tests an actual child process and denied access. Linux deployment safety passed in the Backend and Frontend PRs, including a SIGKILL immediately after exchange, verified rollback paths and the streamed transport lock.
+
+## Scheduled cleanup when the deployment account lacks process visibility
+
+The recorded Nginx worker account is www-data. If the current host still uses that
+account and blocks the deployment user's /proc inspection, post-deploy cleanup
+can defer on every Frontend run. Preserve the process check. An operator can
+schedule a separate reviewed root-owned copy with the same lock, so a busy
+deployment is left alone and cleanup can retry later.
+
+This example is a proposed operator configuration. First confirm that each app
+root and its process references are visible within the service, both script
+copies and their parent directories are root-owned and immutable to the deploy
+account, and the adjacent bootstrap-config.json files match the fixed app paths.
+Keep the two files for each app under /usr/local/lib/cdnn-retention/{backend,frontend}
+and record the reviewed source SHA. Confirm no .env reads, unrelated writes,
+or restart commands in the reviewed scripts. Validate the units with
+systemd-analyze verify on the host. Initially run the service with --dry-run
+instead of --apply and without enabling the timer. Review journal output and
+the active artifacts before enabling apply or routine scheduling.
+
+Example cdnn-retention@.service:
+
+    [Unit]
+    Description=CongDongNgonNgu release retention for %i
+
+    [Service]
+    Type=oneshot
+    ExecStart=/usr/bin/python3 -I /usr/local/lib/cdnn-retention/%i/retention.py --apply
+    TimeoutStartSec=15min
+    UMask=0077
+    NoNewPrivileges=yes
+    PrivateNetwork=yes
+    PrivateDevices=yes
+    ProtectKernelTunables=yes
+    ProtectKernelModules=yes
+    ProtectControlGroups=yes
+    ProtectHome=read-only
+    ProtectSystem=strict
+    ReadWritePaths=/var/www/congdongngonngu
+    ReadOnlyPaths=-/var/www/congdongngonngu/backend/.env -/var/www/congdongngonngu/frontend/.env
+    CapabilityBoundingSet=CAP_CHOWN CAP_DAC_OVERRIDE CAP_FOWNER CAP_SYS_PTRACE
+
+The release scan rejects mount points inside the app roots, so the example
+uses the common parent as the writable mount and relies on the script's fixed
+app path and deletion allowlist within it.
+
+Example cdnn-retention@.timer:
+
+    [Unit]
+    Description=Schedule CongDongNgonNgu release retention for %i
+
+    [Timer]
+    OnCalendar=daily
+    Persistent=true
+
+    [Install]
+    WantedBy=timers.target
+
+Instantiate only cdnn-retention@backend.timer or cdnn-retention@frontend.timer.
+Review each matching service journal after its first run. To suspend periodic
+cleanup, disable the matching timer; this has no application lifecycle action.
+Do not grant sudo or process-inspection capabilities to the deployment account.
+See [systemd.exec](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
+and [systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html).
