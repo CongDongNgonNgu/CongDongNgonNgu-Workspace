@@ -69,7 +69,7 @@ review and operator authorization; no Production mutation was performed in this 
 ## Source and verification tracking
 
 - Backend maintenance: [PR #240](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/240), targeting dev.
-- Frontend maintenance: [PR #95](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/95), targeting dev.
+- Frontend [PR #95](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/95) merged to dev at 108172fd86f13080a13e7270ce0d674f9f1d86df. [Post-merge CI](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/actions/runs/50232901333) passed. [Draft promotion PR #96](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/96) is held pending VPS verification and authorization.
 - Windows local deployment suites: Backend 109 pass / 86 Linux-only skips; Frontend 21 pass / 57 Linux-only skips (before adding the transport fixture). Bash parsing and Python AST validation passed. Linux integration and required CI must pass before integration.
 - Initial Linux CI stopped on ShellCheck SC2029 at the intentional local expansion of the fixed SSH program. The revised command has an explicitly scoped explanation; all other shell checks remain enabled.
 - Actual VPS filesystem, process and service checks are still pending. The maintenance task has no permission to infer a Production-safe restart from source or CI evidence.
@@ -82,4 +82,4 @@ Manual historical rollback must be reviewed against the retained backup inode, m
 - Backend public /api/v1/health returned HTTP 200 with success:true, status:ok, service:congdongngonngu-backend and environment:production.
 - Frontend public cdnn-release.json returned HTTP 200, SHA c18c7d419d312d027d845f2ff92910ef53bf8450, profile production. Current entry files index-CL0GuC96.js and index-Bff2J55J.css each returned HTTP 200.
 - Two historical frontend entry hashes found in the Phase30 continuity evidence, index-Bx-vIbsd.js and index-BDZ2AARZ.js, also returned HTTP 200. This verifies those public resources remain available, with the broader live filesystem and all old assets still pending host inspection.
-- Linux CI exercised the real exchange and transport tests. Initial process-fixture failure showed that a same-UID runner process denied /proc/PID/cwd. The guard correctly deferred. The fixture now tests an actual child process plus simulated denied access; full final-head CI remains required.
+- Linux CI exercised the real exchange and transport tests. Initial process-fixture failure showed that a same-UID runner process denied /proc/PID/cwd. The guard correctly deferred. The corrected fixture tests an actual child process and denied access. Linux deployment safety passed in the Backend and Frontend PRs, including a SIGKILL immediately after exchange, verified rollback paths and the streamed transport lock.
