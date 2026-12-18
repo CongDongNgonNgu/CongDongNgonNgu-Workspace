@@ -1,3 +1,7 @@
+## BLOCKER-30-TEST-ACTIVATION - OPEN - 2026-12-18
+
+Isolated start50223584149 stopped at PRIVATE_TEST_CONFIG_REQUIRED; noSoftwareStaged=true. The private TEST config /var/www/congdongngonngu/backend/.phase30-test/config/test.env is absent/invalid at the mandatory filesystem preflight. Website /api/v1/health still renders frontend HTML, so the reviewed project-only HTTPS TEST route is also not ready. Needed: existing authorized operator/configuration access to provision the approved TEST file and scoped route, then retry once and verify actual API/browser/runtime gates. This is an operational prerequisite, not missing general TEST permission. Main source deployments are verified; no new Task/Phase acceptance is granted. See [current handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md). Do not repeat unchanged startup or Render video diagnostics. STOP31.
+
 # Blockers
 
 ## BLOCKER-30-001 - RESOLVED_AFTER_VERIFIED001_ARCHITECTURE_LIFECYCLE - 2026-10-21
