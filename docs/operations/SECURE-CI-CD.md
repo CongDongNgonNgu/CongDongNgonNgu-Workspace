@@ -36,7 +36,9 @@ Both the caller and callee contain a literal false activation gate. No manual di
 Current main SHA is checked through GitHub API before sending source. A git archive of that exact SHA is SHA256-verified on VPS. Git credentials are not copied to VPS. Runtime environment files are refused in the source archive (only .env.example is allowed).
 Use required `quality` checks with strict/up-to-date branches on dev/main; disallow force pushes and branch deletion. Check live protection status in evidence; do not treat documentation as applied protection.
 
-## Release design (prepared, not executed)
+## Release design (historical preparation)
+
+For the current real-directory deployment mechanism, lifecycle maintenance, and VPS safety gates, see [DEPLOYMENT-RETENTION.md](DEPLOYMENT-RETENTION.md). The symlink-only preparation below is historical.
 
 Stable app roots are /var/www/congdongngonngu/backend and /var/www/congdongngonngu/frontend. Nginx document root remains frontend/dist. No Nginx or Certbot replacement is required.
 Each deployment stages source and builds under its own app's .releases/<SHA>-<RUN>-<ATTEMPT>. npm ci --include=dev installs locked build dependencies; Node major must be 24. A per-app flock supplements GitHub concurrency.

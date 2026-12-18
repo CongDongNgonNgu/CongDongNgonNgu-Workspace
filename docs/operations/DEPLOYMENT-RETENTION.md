@@ -1,0 +1,79 @@
+# Deployment retention and operator acceptance (2026-12-18)
+
+## Actual deployment mechanism
+
+Application repositories currently deploy into fixed app roots under
+`/var/www/congdongngonngu/{backend,frontend}`. Their active `dist` is a real directory.
+Transport stages a SHA/run/attempt source archive in `.releases`. Release scripts build,
+validate, record activation intent, and use Linux atomic directory exchange. The exact
+old dist becomes `.cdnn-next-<SHA>-<run>-<attempt>`. Frontend creates an independent
+`.cdnn-rollback-*` copy with the old/new hashed-asset union; Backend links the active
+dist/node_modules into the source release, captures runtime identity, stops/restarts only
+the existing named process, and checks the runtime and health. The bootstrap mechanism
+is separate: it creates `.releases/baseline-<SHA>`, `.bootstrap-original-<SHA>` and
+`.bootstrap-state.json`, then atomically exchanges the original with a baseline symlink.
+Its independent recovery journal and safety gates remain in effect.
+
+## Retention policy
+
+The same per-app `.deploy.lock` covers upload, extraction, build, activation, rollback,
+dry-run and cleanup. A terminal ledger record contains the backup inode and observed live
+inode. A successful release retains the two newest verified previous dist directories,
+plus dependency releases required by them and active dist. An unresolved intent, failed
+rollback, bootstrap journal, missing live target, unknown legacy artifact, symlink
+reference or process reference takes precedence over the limit. Cleanup evaluates
+the live tree and old frontend asset bytes and never removes files from live dist.
+The old hashed assets in live dist intentionally accumulate to support older browser tabs.
+Ledger records and archived source SHA, activation intent and runtime snapshots remain.
+
+Run from a reviewed copy of the matching repository (not from the artifact being removed):
+
+```bash
+python3 scripts/deploy/retention.py --dry-run
+python3 scripts/deploy/retention.py --apply
+```
+
+If the deployment account cannot inspect relevant processes (such as Nginx workers with a
+different UID), cleanup defers. A privileged operator may run the same commands from an
+independently reviewed, root-owned copy of the scripts, after confirming process visibility
+and the exact deployment root; do not run deploy-user-writable code with privileges.
+No privileged cron job or sudo rule is installed by this maintenance task. Apply requires
+a reviewed dry-run and resolved recovery state for the first VPS use.
+
+## Manual deletion impact and readiness gate
+
+The operator reported deleting rollback, next and release directories. Removing only
+obsolete copies may leave live dist intact. Removing the active Backend dependency
+release leaves a dangling dist/node_modules even if the currently loaded process is
+still responding. Removing the active bootstrap release can leave dist itself dangling.
+The Frontend real-directory asset union remains available if live dist was left intact.
+Prior rollback capability is lost for any missing original. No restart or redeploy is
+safe to authorize solely from an HTTP health response.
+
+Read-only host verification must inspect both app roots, dist inode/type/target,
+Backend dist/node_modules target, ledger, bootstrap journal, PM2 runtime identity and
+public health/Frontend marker and asset availability. A missing dependency or journal
+endpoint requires a separately reviewed recovery plan before restart or mutation.
+Do not restore or inspect .env contents, run migrations, delete user data, or touch
+other VPS projects as part of this check.
+
+Local source inspection confirms the dependency and rollback risks. An attempted
+strict-host-key, batch-mode read-only SSH connection to the deployment account was
+rejected by authentication. Current VPS filesystem and process state remain unverified.
+
+The two application repositories follow feature branch -> dev PR -> Linux CI -> reviewed
+dev-to-main release. Main pushes automatically activate Production, including the Backend
+restart path. The first main release and actual VPS cleanup require the completed safety
+review and operator authorization; no Production mutation was performed in this task.
+
+## Source and verification tracking
+
+- Backend maintenance: [PR #240](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/240), targeting dev.
+- Frontend maintenance: [PR #95](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/95), targeting dev.
+- Windows local deployment suites: Backend 109 pass / 86 Linux-only skips; Frontend 21 pass / 57 Linux-only skips (before adding the transport fixture). Bash parsing and Python AST validation passed. Linux integration and required CI must pass before integration.
+- Initial Linux CI stopped on ShellCheck SC2029 at the intentional local expansion of the fixed SSH program. The revised command has an explicitly scoped explanation; all other shell checks remain enabled.
+- Actual VPS filesystem, process and service checks are still pending. The maintenance task has no permission to infer a Production-safe restart from source or CI evidence.
+
+If old Backend dependencies are missing, recover the exact active SHA and lockfile in an isolated build and validate the dependency resolution of the exact intended target before restoring it under an approved recovery procedure. An arbitrary dependency install or blind symlink repair cannot establish the original runtime identity.
+
+Manual historical rollback must be reviewed against the retained backup inode, matching source and dependency release, migration compatibility and current runtime snapshot. For Frontend, ensure the candidate rollback contains the current live hashed-asset union before any atomic exchange. Reuse the existing release verification and runtime checks for any authorized rollback or redeploy. A storage cleanup is never a database rollback.
