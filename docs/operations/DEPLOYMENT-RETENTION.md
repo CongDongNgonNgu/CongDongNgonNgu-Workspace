@@ -147,3 +147,24 @@ cleanup, disable the matching timer; this has no application lifecycle action.
 Do not grant sudo or process-inspection capabilities to the deployment account.
 See [systemd.exec](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html)
 and [systemd.timer](https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html).
+
+## First VPS dry-run and reference scan correction
+
+The operator verified that both live dist paths were real directories and that
+@nestjs/core, pg and sharp resolved through the restored active Backend release
+c8c6c98c5b116140a4c1c6f85ee7e15c7e61f349-50221128251-1. The initial retention
+dry-run verified the SHA-256 checksums of the scripts and app configurations,
+then deferred at backend/docs/deployment and frontend/docs. No deletion was
+reported. This path error is emitted when a traversed directory differs in
+ownership or filesystem, or fails the directory type check.
+
+The follow-up permits mixed ownership when scanning readable app-local
+references and continues to protect the release targets of links in those
+directories. Deletion candidates still require the correct owner and filesystem.
+The scan still defers on mount boundaries and unreadable references. Do not
+change the ownership of live or unrelated files to bypass a dry-run refusal.
+Rerun both dry-runs with the reviewed correction, record the exit codes and
+proposed actions, and reconcile any remaining deferrals before scheduling apply.
+
+- [Backend correction PR #243](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Back-End/pull/243)
+- [Frontend correction PR #97](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/pull/97)
