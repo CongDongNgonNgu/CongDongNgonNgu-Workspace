@@ -1,3 +1,7 @@
+## Current Phase30 gaps after ordinary VPS VIDEO UAT - 2026-12-21
+
+Actual Community VIDEO upload/finalize/play/delete now passes on the isolated VPS; Google-only owner login is handled through the existing bounded synthetic UAT identity without changing the owner account. FE ordinary profile restore is verified; exact TEST stop50709279941 awaits verification. Remaining blockers concern measured resource/API interference, missing lifecycle/private-surface VIDEO cases, independent provider cleanup and final source/teardown verification. They do not prohibit independent work authorized by DEC-050. See [current handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md).PHASE30_NOT_COMPLETE;STOP31. Preserve historical failures below.
+
 ## Verified TEST runtime lifetime recovery - 2026-12-18
 
 Fresh bounded TEST start50287989703/job155110699822 passed on source86e2c67 with invocation762cde0b1f074d0ebd898eaebb1548d4 and actual1CPU/512MiB/swap0/tasks64 limits. Real Chrome Work health at https://congdongngonngu.vn/api/v1/health returned application/json, success=true, status=ok, service=congdongngonngu-backend, environment=test at11:44UTC after CI SSH disconnected (startup completed11:43:32UTC). The lifetime blocker below is resolved by measured public availability. Frontend TEST run50288475844 and browser media UAT are separate pending work; no acceptance follows from health. Respect the approximately12:13UTC backend deadline and restore ordinary frontend before stop/expiry.
