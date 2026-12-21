@@ -211,22 +211,37 @@ or enabling the timer. No scheduled service or timer was installed by the releas
 
 ## Systemd dry-run and approved first cleanup
 
-The operator verified the checksums and current Backend dependency target under
-the 86e2c67 Production release. Both transient systemd services returned 0 under
-the proposed timer's filesystem and capability settings. Backend proposed no
-deletions. Frontend proposed these two paths for deployment 03987b6:
+The operator verified the source checksums and the active Backend dependency
+target for Production SHA 86e2c67. Both transient services returned 0 under
+the proposed timer settings. Backend reported no proposed deletions.
 
-- /var/www/congdongngonngu/frontend/.cdnn-rollback-03987b618cc492e1e436b430c6378cd384838b2a-50264010883-1
-- /var/www/congdongngonngu/frontend/.releases/03987b618cc492e1e436b430c6378cd384838b2a-50264010883-1
+The first Frontend list contained two paths for run 50264010883. An intervening
+[Phase30 TEST deployment](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/actions/runs/50288475844)
+changed the list, so the guarded apply stopped before deletion and the timer
+installer did not enable the units. The subsequent
+[production restore](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/actions/runs/50292050651)
+verified the same SHA with the production profile.
 
-The owner approved exactly these first-apply paths and daily retention timers
-for both apps at 03:30 UTC. The first apply rechecks the exact dry-run list and
-release marker under one shared lock. It checks live and verified backup inodes,
-new archive metadata and absence of the two retired paths after apply. Local
-fixture verification rejected a changed list before deletion and accepted the
-exact list while retaining live and backup directories.
+The renewed systemd dry-run returned 0 for each app. Backend still proposed no
+deletions. The owner approved the following exact Frontend plan and both daily
+timers at 03:30 UTC.
 
-Enable the timers only after the first apply is verified. The timer installer
-verifies the unit syntax, exact source digests, root ownership, and current
-release/backup proof. It confirms both timers are enabled and active and lists
-their next trigger. Await operator output for the actual apply and timer state.
+| Run | Approved paths under the Frontend app root |
+| --- | --- |
+| 50264010883 | .cdnn-next, .cdnn-rollback and .releases entry for the run |
+| 50288475844 | .cdnn-rollback and .releases entry for the run |
+| 50292050651 | .cdnn-rollback and .releases entry for the run |
+
+Each run path includes SHA 03987b618cc492e1e436b430c6378cd384838b2a and attempt 1.
+The verified original directories associated with runs 50288475844 and
+50292050651 are retained. The approved seven-path plan is checked both in
+dry-run and in the apply implementation under one shared lock. Local fixture
+verification accepts the exact set regardless of order and rejects a list
+with an extra or missing path before any deletion.
+
+Enable the timers only after the first apply is verified. The first apply checks
+the live and retained backup inodes, archive metadata for all three runs, and
+absence of all seven paths. The timer installer verifies the unit syntax,
+exact source digests, root ownership and first-apply evidence. It reports both
+timers' enabled, active and next-trigger state. Actual VPS apply and timer
+results remain pending operator output.
