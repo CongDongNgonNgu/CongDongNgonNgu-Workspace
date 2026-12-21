@@ -1,3 +1,7 @@
+## Current Phase30 gaps after exact VIDEO fixture cleanup - 2026-12-21
+
+Community VIDEO roundtrip and independent provider absence are scoped PASS. Group VIDEO only reached Ready; publish/play and DM VIDEO remain open alongside baseline/concurrent resource/interference and original recovery/concurrency/quota/generation/browser/closeout gates. Expired group fixture SQL/R2 cleanup and exact stop50723274161/software removal are verified; they are no longer pending blockers. Both UAT identities are retired, but the missed manual ten-minute deadline remains recorded and PR247 automatic cap is not yet accepted. No group/DM Task acceptance or Phase30 completion is asserted. See [current handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md); STOP31. Earlier entries preserve their original cutoffs.
+
 ## Current Phase30 gaps after ordinary VPS VIDEO UAT - 2026-12-21
 
 Actual Community VIDEO upload/finalize/play/delete now passes on the isolated VPS; Google-only owner login is handled through the existing bounded synthetic UAT identity without changing the owner account. FE ordinary profile restore is verified; exact TEST stop50709279941 awaits verification. Remaining blockers concern measured resource/API interference, missing lifecycle/private-surface VIDEO cases, independent provider cleanup and final source/teardown verification. They do not prohibit independent work authorized by DEC-050. See [current handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md).PHASE30_NOT_COMPLETE;STOP31. Preserve historical failures below.
