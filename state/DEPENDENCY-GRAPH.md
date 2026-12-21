@@ -1,3 +1,7 @@
+## Current Phase30 acceptance dependencies - 2026-12-21
+
+Completed source promotion/CI/deploy/branch cleanup and exact expired group fixture cleanup unblock the next bounded Group/DM VIDEO browser batch. Group Ready alone does not satisfy send/play/private-surface acceptance. Baseline/simultaneous health/latency/memory/headroom/noOOM and original lifecycle/recovery/security/browser/final teardown requirements remain; cleanup-only cgroup readings are not VIDEO measurements. PR247 session-cap acceptance remains pending following the missed manual deadline. See [current checkpoint](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md).001 DONE;002 IN_PROGRESS;003-005 IN_PROGRESS_NOT_ACCEPTED;006 NOT_STARTED;STOP31. Earlier dependency observations are historical.
+
 ## Current measured dependency - 2026-12-21
 
 Ordinary VPS Community VIDEO browser flow now passes; it no longer blocks independent group/DM VIDEO and other remaining acceptance work. Full002 resource/interference/lifecycle gates still precede Task acceptance;003-005 development continues in parallel under DEC-050. FE ordinary profile is restored; verify exact stop50709279941 before backend promotion PR246. See [current evidence and remaining gates](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md).001 DONE;002 IN_PROGRESS;003-005 IN_PROGRESS_NOT_ACCEPTED;006 NOT_STARTED;STOP31. Older missing-route/runtime-lifetime observations are historical.
