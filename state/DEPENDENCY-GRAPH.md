@@ -1,3 +1,7 @@
+## Current measured dependency - 2026-12-21
+
+Ordinary VPS Community VIDEO browser flow now passes; it no longer blocks independent group/DM VIDEO and other remaining acceptance work. Full002 resource/interference/lifecycle gates still precede Task acceptance;003-005 development continues in parallel under DEC-050. FE ordinary profile is restored; verify exact stop50709279941 before backend promotion PR246. See [current evidence and remaining gates](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md).001 DONE;002 IN_PROGRESS;003-005 IN_PROGRESS_NOT_ACCEPTED;006 NOT_STARTED;STOP31. Older missing-route/runtime-lifetime observations are historical.
+
 ## Verified TEST runtime lifetime recovery - 2026-12-18
 
 Fresh bounded TEST start50287989703/job155110699822 passed on source86e2c67 with invocation762cde0b1f074d0ebd898eaebb1548d4 and actual1CPU/512MiB/swap0/tasks64 limits. Real Chrome Work health at https://congdongngonngu.vn/api/v1/health returned application/json, success=true, status=ok, service=congdongngonngu-backend, environment=test at11:44UTC after CI SSH disconnected (startup completed11:43:32UTC). The lifetime blocker below is resolved by measured public availability. Frontend TEST run50288475844 and browser media UAT are separate pending work; no acceptance follows from health. Respect the approximately12:13UTC backend deadline and restore ordinary frontend before stop/expiry.
