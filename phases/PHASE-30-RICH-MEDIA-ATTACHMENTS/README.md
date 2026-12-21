@@ -1,3 +1,7 @@
+## Current status - 2026-12-21
+
+001-005 DONE;006 VERIFYING (final teardown);Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. Functional/source/runtime requirements001-005 are independently credited. The remaining final gate is actual guarded Nginx TEST route removal and original linger=false restoration plus final reconciliation/publication. See [current handoff](HANDOFF.md); older rollout/development summaries below are historical. DEC-049/050/052/053/054 and product TTLs remain unchanged.
+
 # Phase 30 — Rich Media & Attachments Platform
 
 Current owner sequencing: [DEC-050](../../state/DECISIONS.md#dec-050---owner-permits-parallel-phase30-development-and-isolated-test-feasibility-assessment) permits003-005 development alongside002, with no acceptance/numeric/runtime waiver.001 DONE;002 in progress;003-005 IN_PROGRESS development/integration, not accepted;006 NOT_STARTED;STOP31. Existing-VPS isolated TEST feasibility assessment is authorized; deployment/runtime-target substitution needs actual owner authority. Earlier dated execution snapshots below are historical.

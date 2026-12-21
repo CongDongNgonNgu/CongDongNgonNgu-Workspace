@@ -1,3 +1,7 @@
+## Current execution credit - 2026-12-21
+
+The original requirements below are retained. Independent audit credits their functional/source/runtime coverage for001-005 using existing96 controlled proofs, scoped Render IMAGE/TXT and real VPS Community/Group/DM VIDEO UAT, responsive/keyboard/private-access/lifecycle checks and accepted Group same-unit resource/interference measurements. DEC-053 supersedes Render Free as mandatory VIDEO pass environment; DEC-054 maps the exact isolated VPS TEST target. Only final006 restoration/reconciliation/publication remains; see [handoff](HANDOFF.md). No new generic retry/quota/generation or DM capacity batch is required. PHASE30_NOT_COMPLETE;STOP31. Earlier dated entries below retain their original evidence cutoffs; this checkpoint supersedes their pending current-state claims without changing historical failures or evidence.
+
 # Phase 30 Test Plan
 
 ## Current acceptance timing - owner override2026-12-04
