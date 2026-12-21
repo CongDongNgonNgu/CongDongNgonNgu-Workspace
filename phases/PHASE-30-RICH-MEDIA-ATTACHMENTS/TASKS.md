@@ -1,3 +1,16 @@
+## Current task lifecycle - 2026-12-21
+
+| Task | State | Current credit |
+| --- | --- | --- |
+| LNG-30-001 | DONE | Frozen architecture and unchanged policy/security contracts. |
+| LNG-30-002 | DONE | Independent audit credits existing96 proofs, real API/storage/lifecycle/security checks and accepted VPS VIDEO resource/interference evidence. |
+| LNG-30-003 | DONE | Shared composer and preview behavior, focused/full CI and real browser responsive/keyboard/error coverage. |
+| LNG-30-004 | DONE | Community real IMAGE/TXT/VIDEO integration and exact-owned cleanup. |
+| LNG-30-005 | DONE | Group and canonical DM real media/private-access flows, responsive/keyboard coverage, removal/reconciliation and exact-owned cleanup. |
+| LNG-30-006 | VERIFYING | Final operator route/linger restoration, post-restoration ordinary health/final reconciliation and Workspace publication lifecycle remain. |
+
+PHASE30_NOT_COMPLETE;STOP31. Independent final task-gate review credits001-005; DONE does not mean production media was enabled or Render VIDEO passed. Full phase completion remains conditional on006. See [current handoff](HANDOFF.md). DEC-049 direct UAT/no seven-day wait, product TTLs and DEC-050/052/053/054 remain unchanged. Earlier dated entries below retain their original evidence cutoffs; this checkpoint supersedes their pending current-state claims without changing historical failures or evidence.
+
 # Phase 30 Tasks
 
 ## Current development authorization - 2026-12-15

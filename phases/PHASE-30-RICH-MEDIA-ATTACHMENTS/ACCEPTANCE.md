@@ -1,3 +1,7 @@
+## Current acceptance result - 2026-12-21
+
+Independent review accepts the functional/source/runtime evidence for Tasks001-005, including actual Community/Group/DM media integration, the original96 controlled proofs, real browser responsive/keyboard coverage, accepted concurrent health/whole-unit resource evidence, terminal SQL/R2 cleanup and source CI/deploy lifecycle. Task006 and the phase remain VERIFYING: final actual guarded Nginx route removal, original linger=false restoration, post-restoration health/final reconciliation and Workspace publication lifecycle are not yet complete. PHASE30_NOT_COMPLETE;STOP31. See [current handoff](HANDOFF.md) for exact source, runs, scope and retained limitations. Earlier Render failures and the historical missed manual deadline are not relabelled. Earlier dated entries below retain their original evidence cutoffs; this checkpoint supersedes their pending current-state claims without changing historical failures or evidence.
+
 # Phase 30 Acceptance
 
 ## Current video acceptance environment - DEC-053 / 2026-12-17

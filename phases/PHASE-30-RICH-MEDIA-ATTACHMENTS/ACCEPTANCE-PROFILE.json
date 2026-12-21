@@ -9,7 +9,7 @@
   "residualPolicy": "NO_LIVE_OR_ORPHAN_RESOURCES; LIST_LEGITIMATE_TTL_RETAINED_TERMINAL_METADATA",
   "executor": "CODEX_REAL_BROWSER",
   "browserUatStage": "006",
-  "browserUatStatus": "PENDING_TEST_DEPLOYMENT",
+  "browserUatStatus": "PASS_FUNCTIONAL_FINAL_TEARDOWN_PENDING",
   "ownerManualTest": "OPTIONAL",
   "developmentSequencing": {
     "decision": "DEC-050",
@@ -22,7 +22,7 @@
     "backend002CompletionRequiredToStartDevelopment": false,
     "integration": "COMPATIBLE_FROZEN_SHARED_BACKEND_AND_DOMAIN_CONTRACTS_DISABLED_CAPABILITIES",
     "acceptance": "ALL_ORIGINAL_001_006_GATES_UNCHANGED_NOT_GRANTED_BY_DEVELOPMENT_START",
-    "subphase006": "NOT_STARTED",
+    "subphase006": "VERIFYING",
     "stopBeforePhase": 31
   },
   "environmentAssessment": {
@@ -79,7 +79,7 @@
       "realApiAndBrowserAcceptance": true,
       "cleanupAndSourceLifecycle": true
     },
-    "runtimeStatus": "NOT_RUN_FULL_API_BROWSER",
+    "runtimeStatus": "PASS_FUNCTIONAL_RUNTIME_FINAL_TEARDOWN_PENDING",
     "feasibilityOnly": {
       "elapsedMs": 4554.799375,
       "sourceSha256": "598f6d9aa585d9e2922bc28ef919960f6bd57ad14244051ba132e6ff97acfd98",
@@ -107,6 +107,47 @@
       "defaultRenderCiGuard": "UNCHANGED_EPCRIMSON",
       "productionNamedAppMedia": "NOT_AUTHORIZED",
       "runtimeAcceptance": "NOT_GRANTED_BY_CONFIGURATION_APPROVAL"
+    }
+  },
+  "currentCheckpoint": {
+    "date": "2026-12-21",
+    "phaseState": "VERIFYING",
+    "completion": "PHASE30_NOT_COMPLETE",
+    "taskStates": {
+      "001": "DONE",
+      "002": "DONE",
+      "003": "DONE",
+      "004": "DONE",
+      "005": "DONE",
+      "006": "VERIFYING"
+    },
+    "task006Detail": "FINAL_TEARDOWN_AND_RECONCILIATION_PUBLICATION",
+    "functionalSourceRuntimeReview": "ACCEPTED_TASKS_001_005_WITH_PRIOR_96_PROOFS",
+    "backendMain": "b4ba3806a654cca7ba3199de789c7f0662d7d73a",
+    "frontendMain": "1fa7cd0e2e87195aa95f546eac48226b5b5a367f",
+    "browserUrl": "https://congdongngonngu.vn/",
+    "resourceEvidence": "GROUP_WINDOW02_SAME_UNIT_CHARGED_MEMORY_NOT_PARENT_RSS",
+    "dmPeak": "NOT_RETAINED_NO_NEW_CAPACITY_CLAIM",
+    "externalRemaining": [
+      "ACTUAL_GUARDED_NGINX_TEST_ROUTE_REMOVE",
+      "ACTUAL_RESTORE_ORIGINAL_DISABLED_CDNN_DEPLOY_LINGER"
+    ],
+    "coordinatorRemaining": [
+      "POST_OPERATOR_RESTORATION_HEALTH_AND_FINAL_RECONCILIATION",
+      "WORKSPACE_REVIEW_MAIN_CI_AND_BRANCH_CLEANUP"
+    ],
+    "historicalManualDeadlineMiss": "PRESERVED_NOT_RETROACTIVELY_PASSED",
+    "productRetentionPolicy": "UNCHANGED",
+    "stopBeforePhase": 31,
+    "verifiedCloseout": {
+      "ordinaryBrowserMarkerUtc": "2026-12-21T12:15:47.551Z",
+      "ordinaryApiProductionHealthUtc": "2026-12-21T12:17:29.587Z",
+      "publicSwaggerUiUtc": "2026-12-21T12:17:36.056Z",
+      "actorReservedBytes": 0,
+      "actorUploadSlots": 0,
+      "ownedTemporaryCopies": "THREE_HASH_VERIFIED_COPIES_REMOVED_ORIGINAL_FIXTURES_PRESERVED",
+      "historicalUiSnapshot": "5065_BYTES_MOVED_BYTE_IDENTICALLY_TO_EXISTING_ROOT_ARCHIVE",
+      "operatorRouteAndLingerRestoration": "NOT_EXECUTED"
     }
   }
 }
