@@ -209,7 +209,7 @@ using the same filesystem and capability settings as the proposed timer service.
 Review the new snapshot and its exact proposed paths before authorizing an apply
 or enabling the timer. No scheduled service or timer was installed by the release.
 
-## Systemd dry-run and approved first cleanup
+## Earlier systemd dry-run and seven-path approval
 
 The operator verified the source checksums and the active Backend dependency
 target for Production SHA 86e2c67. Both transient services returned 0 under
@@ -245,3 +245,31 @@ absence of all seven paths. The timer installer verifies the unit syntax,
 exact source digests, root ownership and first-apply evidence. It reports both
 timers' enabled, active and next-trigger state. Actual VPS apply and timer
 results remain pending operator output.
+
+## Current cleanup review and timer activation
+
+The seven-path approval above applied to an earlier snapshot. A subsequent
+Frontend deploy changed the marker. Apply and timer installation stopped before
+mutation. The later [Production profile restore](https://github.com/CongDongNgonNgu/CongDongNgonNgu-Front-End-Web/actions/runs/50759742303)
+verified Frontend SHA 1fa7cd0e2e87195aa95f546eac48226b5b5a367f.
+
+The operator's latest transient systemd dry-run returned 0 for both applications.
+It proposed three Backend paths and 46 Frontend paths. These counts are
+observations for that snapshot. Review the exact live list at the terminal.
+
+- Run the checksum-pinned review for both applications. It prints the active
+  identities, verified backups and candidate paths. Type the displayed
+  confirmation only after reviewing that snapshot. Pressing Enter stops.
+- Both application locks are acquired in a fixed order. Before removal, both
+  plans are rechecked. Each apply rechecks the exact candidate paths and
+  inodes. After removal, the scripts check live and retained backup identities,
+  archived activation metadata and the absence of approved paths.
+- After RETENTION_APPLY_OK, use the printed RETENTION_RECEIPT value in the
+  timer installer. It verifies a root-owned receipt and rechecks live,
+  dependency, backup and archive identities before enabling the two timers.
+  Each timer is scheduled for 03:30 UTC daily.
+
+Local synthetic tests verified rejection of changed plans, live inodes, backup
+inodes and Backend dependency inodes, and refusal to enable cleanup if a retired
+path still exists. Actual VPS apply, receipt and timer state remain pending
+operator output. Retain the receipt and service journal as acceptance evidence.
