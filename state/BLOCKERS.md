@@ -1,3 +1,7 @@
+## Phase30 external blockers resolved - 2026-12-22
+
+Owner output LINGER_ORIGINAL_RESTORED plus earlier guarded route removal and fresh ordinary browser/API checks resolve the last external teardown gate. 001-006 DONE;GO_RICH_MEDIA. This final decision becomes effective only after independent final review, this Workspace PR/main CI, remote verification and temporary branch/worktree cleanup succeed. Stop at Phase30; do not start Phase31. No remaining product blocker is asserted. The rejected external relay remains messageSent=false/not a product gate, with no resend. See [handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md). Earlier dated checkpoints remain unchanged as history; their pending linger/teardown claims are superseded by this final evidence.
+
 ## Remaining external teardown result - 2026-12-22
 
 The owner successfully removed the exact guarded Nginx TEST route; real Chrome Work post-restoration website/API/Swagger/ordinary marker checks passed. Only the requested actual cdnn-deploy original linger=false result is still external; no operator result has been received.001-005 DONE;006 VERIFYING;PHASE30_NOT_COMPLETE;STOP31. Final reconciliation/publication follows. External relay AUTO_REVIEW_REJECTED/messageSent=false is recorded, not treated as a product gate or retried. See [handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md). Earlier dated entries retain their original cutoffs; this update supersedes their pending route-removal claims without rewriting history.
