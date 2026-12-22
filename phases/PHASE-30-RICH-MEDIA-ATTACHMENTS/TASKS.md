@@ -1,3 +1,7 @@
+## Current Task006 teardown credit - 2026-12-22
+
+001-005 DONE;006 VERIFYING;Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. Task006 now credits actual owner guarded route removal and post-restoration ordinary website/API/Swagger/browser-marker verification. Actual original cdnn-deploy linger=false is still awaiting the owner result; final reconciliation/Workspace publication remains. No other Task001-005 credit or original acceptance policy changes. See [handoff](HANDOFF.md). Earlier dated entries retain their original cutoffs; this update supersedes their pending route-removal claims without rewriting history.
+
 ## Current task lifecycle - 2026-12-21
 
 | Task | State | Current credit |

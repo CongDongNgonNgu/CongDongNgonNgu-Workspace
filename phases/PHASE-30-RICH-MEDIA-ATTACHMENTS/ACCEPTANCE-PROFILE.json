@@ -110,7 +110,7 @@
     }
   },
   "currentCheckpoint": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "phaseState": "VERIFYING",
     "completion": "PHASE30_NOT_COMPLETE",
     "taskStates": {
@@ -129,11 +129,10 @@
     "resourceEvidence": "GROUP_WINDOW02_SAME_UNIT_CHARGED_MEMORY_NOT_PARENT_RSS",
     "dmPeak": "NOT_RETAINED_NO_NEW_CAPACITY_CLAIM",
     "externalRemaining": [
-      "ACTUAL_GUARDED_NGINX_TEST_ROUTE_REMOVE",
       "ACTUAL_RESTORE_ORIGINAL_DISABLED_CDNN_DEPLOY_LINGER"
     ],
     "coordinatorRemaining": [
-      "POST_OPERATOR_RESTORATION_HEALTH_AND_FINAL_RECONCILIATION",
+      "POST_LINGER_RESULT_FINAL_RECONCILIATION",
       "WORKSPACE_REVIEW_MAIN_CI_AND_BRANCH_CLEANUP"
     ],
     "historicalManualDeadlineMiss": "PRESERVED_NOT_RETROACTIVELY_PASSED",
@@ -147,7 +146,29 @@
       "actorUploadSlots": 0,
       "ownedTemporaryCopies": "THREE_HASH_VERIFIED_COPIES_REMOVED_ORIGINAL_FIXTURES_PRESERVED",
       "historicalUiSnapshot": "5065_BYTES_MOVED_BYTE_IDENTICALLY_TO_EXISTING_ROOT_ARCHIVE",
-      "operatorRouteAndLingerRestoration": "NOT_EXECUTED"
+      "operatorRouteAndLingerRestoration": "ROUTE_REMOVAL_VERIFIED_LINGER_RESULT_PENDING"
+    },
+    "postRouteRestoration": {
+      "ownerRootRouteMarker": "PHASE30_TEST_ROUTE_REMOVED; originalRestored=true",
+      "ownerRouteRemovalUtc": "2026-12-22T00:57:34Z",
+      "nginxConfigurationTest": "SUCCESS",
+      "formerWebsiteApiRoute": {
+        "observedUtc": "2026-12-22T00:59:18.424Z",
+        "result": "APPLICATION_HTML_NOT_FOUND",
+        "testJson": false,
+        "badGateway": false
+      },
+      "ordinaryApiProductionHealthUtc": "2026-12-22T00:59:33.077Z",
+      "publicSwaggerUiUtc": "2026-12-22T00:59:38.405Z",
+      "websiteAndCsrf200Utc": "2026-12-22T00:59:51.054Z",
+      "ordinaryBrowserMarkerUtc": "2026-12-22T01:00:57.790Z",
+      "ordinaryBrowserProfile": "production",
+      "originalLingerResult": "NOT_YET_REPORTED"
+    },
+    "externalRelay": {
+      "status": "AUTO_REVIEW_REJECTED",
+      "messageSent": false,
+      "productAcceptanceGate": false
     }
   }
 }

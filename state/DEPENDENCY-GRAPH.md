@@ -1,3 +1,7 @@
+## Current final closeout dependency - 2026-12-22
+
+001-005 DONE;006 VERIFYING;Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. Project TEST route removal and ordinary browser/API restoration no longer block006. Await the actual original cdnn-deploy linger=false result, then final reconciliation and this follow-on Workspace main/CI/branch lifecycle. No additional product test batch is introduced. See [handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md). Earlier dated entries retain their original cutoffs; this update supersedes their pending route-removal claims without rewriting history.
+
 ## Current Phase30 closeout dependencies - 2026-12-21
 
 001-005 DONE;006 VERIFYING (final teardown);Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. The independent functional/source/runtime audit credits001-005; no missing Group/DM VIDEO, generic quota/recovery/generation or additional capacity batch remains. Task006 now depends on actual exact project Nginx route removal and original linger=false restoration by the root operator, post-restoration ordinary health/final reconciliation, then reviewed Workspace main/CI and branch cleanup. Preserve all security/resource/retention controls, direct UAT under DEC-049 and STOP31. See [handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md). Earlier dated entries below retain their original evidence cutoffs; this checkpoint supersedes their pending current-state claims without changing historical failures or evidence.

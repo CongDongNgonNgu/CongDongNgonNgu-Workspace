@@ -1,3 +1,7 @@
+## Current phase status - 2026-12-22
+
+001-005 DONE;006 VERIFYING;Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. Owner guarded TEST route removal and post-restoration ordinary browser/API/Swagger/production marker are verified; the former website API path renders HTML not-found, not TEST JSON or502. Actual original linger=false remains unverified; final reconciliation/publication is pending. Earlier functional/source/runtime credits and all policies remain unchanged. See [handoff](HANDOFF.md). Earlier dated entries retain their original cutoffs; this update supersedes their pending route-removal claims without rewriting history.
+
 ## Current status - 2026-12-21
 
 001-005 DONE;006 VERIFYING (final teardown);Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. Functional/source/runtime requirements001-005 are independently credited. The remaining final gate is actual guarded Nginx TEST route removal and original linger=false restoration plus final reconciliation/publication. See [current handoff](HANDOFF.md); older rollout/development summaries below are historical. DEC-049/050/052/053/054 and product TTLs remain unchanged.
