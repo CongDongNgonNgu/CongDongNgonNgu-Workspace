@@ -1,3 +1,7 @@
+## Final task acceptance - 2026-12-22
+
+001-006 DONE;GO_RICH_MEDIA. This final decision becomes effective only after independent final review, this Workspace PR/main CI, remote verification and temporary branch/worktree cleanup succeed. Stop at Phase30; do not start Phase31. Task006 now credits actual guarded route removal, original linger=false result, post-linger ordinary browser/API health and the existing source/resource/security/fixture cleanup proofs. Task001-005 evidence remains accepted. Publication effectiveness is conditional as stated above; no additional product batch or Phase31 work is authorized. See [handoff](HANDOFF.md). Earlier dated checkpoints remain unchanged as history; their pending linger/teardown claims are superseded by this final evidence.
+
 ## Current Task006 teardown credit - 2026-12-22
 
 001-005 DONE;006 VERIFYING;Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. Task006 now credits actual owner guarded route removal and post-restoration ordinary website/API/Swagger/browser-marker verification. Actual original cdnn-deploy linger=false is still awaiting the owner result; final reconciliation/Workspace publication remains. No other Task001-005 credit or original acceptance policy changes. See [handoff](HANDOFF.md). Earlier dated entries retain their original cutoffs; this update supersedes their pending route-removal claims without rewriting history.

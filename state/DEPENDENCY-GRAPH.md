@@ -1,3 +1,7 @@
+## Final Phase30 dependency closure - 2026-12-22
+
+001-006 DONE;GO_RICH_MEDIA. This final decision becomes effective only after independent final review, this Workspace PR/main CI, remote verification and temporary branch/worktree cleanup succeed. Stop at Phase30; do not start Phase31. Original route/linger restoration and post-linger ordinary health are verified, resolving the last external dependency. No new product test or infrastructure work remains; final independent review/publication/CI/branch cleanup are the only conditions to record. See [handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md). Earlier dated checkpoints remain unchanged as history; their pending linger/teardown claims are superseded by this final evidence.
+
 ## Current final closeout dependency - 2026-12-22
 
 001-005 DONE;006 VERIFYING;Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. Project TEST route removal and ordinary browser/API restoration no longer block006. Await the actual original cdnn-deploy linger=false result, then final reconciliation and this follow-on Workspace main/CI/branch lifecycle. No additional product test batch is introduced. See [handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md). Earlier dated entries retain their original cutoffs; this update supersedes their pending route-removal claims without rewriting history.
