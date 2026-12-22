@@ -1,3 +1,7 @@
+## Current teardown execution credit - 2026-12-22
+
+001-005 DONE;006 VERIFYING;Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. Owner guarded TEST route removal and post-restoration ordinary browser/API/Swagger/production marker are verified; the former website API path renders HTML not-found, not TEST JSON or502. Actual original linger=false remains unverified; final reconciliation/publication is pending. Earlier functional/source/runtime credits and all policies remain unchanged. See [handoff](HANDOFF.md). Earlier dated entries retain their original cutoffs; this update supersedes their pending route-removal claims without rewriting history.
+
 ## Current execution credit - 2026-12-21
 
 The original requirements below are retained. Independent audit credits their functional/source/runtime coverage for001-005 using existing96 controlled proofs, scoped Render IMAGE/TXT and real VPS Community/Group/DM VIDEO UAT, responsive/keyboard/private-access/lifecycle checks and accepted Group same-unit resource/interference measurements. DEC-053 supersedes Render Free as mandatory VIDEO pass environment; DEC-054 maps the exact isolated VPS TEST target. Only final006 restoration/reconciliation/publication remains; see [handoff](HANDOFF.md). No new generic retry/quota/generation or DM capacity batch is required. PHASE30_NOT_COMPLETE;STOP31. Earlier dated entries below retain their original evidence cutoffs; this checkpoint supersedes their pending current-state claims without changing historical failures or evidence.

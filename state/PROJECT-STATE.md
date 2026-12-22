@@ -1,3 +1,7 @@
+## Current Phase30 teardown - 2026-12-22
+
+001-005 DONE;006 VERIFYING;Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. Owner guarded Nginx TEST route removal and post-restoration Chrome Work website/API/Swagger/production-marker checks are verified. Only actual original linger=false result remains external, followed by final reconciliation/publication. No root linger result or completion is inferred. See [handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md). Earlier dated entries retain their original cutoffs; this update supersedes their pending route-removal claims without rewriting history.
+
 ## Current Phase30 final verification - 2026-12-21
 
 001-005 DONE;006 VERIFYING (final teardown);Phase30 VERIFYING / PHASE30_NOT_COMPLETE;STOP before31. Independent review credits functional/source/runtime requirements for001-005, including actual Community/Group/DM VIDEO, shared IMAGE/TXT/private-access/browser coverage and accepted concurrent health/whole-unit headroom evidence. Final006 closeout still requires actual owner root removal of the marked Nginx TEST route and restoration of cdnn-deploy linger=false, post-restoration health/final reconciliation and Workspace publication lifecycle. These operator actions are not yet observed; no completion is claimed. See [current handoff](../phases/PHASE-30-RICH-MEDIA-ATTACHMENTS/HANDOFF.md). Earlier dated entries below retain their original evidence cutoffs; this checkpoint supersedes their pending current-state claims without changing historical failures or evidence.
