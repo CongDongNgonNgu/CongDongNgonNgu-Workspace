@@ -271,5 +271,21 @@ observations for that snapshot. Review the exact live list at the terminal.
 
 Local synthetic tests verified rejection of changed plans, live inodes, backup
 inodes and Backend dependency inodes, and refusal to enable cleanup if a retired
-path still exists. Actual VPS apply, receipt and timer state remain pending
-operator output. Retain the receipt and service journal as acceptance evidence.
+path still exists. The operator later verified the apply receipt and enabled both timers. See the runtime record below.
+
+## VPS apply receipt and timer activation
+
+On 2026-12-22 the VPS operator reported RETENTION_RECEIPT_OK. The installer
+revalidated the successful two-application apply receipt against both live
+directory inodes, the Backend dependency target, retained backups, archived
+metadata and absence of the approved candidates before enabling timers.
+
+Both cdnn-retention@backend.timer and cdnn-retention@frontend.timer were
+enabled and active, with the next trigger shown as 2026-12-22 10:30:00 +07.
+The first scheduled service execution had no LAST value at that check and
+remains to be verified from the two service results.
+
+Post-apply HTTPS verification returned Backend Production health ok and
+Frontend Production marker 1fa7cd0e2e87195aa95f546eac48226b5b5a367f. Current
+Frontend JS/CSS and three historical entry JS paths returned HTTP 200:
+index-CL0GuC96.js, index-Bx-vIbsd.js and index-BDZ2AARZ.js.
